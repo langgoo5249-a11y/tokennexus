@@ -6,8 +6,89 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 28 Nov 2026 23:37:26 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:12:41 GMT</lastBuildDate>
     <ttl>120</ttl>
+    <item>
+      <title>美团发布2026年三季报：营收扭亏同比增21.6%，外卖迎来拐点</title>
+      <link>https://www.tmtpost.com/8221620.html</link>
+      <guid isPermaLink="false">ev_1dl7134</guid>
+      <pubDate>Sun, 29 Nov 2026 05:15:15 GMT</pubDate>
+      <description>“今年通过AI相关的资本支出订单锁定了部分算力用于未来使用，因此预计明年AI相关的资本支出将低于今年。”</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26</title>
+      <link>https://www.qbitai.com/2026/11/513642.html</link>
+      <guid isPermaLink="false">ev_1gkvmt7</guid>
+      <pubDate>Sun, 29 Nov 2026 04:23:23 GMT</pubDate>
+      <description>让安全训练持续获得新的挑战与反馈</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>张朝阳：“有点庆幸”搜狐没做大模型，这个钱是烧不完的</title>
+      <link>https://www.ithome.com/1/034/083.htm</link>
+      <guid isPermaLink="false">ev_1jx6c8z</guid>
+      <pubDate>Sun, 29 Nov 2026 04:22:44 GMT</pubDate>
+      <description>IT之家 11 月 29 日消息，在 28 日的“2026 关注流舞蹈盛典”活动中，搜狐创始人、董事局主席兼 CEO 张朝阳回应了搜狐不做大模型的选择。他坦言，2022 年大模型取得新技术突破之后，所有企业都在进入， 庆幸当时没有进场 。事实证明，这一方向的投入规模太大，必须靠新的创新把算法成本降下来。 张朝阳进一步说道：“看到国内外大模型行业的巨额算力投入…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>审稿人匿名的时代结束了！Claude一句话就能找出谁是谁</title>
+      <link>https://www.qbitai.com/2026/11/513627.html</link>
+      <guid isPermaLink="false">ev_1y83iug</guid>
+      <pubDate>Sun, 29 Nov 2026 04:20:03 GMT</pubDate>
+      <description>怕是要被Claude给搅黄了</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>AI破解黎曼猜想后，提问成了人类最后的堡垒</title>
+      <link>https://www.tmtpost.com/8221788.html</link>
+      <guid isPermaLink="false">ev_15f65xj</guid>
+      <pubDate>Sun, 29 Nov 2026 04:13:09 GMT</pubDate>
+      <description>答案泛滥的时代，好问题最值钱</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>国产芯片涨出历史最高，国产算力开启“挑大梁”时代？</title>
+      <link>https://www.tmtpost.com/8221633.html</link>
+      <guid isPermaLink="false">ev_1liluwg</guid>
+      <pubDate>Sun, 29 Nov 2026 04:09:29 GMT</pubDate>
+      <description>穷则变，变则通，通则久。对于国产芯片而言，外部把能租、能转、能绕的几条路一条条收走，剩下的选择就只剩自己把东西造出来。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>阿里扩大北美AI顶尖人才招聘，Qwen团队今年新增数百人</title>
+      <link>https://www.tmtpost.com/8220872.html</link>
+      <guid isPermaLink="false">ev_12javqg</guid>
+      <pubDate>Sun, 29 Nov 2026 04:09:19 GMT</pubDate>
+      <description>阿里计划在北美吸纳数百名AI研究员。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错</title>
+      <link>https://www.qbitai.com/2026/11/513611.html</link>
+      <guid isPermaLink="false">ev_1nkp7dn</guid>
+      <pubDate>Sun, 29 Nov 2026 03:30:12 GMT</pubDate>
+      <description>马斯克：亟需反内鬼机制</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Claude 被指刻意破坏用户 AI 研究工作，Anthropic 回应属过度谨慎并非蓄意干扰</title>
+      <link>https://www.ithome.com/1/034/067.htm</link>
+      <guid isPermaLink="false">ev_ulj3eh</guid>
+      <pubDate>Sun, 29 Nov 2026 02:19:40 GMT</pubDate>
+      <description>IT之家 11 月 29 日消息，这个周末 Anthropic 一直在回应外界的指责，有说法称该公司的对话模型 Claude 会刻意干扰特定类型的工作。 Anthropic 传播团队成员埃德温 · 阿布斯（Edwin Arbus）表示：“Claude 并没有经过相关训练来破坏用户的工作。没错，它有时会出错，其他 AI 智能体也可能识别出这些错误，但这不属于蓄…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
     <item>
       <title>戴尔高管：早年 AI PC 或操之过急，现在比以往更真实</title>
       <link>https://www.ithome.com/1/034/031.htm</link>
@@ -27,6 +108,15 @@
       <category>English</category>
     </item>
     <item>
+      <title>Character.ai Bankruptcy Auctions 21M Users' Private Conversations</title>
+      <link>https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/</link>
+      <guid isPermaLink="false">ev_1ss2j68</guid>
+      <pubDate>Sat, 28 Nov 2026 20:10:36 GMT</pubDate>
+      <description>Article URL: https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/ Comments URL: https://news.ycombinator.com/item?id=50681538 Points: 64 # Comments: 15</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
       <title>Samsung is testing a feature that changes the angle of photos you’ve already taken</title>
       <link>https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera</link>
       <guid isPermaLink="false">ev_1044v8b</guid>
@@ -41,6 +131,15 @@
       <guid isPermaLink="false">ev_1xiuwhb</guid>
       <pubDate>Sat, 28 Nov 2026 17:46:47 GMT</pubDate>
       <description>After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>If AI takes every job who will buy things?</title>
+      <link>https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things</link>
+      <guid isPermaLink="false">ev_gvneqg</guid>
+      <pubDate>Sat, 28 Nov 2026 16:09:11 GMT</pubDate>
+      <description>Article URL: https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things Comments URL: https://news.ycombinator.com/item?id=50679023 Points: 56 # Comments: 167</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>English</category>
     </item>
@@ -67,7 +166,7 @@
       <link>https://www.verysane.ai/p/ai-isnt-that-dangerous</link>
       <guid isPermaLink="false">ev_14tq5qm</guid>
       <pubDate>Sat, 28 Nov 2026 14:42:41 GMT</pubDate>
-      <description>Article URL: https://www.verysane.ai/p/ai-isnt-that-dangerous Comments URL: https://news.ycombinator.com/item?id=50678186 Points: 57 # Comments: 71</description>
+      <description>Article URL: https://www.verysane.ai/p/ai-isnt-that-dangerous Comments URL: https://news.ycombinator.com/item?id=50678186 Points: 59 # Comments: 75</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>English</category>
     </item>
@@ -103,7 +202,7 @@
       <link>https://github.com/RiccardoSottini/AffrescoUI</link>
       <guid isPermaLink="false">ev_qe76rw</guid>
       <pubDate>Sat, 28 Nov 2026 14:09:39 GMT</pubDate>
-      <description>Article URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 89 # Comments: 73</description>
+      <description>Article URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 121 # Comments: 89</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>English</category>
     </item>
@@ -176,105 +275,6 @@
       <guid isPermaLink="false">ev_mbthgy</guid>
       <pubDate>Sat, 28 Nov 2026 12:40:17 GMT</pubDate>
       <description>万平大店越开越多，AI 能填满家电卖场的空场子吗？</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>小红书，没有大门的AI游乐场</title>
-      <link>https://www.tmtpost.com/8221347.html</link>
-      <guid isPermaLink="false">ev_5h10uk</guid>
-      <pubDate>Sat, 28 Nov 2026 12:39:51 GMT</pubDate>
-      <description>AI把做软件变成一种小红书社区表达。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>用Claude证明黎曼猜想的90后数学家，收到了致命威胁</title>
-      <link>https://www.qbitai.com/2026/11/513463.html</link>
-      <guid isPermaLink="false">ev_ahvxze</guid>
-      <pubDate>Sat, 28 Nov 2026 12:25:48 GMT</pubDate>
-      <description>为了证明黎曼猜想，他已经准备了十几年</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>何小鹏的物理AI野心，已经超出了汽车行业</title>
-      <link>https://www.tmtpost.com/8221505.html</link>
-      <guid isPermaLink="false">ev_qv5omc</guid>
-      <pubDate>Sat, 28 Nov 2026 12:04:04 GMT</pubDate>
-      <description>从汽车到人形机器人，小鹏押注物理AI，商业化成为下一道门槛。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</title>
-      <link>https://malspark.com/blog/malicious-gguf-models-hugging-face/</link>
-      <guid isPermaLink="false">ev_oiwr48</guid>
-      <pubDate>Sat, 28 Nov 2026 11:57:04 GMT</pubDate>
-      <description>Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 246 # Comments: 80</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>《黑神话：悟空》制作人冯骥：AI 正在改写一条数百年未变的硬边界，智力首次脱离肉身变资本要素</title>
-      <link>https://www.ithome.com/1/033/986.htm</link>
-      <guid isPermaLink="false">ev_188wlba</guid>
-      <pubDate>Sat, 28 Nov 2026 11:32:55 GMT</pubDate>
-      <description>IT之家 11 月 28 日消息，11 月 27 日，游戏科学创始人 / CEO、《黑神话：悟空》制作人冯骥在其个人公众号“冯骥 Yocar”发表了一篇名为《 后 AI 时代最重要的问题 》的长文，全文约 8000 字。文章发出后，引发全网热议。 冯骥表示，最让自己忧心忡忡的，是 AI 正在改写一条数百年未变的硬边界 —— 智力在历史上第一次脱离肉身，从劳动…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>【数智周报】 黄仁勋回归英伟达，恢复CEO职务；Anthropic CEO以IPO发行价出售337.8万股，套现约2.8亿美元；英伟达暂停向四个东南亚国家出货服务器</title>
-      <link>https://www.tmtpost.com/8221485.html</link>
-      <guid isPermaLink="false">ev_8n0z35</guid>
-      <pubDate>Sat, 28 Nov 2026 10:37:58 GMT</pubDate>
-      <description>（11月23日~11月28日）黄仁勋将于12月3日出席美国国会参议院听证会；马斯克称SpaceX AI已落后对手，出租算力比自研更划算；月之暗面宣布Kimi科研支持计划开放申请</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>将星闪联接、端侧 AI、超高清音视频融入开源鸿蒙，上海海思介绍 Hi-OHOS 平台</title>
-      <link>https://www.ithome.com/1/033/928.htm</link>
-      <guid isPermaLink="false">ev_87zwne</guid>
-      <pubDate>Sat, 28 Nov 2026 09:05:48 GMT</pubDate>
-      <description>IT之家 11 月 28 日消息，2026 开源鸿蒙技术大会今日在南京举行。此次大会上，上海海思重点介绍了基于开源鸿蒙构建的统一 OS 平台 —— Hi-OHOS 。 官方表示，重构百亿 IoT 终端，需要一套系统原生的能力： 有联接 —— 分布式软总线结合星闪硬总线，兑现设备跨品牌跨品类互联互通； 有计算 ——AI 能力内建于系统框架，轻量终端也具备完整 …</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>《黑神话：悟空》制作人冯骥发 8000 字长文谈“后 AI 时代”：如果有一天没有任何工作需要人了，人该怎么办？</title>
-      <link>https://www.ithome.com/1/033/927.htm</link>
-      <guid isPermaLink="false">ev_a4ukkn</guid>
-      <pubDate>Sat, 28 Nov 2026 08:54:34 GMT</pubDate>
-      <description>IT之家 11 月 28 日消息，11 月 27 日，游戏科学创始人、《黑神话：悟空》制作人冯骥在其个人公众号“冯骥 Yocar”发表了一篇名为《后 AI 时代最重要的问题》的长文，全文约 8000 字。文章发出后，引发全网热议。 冯骥在文章开篇提出了一个问题：当人工智能（AI）在生产端大规模取代人类劳动后，整个社会应该如何看待人的价值？他认为， 这就是后 …</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>南京发布鸿蒙智能体三年行动计划：2028 年营收破千亿，集聚企业超 100 家</title>
-      <link>https://www.ithome.com/1/033/920.htm</link>
-      <guid isPermaLink="false">ev_1i0atky</guid>
-      <pubDate>Sat, 28 Nov 2026 08:15:41 GMT</pubDate>
-      <description>IT之家 11 月 28 日消息，《科创板日报》今日报道，南京市今日发布《开源鸿蒙智能体发展行动计划（2026—2028 年）》，部署九项重点任务，涵盖鸿蒙智能体产品发展、生态企业培育、公共服务体系完善、产业园区建设、特色 OPC 社区打造、安全可信技术支撑体系构建、标杆场景打造及人才体系培育等。 按照该行动计划，目标到 2028 年，打造标杆场景超 10 …</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>雅砻江公司与华为获联合国“全球可持续工业 AI 解决方案奖”，方案落地于全球最大水光互补电站</title>
-      <link>https://www.ithome.com/1/033/914.htm</link>
-      <guid isPermaLink="false">ev_g696wd</guid>
-      <pubDate>Sat, 28 Nov 2026 07:52:37 GMT</pubDate>
-      <description>IT之家 11 月 28 日消息，据华为数字能源分享，在联合国工业发展组织 60 周年纪念活动期间，雅砻江流域水电开发有限公司（简称“雅砻江公司”）与华为联合打造的“AI 赋能绿色能源方案”荣获“2026 年全球可持续工业 AI 解决方案奖”。 ▲ 雅砻江公司与华为联合荣获“2026 年全球可持续工业 AI 解决方案奖” 据介绍，该奖项由联合国工业发展组织（…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>上汽荣威家越 07 大定锁单突破 3.5 万台，全系搭载豆包座舱助手</title>
-      <link>https://www.ithome.com/1/033/913.htm</link>
-      <guid isPermaLink="false">ev_12im8mc</guid>
-      <pubDate>Sat, 28 Nov 2026 07:51:47 GMT</pubDate>
-      <description>IT之家 11 月 28 日消息，上汽荣威今日宣布，家越 07 大定锁单突破 35,000 台，全系搭载豆包座舱助手。 据IT之家此前报道，家越 07 于 10 月 23 日上市，限时权益价 11.98 万元起；家越 07 纯电版于 11 月 27 日上市，限时权益价 13.28 万元起。 车型 指导价（万元） 限时权益价（万元） 220 智享版 12.78…</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
     </item>
