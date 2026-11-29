@@ -6,8 +6,89 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 29 Nov 2026 16:48:22 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 23:47:57 GMT</lastBuildDate>
     <ttl>120</ttl>
+    <item>
+      <title>杨立昆：仅靠文本训练 AI 永远无法达到人类水平智能</title>
+      <link>https://www.ithome.com/1/034/261.htm</link>
+      <guid isPermaLink="false">ev_11k92jx</guid>
+      <pubDate>Sun, 29 Nov 2026 23:33:03 GMT</pubDate>
+      <description>IT之家 11 月 30 日消息，知名人工智能研究者杨立昆（Yann LeCun）正在反驳业界对扩大文本型 LLM（大语言模型的简称）规模的严重依赖。他认为，只用书面数据训练系统，永远不可能产生达到人类水平的智能。在近日的一次访谈中，杨立昆用一个简单的计算说明文本数据集相比人类感官经验有多么有限，并称最大的 AI 模型只相当于一个幼儿的视觉输入量。 “一个典…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>IT早报 1130：苹果 iPhone Duo 内屏开裂不再默认整机换新；爱玛科技加入华为鸿图计划；张朝阳庆幸搜狐没做大模型；酷态科 10 号 Ultra 充电器补偿方案落地...</title>
+      <link>https://www.ithome.com/1/034/258.htm</link>
+      <guid isPermaLink="false">ev_srap5p</guid>
+      <pubDate>Sun, 29 Nov 2026 23:21:46 GMT</pubDate>
+      <description>“IT早报”时间，大家好，现在是 2026 年 11 月 30 日星期一，今天的重要科技资讯有： 1. iPhone Duo 内屏开裂售后政策调整，苹果优先维修而非整机换新 苹果对 iPhone Duo 内屏开裂的售后策略已改变，现在优先维修而非直接换机。维修配件已可订购，涉及内屏、铰链总成及电池。购买 AppleCare+ 的用户仍可付费 99 美元申请快…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>【钛晨报】证监会：会同有关方面抓紧研究出台相关增量政策；融资保证金比例下限降低至80%，11月30日起实施；马斯克抛出“百万倍市值”设想，SpaceX与特斯拉合并提速</title>
+      <link>https://www.tmtpost.com/8221967.html</link>
+      <guid isPermaLink="false">ev_1lszp6o</guid>
+      <pubDate>Sun, 29 Nov 2026 23:20:00 GMT</pubDate>
+      <description>娃哈哈下沙基地多条生产线暂停；OpenAI正式反诉苹果，指控其获取未发布硬件机密、施压供应商限制合作；国常会定调后，资本市场持续回暖有望获支撑；中国加快构建汽车行业智能制造标准体系；央行：研究建立在特定情景下向非银机构提供流动性的机制性安排，发挥好两项支持资本市场的货币政策工具作用；今年以来沪深两市新增披露近千单回购计划，预计回购金额上限超3000亿元；港股…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Linux 7.4 内核安全漏洞报告流程文档完成改写：建议新手一开始只提交一份</title>
+      <link>https://www.ithome.com/1/034/250.htm</link>
+      <guid isPermaLink="false">ev_nbhzxx</guid>
+      <pubDate>Sun, 29 Nov 2026 22:55:45 GMT</pubDate>
+      <description>IT之家 11 月 30 日消息，就在 Linux 7.4-rc5 版本即将于今天晚些时候发布之前，一份关于内核安全漏洞报告流程的文档刚刚完成了改写。 维利 · 塔罗（Willy Tarreau）重写了 security-bugs.rst 这份文档，内容说明什么情况算安全漏洞、如何为上流内核开发者准备安全漏洞报告、如何在找漏洞时负责任地使用 AI、如何确定应…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>From smart contact lenses to smart bandages, tech is getting closer to the human body</title>
+      <link>https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/</link>
+      <guid isPermaLink="false">ev_1loa3iv</guid>
+      <pubDate>Sun, 29 Nov 2026 21:54:57 GMT</pubDate>
+      <description>Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>MIT cryptography workshop had a panel on &quot;Understanding the Anthropic results&quot;</title>
+      <link>https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3</link>
+      <guid isPermaLink="false">ev_1cojjju</guid>
+      <pubDate>Sun, 29 Nov 2026 21:46:02 GMT</pubDate>
+      <description>Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3 Comments URL: https://news.ycombinator.com/item?id=50692564 Points: 211 …</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>Jensen Huang scheduled to testify before Congress this week</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week</link>
+      <guid isPermaLink="false">ev_2z9go9</guid>
+      <pubDate>Sun, 29 Nov 2026 21:43:48 GMT</pubDate>
+      <description>Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of selec…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>Whatever you do with AI, don’t use it to secretly record your dates</title>
+      <link>https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/</link>
+      <guid isPermaLink="false">ev_qnh0kg</guid>
+      <pubDate>Sun, 29 Nov 2026 21:29:31 GMT</pubDate>
+      <description>A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>Anthropic has made a major breakthrough in theoretical cryptanalysis</title>
+      <link>https://twitter.com/AndrewCurran_/status/2127127873802911864</link>
+      <guid isPermaLink="false">ev_aecz4p</guid>
+      <pubDate>Sun, 29 Nov 2026 19:54:02 GMT</pubDate>
+      <description>Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864 Comments URL: https://news.ycombinator.com/item?id=50691466 Points: 120 # Comments: 66</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
     <item>
       <title>Rocket, an Indian rival to Lovable and Replit, is shutting down</title>
       <link>https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/</link>
@@ -76,7 +157,7 @@
       <link>https://pequalnp.com/pnp</link>
       <guid isPermaLink="false">ev_6eq14y</guid>
       <pubDate>Sun, 29 Nov 2026 13:43:04 GMT</pubDate>
-      <description>Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 79 # Comments: 71</description>
+      <description>Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 92 # Comments: 87</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>English</category>
     </item>
@@ -196,87 +277,6 @@
       <description>怕是要被Claude给搅黄了</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
-    </item>
-    <item>
-      <title>AI破解黎曼猜想后，提问成了人类最后的堡垒</title>
-      <link>https://www.tmtpost.com/8221788.html</link>
-      <guid isPermaLink="false">ev_15f65xj</guid>
-      <pubDate>Sun, 29 Nov 2026 04:13:09 GMT</pubDate>
-      <description>答案泛滥的时代，好问题最值钱</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>国产芯片涨出历史最高，国产算力开启“挑大梁”时代？</title>
-      <link>https://www.tmtpost.com/8221633.html</link>
-      <guid isPermaLink="false">ev_1liluwg</guid>
-      <pubDate>Sun, 29 Nov 2026 04:09:29 GMT</pubDate>
-      <description>穷则变，变则通，通则久。对于国产芯片而言，外部把能租、能转、能绕的几条路一条条收走，剩下的选择就只剩自己把东西造出来。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>阿里扩大北美AI顶尖人才招聘，Qwen团队今年新增数百人</title>
-      <link>https://www.tmtpost.com/8220872.html</link>
-      <guid isPermaLink="false">ev_12javqg</guid>
-      <pubDate>Sun, 29 Nov 2026 04:09:19 GMT</pubDate>
-      <description>阿里计划在北美吸纳数百名AI研究员。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错</title>
-      <link>https://www.qbitai.com/2026/11/513611.html</link>
-      <guid isPermaLink="false">ev_1nkp7dn</guid>
-      <pubDate>Sun, 29 Nov 2026 03:30:12 GMT</pubDate>
-      <description>马斯克：亟需反内鬼机制</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>Claude 被指刻意破坏用户 AI 研究工作，Anthropic 回应属过度谨慎并非蓄意干扰</title>
-      <link>https://www.ithome.com/1/034/067.htm</link>
-      <guid isPermaLink="false">ev_ulj3eh</guid>
-      <pubDate>Sun, 29 Nov 2026 02:19:40 GMT</pubDate>
-      <description>IT之家 11 月 29 日消息，这个周末 Anthropic 一直在回应外界的指责，有说法称该公司的对话模型 Claude 会刻意干扰特定类型的工作。 Anthropic 传播团队成员埃德温 · 阿布斯（Edwin Arbus）表示：“Claude 并没有经过相关训练来破坏用户的工作。没错，它有时会出错，其他 AI 智能体也可能识别出这些错误，但这不属于蓄…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>戴尔高管：早年 AI PC 或操之过急，现在比以往更真实</title>
-      <link>https://www.ithome.com/1/034/031.htm</link>
-      <guid isPermaLink="false">ev_13ognqq</guid>
-      <pubDate>Sat, 28 Nov 2026 23:08:44 GMT</pubDate>
-      <description>IT之家 11 月 29 日消息，早在 Copilot+ PC 出现之前，微软和其合作伙伴就已经在推销可跑本地模型的“AI PC”了，只是那时搭载的神经网络处理器（NPU）性能更弱。到了 Copilot+ PC，微软的说法变成 AI 终于在你的电脑上落了地。戴尔此前也曾承诺带来“突破性的 AI 体验”，但当时这个承诺并没有兑现多少。2026 年 1 月，戴尔…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>Anthropic denies that Claude is ‘trained to sabotage work’</title>
-      <link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
-      <guid isPermaLink="false">ev_nkli1v</guid>
-      <pubDate>Sat, 28 Nov 2026 20:45:00 GMT</pubDate>
-      <description>Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>Character.ai Bankruptcy Auctions 21M Users' Private Conversations</title>
-      <link>https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/</link>
-      <guid isPermaLink="false">ev_1ss2j68</guid>
-      <pubDate>Sat, 28 Nov 2026 20:10:36 GMT</pubDate>
-      <description>Article URL: https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/ Comments URL: https://news.ycombinator.com/item?id=50681538 Points: 72 # Comments: 17</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>Samsung is testing a feature that changes the angle of photos you’ve already taken</title>
-      <link>https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera</link>
-      <guid isPermaLink="false">ev_1044v8b</guid>
-      <pubDate>Sat, 28 Nov 2026 18:54:58 GMT</pubDate>
-      <description>Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is pa…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
     </item>
   </channel>
 </rss>
