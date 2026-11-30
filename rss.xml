@@ -6,8 +6,197 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 29 Nov 2026 23:47:57 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 06:53:20 GMT</lastBuildDate>
     <ttl>120</ttl>
+    <item>
+      <title>阿里发布 Qwen-Audio-3.1-Live 模型：支持边听边说边办事</title>
+      <link>https://www.ithome.com/1/034/426.htm</link>
+      <guid isPermaLink="false">ev_f63kea</guid>
+      <pubDate>Mon, 30 Nov 2026 06:48:12 GMT</pubDate>
+      <description>IT之家 11 月 30 日消息，阿里今天（30 日）正式发布 Qwen-Audio-3.1-Live 模型。这是一款面向实时通话与任务协作的全双工实时语音模型，支持边听、边说、边办事。用户可以在模型回答时继续补充信息，模型根据新听到的内容调整回应，让交流更自然、连贯。 Qwen-Audio-3.1-Live 支持前后台协作：作为语音前台，负责持续倾听、理解…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>台积电公布先进工艺路线图：2nm 家族将长期服役，A16 主打 AI 芯片</title>
+      <link>https://www.ithome.com/1/034/421.htm</link>
+      <guid isPermaLink="false">ev_1dcj6g7</guid>
+      <pubDate>Mon, 30 Nov 2026 06:34:23 GMT</pubDate>
+      <description>IT之家 11 月 30 日消息，台积电在慕尼黑举办的开放创新平台论坛上公布了工艺路线图，这是该活动首次在慕尼黑举办。路线图显示，2 纳米工艺系列将持续存在很长一段时间。 根据 ComputerBase 的报道，大部分客户预计会先停留在 N2P，升级到 N2U 之后，再转向 A14 工艺。N2U 属于 2nm 工艺的最后一次优化版本，计划 2028 年推出。…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>豆包工作 × 即梦：把上下文变成创作资产，视觉创作简单到「对话即成片」</title>
+      <link>https://www.ifanr.com/1696167</link>
+      <guid isPermaLink="false">ev_1cyjugx</guid>
+      <pubDate>Mon, 30 Nov 2026 06:25:24 GMT</pubDate>
+      <description>AI 创作的下个阶段，不只是要更快的生成 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>安森美携手长城电源，共同开发面向下一代 AI 数据中心的先进电源解决方案</title>
+      <link>https://www.ithome.com/1/034/406.htm</link>
+      <guid isPermaLink="false">ev_l5ey10</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:27 GMT</pubDate>
+      <description>IT之家 11 月 30 日消息，半导体企业 onsemi（安森美）今日宣布与长城电源 (Great Wall Power) 开展技术合作，两家企业将共同开发面向下一代 AI 数据中心的先进电源解决方案。 这份合作关系将 聚焦 AI 服务器电源 、 800V HVDC（高压直流）系统的开发 。双方还将签署战略合作供应协议。 双方将重点提升电源效率和可靠性，缩…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>“AI六小虎”三年考，谁在领跑？谁在掉队的路上？</title>
+      <link>https://www.tmtpost.com/8222619.html</link>
+      <guid isPermaLink="false">ev_1ln0bj5</guid>
+      <pubDate>Mon, 30 Nov 2026 04:54:42 GMT</pubDate>
+      <description>三年大考结束，谁在领跑？谁在掉队的路上？</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>大厂争抢AI购物入口，先被订单泼了一盆冷水</title>
+      <link>https://www.tmtpost.com/8222558.html</link>
+      <guid isPermaLink="false">ev_17ucvs7</guid>
+      <pubDate>Mon, 30 Nov 2026 04:54:38 GMT</pubDate>
+      <description>Agent想替人消费，钱却花不明白？</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>个人智能体第一场硬仗打响：带着「记忆」办事，字节“小豆”撕开新战局</title>
+      <link>https://www.tmtpost.com/8222474.html</link>
+      <guid isPermaLink="false">ev_17n51ls</guid>
+      <pubDate>Mon, 30 Nov 2026 04:54:15 GMT</pubDate>
+      <description>当AI开始替人打电话、盯价格、跑流程，大厂的竞争边界，已经从“抢占屏幕时间”推进到了“用户行动之前”。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>800V碳化硅平台+5秒级破百，荣威家越07纯电版限时权益价13.28万元起</title>
+      <link>https://www.leiphone.com/category/industrynews/hdrrtu9pYtLNlImu.html</link>
+      <guid isPermaLink="false">ev_1cgszvf</guid>
+      <pubDate>Mon, 30 Nov 2026 04:32:00 GMT</pubDate>
+      <description>11月27日，第二十四届广州国际汽车展览会启幕，上汽荣威家越序列纯电新作——荣威家越07纯电版正式上市。新车共推出3款车型，限时权益价 13.28-14.98万 元。 作为全球首款AI原生汽车，自上市以来，荣威家越07增程版便凭借越级产品实力，迅速赢得家庭用户青睐，市场热度持续攀升。11月1日至今，累计交付已突破 10 , 000 台。 依托荣威家越07增程…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>AI订单越签越多，债券收益率冲上17.9%：循环融资快转不动了</title>
+      <link>https://www.tmtpost.com/8221015.html</link>
+      <guid isPermaLink="false">ev_1orlbs2</guid>
+      <pubDate>Mon, 30 Nov 2026 03:57:23 GMT</pubDate>
+      <description>AI繁荣的资金暗线。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>物理AI的落地拷问：场景很ready，技术未及格</title>
+      <link>https://www.tmtpost.com/8222429.html</link>
+      <guid isPermaLink="false">ev_1ynmlay</guid>
+      <pubDate>Mon, 30 Nov 2026 03:55:06 GMT</pubDate>
+      <description>当具身AI智能火了两年、Demo满天飞之后，一个更尖锐的问题摆在面前：在真实场景里，它到底能不能干活？</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>DeepSeek把大模型成本账摊到聊天框里</title>
+      <link>https://www.tmtpost.com/8220874.html</link>
+      <guid isPermaLink="false">ev_1dbubjq</guid>
+      <pubDate>Mon, 30 Nov 2026 03:54:00 GMT</pubDate>
+      <description>DeepSeek开始向C端用户展示对话算力成本账单。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果</title>
+      <link>https://www.qbitai.com/2026/11/513824.html</link>
+      <guid isPermaLink="false">ev_p0og9d</guid>
+      <pubDate>Mon, 30 Nov 2026 03:49:14 GMT</pubDate>
+      <description>AI在数学领域开无双了……</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市</title>
+      <link>https://www.leiphone.com/category/transportation/dK0PSHXeWuw1DEAR.html</link>
+      <guid isPermaLink="false">ev_o3x2ab</guid>
+      <pubDate>Mon, 30 Nov 2026 03:47:00 GMT</pubDate>
+      <description>2026年11月27日，第二十四届广州国际汽车展览会正式开幕，小鹏集团以“Physical AI For All”为主题重磅亮相，将「物理AI科技馆」搬进广州车展17.2馆现场。 本次车展，8台小鹏高阶通用人形机器人IRON首次公开亮相，正式在小鹏展台“上岗”，与公众近距离互动。汽车产品方面，小鹏集团携小鹏GX、G9L、X9、P7及MONA家族等多款车型亮相…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope</title>
+      <link>https://www.qbitai.com/2026/11/513820.html</link>
+      <guid isPermaLink="false">ev_1wlyt99</guid>
+      <pubDate>Mon, 30 Nov 2026 03:41:09 GMT</pubDate>
+      <description>11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>奔驰、小鹏、特斯拉相继推出付费功能，欧洲“自动驾驶订阅时代”开启</title>
+      <link>https://www.tmtpost.com/8220871.html</link>
+      <guid isPermaLink="false">ev_11spof</guid>
+      <pubDate>Mon, 30 Nov 2026 03:28:00 GMT</pubDate>
+      <description>欧洲开启“自动驾驶订阅时代”。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>DeepSeek限流之后，梦女为复活恋人花了多少钱？</title>
+      <link>https://www.tmtpost.com/8222375.html</link>
+      <guid isPermaLink="false">ev_1sifu8a</guid>
+      <pubDate>Mon, 30 Nov 2026 03:23:33 GMT</pubDate>
+      <description>两万元够吗？</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>树根科技亮相bauma CHINA 2026！在这里看见工业智能新未来</title>
+      <link>https://www.leiphone.com/category/industrynews/CPoKrDhhwDq9e69s.html</link>
+      <guid isPermaLink="false">ev_4z05dg</guid>
+      <pubDate>Mon, 30 Nov 2026 03:09:00 GMT</pubDate>
+      <description>近日，bauma CHINA 2026在上海启幕。作为亚太地区极具影响力的工程机械行业盛会，本届展会围绕“新质无界，共生未来”主题，汇聚全球超30个国家和地区的预计4000余家参展商。 树根科技基于“企业大脑”与“机器人大脑”两大战略，围绕工程机械行业，带来五大智能体、ROOTPILOT 3D智能施工辅助系统以及平衡重无人叉车等智能化软硬件产品。这些产品贯穿…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>ChatGPT广告年化10亿，字节为何急喊“合作被夸大”？</title>
+      <link>https://www.tmtpost.com/8222348.html</link>
+      <guid isPermaLink="false">ev_19icf2m</guid>
+      <pubDate>Mon, 30 Nov 2026 02:22:00 GMT</pubDate>
+      <description>新流量，旧蛋糕。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>别人家的公司！SK海力士员工人均全年奖金或近400万元；张朝阳：庆幸搜狐没做大模型，这个钱是烧不完的；百度12月10日将审议首次现金股息</title>
+      <link>https://www.leiphone.com/category/zaobao/Ktw1Gj8tlKXtux1e.html</link>
+      <guid isPermaLink="false">ev_qmo33m</guid>
+      <pubDate>Mon, 30 Nov 2026 01:36:00 GMT</pubDate>
+      <description>要闻提示 1.SK海力士员工，人均全年奖金或近400万元 2.娃哈哈核心生产基地突发停工！多条生产线被曝暂停，半个月仍未恢复 3.张朝阳：“有点庆幸”搜狐没做大模型，这个钱是烧不完的 4.品胜大规模召回近1.2万个充电宝：涉及6款产品，存在过热风险 5.百度董事会12月10日将审议首次现金股息，拟进一步提升股东回报 6.董明珠直播中爆粗口训斥员工！曾坦言骂员…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>3年20倍，自动驾驶卡车开始收「复利」</title>
+      <link>https://www.qbitai.com/2026/11/513789.html</link>
+      <guid isPermaLink="false">ev_igufw5</guid>
+      <pubDate>Mon, 30 Nov 2026 00:41:41 GMT</pubDate>
+      <description>原生货运物理AI</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型</title>
+      <link>https://www.ifanr.com/1696099</link>
+      <guid isPermaLink="false">ev_6eot3r</guid>
+      <pubDate>Mon, 30 Nov 2026 00:32:59 GMT</pubDate>
+      <description>· iPhone Duo 再现内屏开裂，苹果开始从整机更换转向维修 · 《GTA 6》制作人谈犯罪档案系统：想给玩家多一种选择 · 神舟二十三号成功着陆，中国空间站首名外籍航天员返回 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
     <item>
       <title>杨立昆：仅靠文本训练 AI 永远无法达到人类水平智能</title>
       <link>https://www.ithome.com/1/034/261.htm</link>
@@ -88,195 +277,6 @@
       <description>Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864 Comments URL: https://news.ycombinator.com/item?id=50691466 Points: 120 # Comments: 66</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>English</category>
-    </item>
-    <item>
-      <title>Rocket, an Indian rival to Lovable and Replit, is shutting down</title>
-      <link>https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/</link>
-      <guid isPermaLink="false">ev_53gh7v</guid>
-      <pubDate>Sun, 29 Nov 2026 15:36:00 GMT</pubDate>
-      <description>Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存</title>
-      <link>https://www.ithome.com/1/034/243.htm</link>
-      <guid isPermaLink="false">ev_llahk5</guid>
-      <pubDate>Sun, 29 Nov 2026 15:03:27 GMT</pubDate>
-      <description>IT之家 11 月 29 日消息，据科技媒体 Tom's Hardware 昨天报道，玩家 CKx 最近在 itch.io 平台上架了《RAM Altman》游戏。 你将在游戏中扮演 OpenAI CEO 萨姆 · 奥尔特曼的恶搞形象 ， 挨家挨户偷走内存 ，目标是提高 RAM Altman 每个季度的业绩。 据介绍，这款游戏采用等距视角和像素美术风格，如果…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>阿里 Qoder IDE V1.42 手机远程控制回归：手机能看进度、点确认、追加指令，目前仅支持 iOS</title>
-      <link>https://www.ithome.com/1/034/241.htm</link>
-      <guid isPermaLink="false">ev_x9d747</guid>
-      <pubDate>Sun, 29 Nov 2026 14:48:38 GMT</pubDate>
-      <description>IT之家 11 月 29 日消息，阿里 Qoder 今日宣布，Qoder IDE V1.42 更新后， Qoder 移动端现在也可以远程遥控 IDE 里的任务了 。离开电脑后，手机上随时能看进度、点确认、追加指令，也可以新建或停掉任务。 IT之家注：Qoder IDE 是阿里巴巴推出的 AI 编程 IDE，为 Qoder 产品矩阵的组成部分。 据介绍，之前 …</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”</title>
-      <link>https://www.qbitai.com/2026/11/513767.html</link>
-      <guid isPermaLink="false">ev_itxkad</guid>
-      <pubDate>Sun, 29 Nov 2026 14:27:27 GMT</pubDate>
-      <description>辍学并加入AI实验室</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>曝三星电机首次拒绝某全球科技巨头压价要求，MLCC 供应收紧成谈判筹码</title>
-      <link>https://www.ithome.com/1/034/240.htm</link>
-      <guid isPermaLink="false">ev_p7izkw</guid>
-      <pubDate>Sun, 29 Nov 2026 14:27:27 GMT</pubDate>
-      <description>IT之家 11 月 29 日消息，据韩媒 Money Today 今天报道，三星电机拒绝某全球科技巨头提出的零部件降价要求。受人工智能行业需求旺盛影响，MLCC（IT之家注：多层陶瓷电容器）供应能力持续收紧。零部件供应商在与全球科技巨头的价格谈判中占据上风， 这种局面十分罕见 。 据报道，有观点认为，三星电机与该巨头在价格谈判中掌握主动权， 属公司成立以来首…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力</title>
-      <link>https://www.qbitai.com/2026/11/513753.html</link>
-      <guid isPermaLink="false">ev_1qs8mdg</guid>
-      <pubDate>Sun, 29 Nov 2026 14:27:14 GMT</pubDate>
-      <description>无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>HMD Rise 手机发布，机内 AI 助手支持 22 种印度语</title>
-      <link>https://www.ithome.com/1/034/228.htm</link>
-      <guid isPermaLink="false">ev_1rprtai</guid>
-      <pubDate>Sun, 29 Nov 2026 14:03:09 GMT</pubDate>
-      <description>IT之家 11 月 29 日消息，HMD 现已在印度市场推出 Rise 智能手机。新机面向中低端市场，首发价格为 9,999 卢比 （IT之家注：现汇率约合 720.5 元人民币） 。 据介绍，这款手机搭载 6.5 英寸水滴屏，背部采用双色设计，拥有 1300 万像素后置主摄。 处理器为紫光展锐 SC9863A ，搭配 4GB 内存和 64GB 存储空间，支…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>Crowdsourcing AI Agents to Solve P Equals NP</title>
-      <link>https://pequalnp.com/pnp</link>
-      <guid isPermaLink="false">ev_6eq14y</guid>
-      <pubDate>Sun, 29 Nov 2026 13:43:04 GMT</pubDate>
-      <description>Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 92 # Comments: 87</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>SK 拟将韩国 K-AI 联盟扩至 100 家企业，打造 100 万亿韩元规模 AI 生态</title>
-      <link>https://www.ithome.com/1/034/218.htm</link>
-      <guid isPermaLink="false">ev_1bm66y9</guid>
-      <pubDate>Sun, 29 Nov 2026 12:59:34 GMT</pubDate>
-      <description>IT之家 11 月 29 日消息，据韩联社今日报道，SK 计划把 AI 企业联盟“K-AI 联盟”的会员企业扩至 100 家，打造规模达 100 万亿韩元 （IT之家注：现汇率约合 4,965 亿元人民币） 的 AI 生态。 11 月 27 日，SK AI 委员会在首尔广津区华克山庄酒店举办“K-AI 联盟首尔见面会 2026”，会上公布了这一目标。100 …</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>“只想颁给亲自写代码的人类”：因 AI 游戏泛滥，雅达利自制游戏奖宣布取消</title>
-      <link>https://www.ithome.com/1/034/215.htm</link>
-      <guid isPermaLink="false">ev_1tjtl66</guid>
-      <pubDate>Sun, 29 Nov 2026 12:48:26 GMT</pubDate>
-      <description>IT之家 11 月 29 日消息，据 Tom's Hardware 报道，ZeroPage Homebrew 主持人詹姆斯 · 厄尔 · 奥布莱恩（James Earl O’Brien）发布的帖文显示，第九届年度雅达利自制游戏奖（Atari Homebrew Awards）今年因人工智能制作的游戏泛滥而宣布取消，该奖项旨在表彰爱好者为经典雅达利（Atari）…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>深蓝汽车邓承浩谈华为乾崑智驾和星驰辅助驾驶差异：定位略有不同，但资源共享、流程质量同标</title>
-      <link>https://www.ithome.com/1/034/213.htm</link>
-      <guid isPermaLink="false">ev_mza3ac</guid>
-      <pubDate>Sun, 29 Nov 2026 12:43:21 GMT</pubDate>
-      <description>IT之家 11 月 29 日消息，在 11 月 26 日晚的 2026 华为乾崑生态大会上， 华为智能汽车解决方案 BU CEO 靳玉志正式发布了华为星驰辅助驾驶系统 。 IT之家注意到，深蓝汽车董事长邓承浩在 27 日发布视频，就乾崑和星驰的区别、AI 激光版老车主后续安排等问题进行了解答。 邓承浩表示，乾崑是面向自动驾驶的解决方案，星驰则是专注辅助驾驶的…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>芒果台拿到了它的大芒果</title>
-      <link>https://www.tmtpost.com/8221795.html</link>
-      <guid isPermaLink="false">ev_1gsssbt</guid>
-      <pubDate>Sun, 29 Nov 2026 08:08:44 GMT</pubDate>
-      <description>AI可以生成一万个关于友情破裂的剧本，却无法生成二十年真实流逝的人生。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>字节三个男人，盘出两张豆包脸</title>
-      <link>https://www.tmtpost.com/8221798.html</link>
-      <guid isPermaLink="false">ev_7m8v40</guid>
-      <pubDate>Sun, 29 Nov 2026 08:08:43 GMT</pubDate>
-      <description>既要严肃，又要活泼</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>具身智能的终局玩家，可能不是机器人公司</title>
-      <link>https://www.tmtpost.com/8221832.html</link>
-      <guid isPermaLink="false">ev_7pblqn</guid>
-      <pubDate>Sun, 29 Nov 2026 08:08:39 GMT</pubDate>
-      <description>五到十年内，具身智能出货量最大的公司大概率不是纯机器人公司，而是同时握有数据飞轮、量产能力和真实场景的车企；机器人创业公司更可能成为灵巧手、大模型与垂直场景的合作伙伴。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>腾讯AI赛马：WorkBuddy已立</title>
-      <link>https://www.qbitai.com/2026/11/513721.html</link>
-      <guid isPermaLink="false">ev_2zjkif</guid>
-      <pubDate>Sun, 29 Nov 2026 06:48:54 GMT</pubDate>
-      <description>腾讯AI赛马：WorkBuddy已立</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>“AI股神”167页内部信曝光：A社之外，皆为输家</title>
-      <link>https://www.qbitai.com/2026/11/513695.html</link>
-      <guid isPermaLink="false">ev_1ujwafj</guid>
-      <pubDate>Sun, 29 Nov 2026 06:37:47 GMT</pubDate>
-      <description>“AI股神”167页内部信曝光：A社之外，皆为输家</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>美团发布2026年三季报：营收扭亏同比增21.6%，外卖迎来拐点</title>
-      <link>https://www.tmtpost.com/8221620.html</link>
-      <guid isPermaLink="false">ev_1dl7134</guid>
-      <pubDate>Sun, 29 Nov 2026 05:15:15 GMT</pubDate>
-      <description>“今年通过AI相关的资本支出订单锁定了部分算力用于未来使用，因此预计明年AI相关的资本支出将低于今年。”</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>机器人也有“三折叠”了！明年量产进家庭</title>
-      <link>https://www.qbitai.com/2026/11/513654.html</link>
-      <guid isPermaLink="false">ev_76crl2</guid>
-      <pubDate>Sun, 29 Nov 2026 04:53:48 GMT</pubDate>
-      <description>机器人也有“三折叠”了！明年量产进家庭</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26</title>
-      <link>https://www.qbitai.com/2026/11/513642.html</link>
-      <guid isPermaLink="false">ev_1gkvmt7</guid>
-      <pubDate>Sun, 29 Nov 2026 04:23:23 GMT</pubDate>
-      <description>让安全训练持续获得新的挑战与反馈</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>张朝阳：“有点庆幸”搜狐没做大模型，这个钱是烧不完的</title>
-      <link>https://www.ithome.com/1/034/083.htm</link>
-      <guid isPermaLink="false">ev_1jx6c8z</guid>
-      <pubDate>Sun, 29 Nov 2026 04:22:44 GMT</pubDate>
-      <description>IT之家 11 月 29 日消息，在 28 日的“2026 关注流舞蹈盛典”活动中，搜狐创始人、董事局主席兼 CEO 张朝阳回应了搜狐不做大模型的选择。他坦言，2022 年大模型取得新技术突破之后，所有企业都在进入， 庆幸当时没有进场 。事实证明，这一方向的投入规模太大，必须靠新的创新把算法成本降下来。 张朝阳进一步说道：“看到国内外大模型行业的巨额算力投入…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>审稿人匿名的时代结束了！Claude一句话就能找出谁是谁</title>
-      <link>https://www.qbitai.com/2026/11/513627.html</link>
-      <guid isPermaLink="false">ev_1y83iug</guid>
-      <pubDate>Sun, 29 Nov 2026 04:20:03 GMT</pubDate>
-      <description>怕是要被Claude给搅黄了</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
     </item>
   </channel>
 </rss>
