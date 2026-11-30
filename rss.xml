@@ -6,277 +6,277 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 06:53:20 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:55:22 GMT</lastBuildDate>
     <ttl>120</ttl>
     <item>
-      <title>阿里发布 Qwen-Audio-3.1-Live 模型：支持边听边说边办事</title>
-      <link>https://www.ithome.com/1/034/426.htm</link>
-      <guid isPermaLink="false">ev_f63kea</guid>
-      <pubDate>Mon, 30 Nov 2026 06:48:12 GMT</pubDate>
-      <description>IT之家 11 月 30 日消息，阿里今天（30 日）正式发布 Qwen-Audio-3.1-Live 模型。这是一款面向实时通话与任务协作的全双工实时语音模型，支持边听、边说、边办事。用户可以在模型回答时继续补充信息，模型根据新听到的内容调整回应，让交流更自然、连贯。 Qwen-Audio-3.1-Live 支持前后台协作：作为语音前台，负责持续倾听、理解…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>台积电公布先进工艺路线图：2nm 家族将长期服役，A16 主打 AI 芯片</title>
-      <link>https://www.ithome.com/1/034/421.htm</link>
-      <guid isPermaLink="false">ev_1dcj6g7</guid>
-      <pubDate>Mon, 30 Nov 2026 06:34:23 GMT</pubDate>
-      <description>IT之家 11 月 30 日消息，台积电在慕尼黑举办的开放创新平台论坛上公布了工艺路线图，这是该活动首次在慕尼黑举办。路线图显示，2 纳米工艺系列将持续存在很长一段时间。 根据 ComputerBase 的报道，大部分客户预计会先停留在 N2P，升级到 N2U 之后，再转向 A14 工艺。N2U 属于 2nm 工艺的最后一次优化版本，计划 2028 年推出。…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>豆包工作 × 即梦：把上下文变成创作资产，视觉创作简单到「对话即成片」</title>
-      <link>https://www.ifanr.com/1696167</link>
-      <guid isPermaLink="false">ev_1cyjugx</guid>
-      <pubDate>Mon, 30 Nov 2026 06:25:24 GMT</pubDate>
-      <description>AI 创作的下个阶段，不只是要更快的生成 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>安森美携手长城电源，共同开发面向下一代 AI 数据中心的先进电源解决方案</title>
-      <link>https://www.ithome.com/1/034/406.htm</link>
-      <guid isPermaLink="false">ev_l5ey10</guid>
-      <pubDate>Mon, 30 Nov 2026 06:00:27 GMT</pubDate>
-      <description>IT之家 11 月 30 日消息，半导体企业 onsemi（安森美）今日宣布与长城电源 (Great Wall Power) 开展技术合作，两家企业将共同开发面向下一代 AI 数据中心的先进电源解决方案。 这份合作关系将 聚焦 AI 服务器电源 、 800V HVDC（高压直流）系统的开发 。双方还将签署战略合作供应协议。 双方将重点提升电源效率和可靠性，缩…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>“AI六小虎”三年考，谁在领跑？谁在掉队的路上？</title>
-      <link>https://www.tmtpost.com/8222619.html</link>
-      <guid isPermaLink="false">ev_1ln0bj5</guid>
-      <pubDate>Mon, 30 Nov 2026 04:54:42 GMT</pubDate>
-      <description>三年大考结束，谁在领跑？谁在掉队的路上？</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>大厂争抢AI购物入口，先被订单泼了一盆冷水</title>
-      <link>https://www.tmtpost.com/8222558.html</link>
-      <guid isPermaLink="false">ev_17ucvs7</guid>
-      <pubDate>Mon, 30 Nov 2026 04:54:38 GMT</pubDate>
-      <description>Agent想替人消费，钱却花不明白？</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>个人智能体第一场硬仗打响：带着「记忆」办事，字节“小豆”撕开新战局</title>
-      <link>https://www.tmtpost.com/8222474.html</link>
-      <guid isPermaLink="false">ev_17n51ls</guid>
-      <pubDate>Mon, 30 Nov 2026 04:54:15 GMT</pubDate>
-      <description>当AI开始替人打电话、盯价格、跑流程，大厂的竞争边界，已经从“抢占屏幕时间”推进到了“用户行动之前”。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>800V碳化硅平台+5秒级破百，荣威家越07纯电版限时权益价13.28万元起</title>
-      <link>https://www.leiphone.com/category/industrynews/hdrrtu9pYtLNlImu.html</link>
-      <guid isPermaLink="false">ev_1cgszvf</guid>
-      <pubDate>Mon, 30 Nov 2026 04:32:00 GMT</pubDate>
-      <description>11月27日，第二十四届广州国际汽车展览会启幕，上汽荣威家越序列纯电新作——荣威家越07纯电版正式上市。新车共推出3款车型，限时权益价 13.28-14.98万 元。 作为全球首款AI原生汽车，自上市以来，荣威家越07增程版便凭借越级产品实力，迅速赢得家庭用户青睐，市场热度持续攀升。11月1日至今，累计交付已突破 10 , 000 台。 依托荣威家越07增程…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>AI订单越签越多，债券收益率冲上17.9%：循环融资快转不动了</title>
-      <link>https://www.tmtpost.com/8221015.html</link>
-      <guid isPermaLink="false">ev_1orlbs2</guid>
-      <pubDate>Mon, 30 Nov 2026 03:57:23 GMT</pubDate>
-      <description>AI繁荣的资金暗线。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>物理AI的落地拷问：场景很ready，技术未及格</title>
-      <link>https://www.tmtpost.com/8222429.html</link>
-      <guid isPermaLink="false">ev_1ynmlay</guid>
-      <pubDate>Mon, 30 Nov 2026 03:55:06 GMT</pubDate>
-      <description>当具身AI智能火了两年、Demo满天飞之后，一个更尖锐的问题摆在面前：在真实场景里，它到底能不能干活？</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>DeepSeek把大模型成本账摊到聊天框里</title>
-      <link>https://www.tmtpost.com/8220874.html</link>
-      <guid isPermaLink="false">ev_1dbubjq</guid>
-      <pubDate>Mon, 30 Nov 2026 03:54:00 GMT</pubDate>
-      <description>DeepSeek开始向C端用户展示对话算力成本账单。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果</title>
-      <link>https://www.qbitai.com/2026/11/513824.html</link>
-      <guid isPermaLink="false">ev_p0og9d</guid>
-      <pubDate>Mon, 30 Nov 2026 03:49:14 GMT</pubDate>
-      <description>AI在数学领域开无双了……</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市</title>
-      <link>https://www.leiphone.com/category/transportation/dK0PSHXeWuw1DEAR.html</link>
-      <guid isPermaLink="false">ev_o3x2ab</guid>
-      <pubDate>Mon, 30 Nov 2026 03:47:00 GMT</pubDate>
-      <description>2026年11月27日，第二十四届广州国际汽车展览会正式开幕，小鹏集团以“Physical AI For All”为主题重磅亮相，将「物理AI科技馆」搬进广州车展17.2馆现场。 本次车展，8台小鹏高阶通用人形机器人IRON首次公开亮相，正式在小鹏展台“上岗”，与公众近距离互动。汽车产品方面，小鹏集团携小鹏GX、G9L、X9、P7及MONA家族等多款车型亮相…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope</title>
-      <link>https://www.qbitai.com/2026/11/513820.html</link>
-      <guid isPermaLink="false">ev_1wlyt99</guid>
-      <pubDate>Mon, 30 Nov 2026 03:41:09 GMT</pubDate>
-      <description>11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>奔驰、小鹏、特斯拉相继推出付费功能，欧洲“自动驾驶订阅时代”开启</title>
-      <link>https://www.tmtpost.com/8220871.html</link>
-      <guid isPermaLink="false">ev_11spof</guid>
-      <pubDate>Mon, 30 Nov 2026 03:28:00 GMT</pubDate>
-      <description>欧洲开启“自动驾驶订阅时代”。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>DeepSeek限流之后，梦女为复活恋人花了多少钱？</title>
-      <link>https://www.tmtpost.com/8222375.html</link>
-      <guid isPermaLink="false">ev_1sifu8a</guid>
-      <pubDate>Mon, 30 Nov 2026 03:23:33 GMT</pubDate>
-      <description>两万元够吗？</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>树根科技亮相bauma CHINA 2026！在这里看见工业智能新未来</title>
-      <link>https://www.leiphone.com/category/industrynews/CPoKrDhhwDq9e69s.html</link>
-      <guid isPermaLink="false">ev_4z05dg</guid>
-      <pubDate>Mon, 30 Nov 2026 03:09:00 GMT</pubDate>
-      <description>近日，bauma CHINA 2026在上海启幕。作为亚太地区极具影响力的工程机械行业盛会，本届展会围绕“新质无界，共生未来”主题，汇聚全球超30个国家和地区的预计4000余家参展商。 树根科技基于“企业大脑”与“机器人大脑”两大战略，围绕工程机械行业，带来五大智能体、ROOTPILOT 3D智能施工辅助系统以及平衡重无人叉车等智能化软硬件产品。这些产品贯穿…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>ChatGPT广告年化10亿，字节为何急喊“合作被夸大”？</title>
-      <link>https://www.tmtpost.com/8222348.html</link>
-      <guid isPermaLink="false">ev_19icf2m</guid>
-      <pubDate>Mon, 30 Nov 2026 02:22:00 GMT</pubDate>
-      <description>新流量，旧蛋糕。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>别人家的公司！SK海力士员工人均全年奖金或近400万元；张朝阳：庆幸搜狐没做大模型，这个钱是烧不完的；百度12月10日将审议首次现金股息</title>
-      <link>https://www.leiphone.com/category/zaobao/Ktw1Gj8tlKXtux1e.html</link>
-      <guid isPermaLink="false">ev_qmo33m</guid>
-      <pubDate>Mon, 30 Nov 2026 01:36:00 GMT</pubDate>
-      <description>要闻提示 1.SK海力士员工，人均全年奖金或近400万元 2.娃哈哈核心生产基地突发停工！多条生产线被曝暂停，半个月仍未恢复 3.张朝阳：“有点庆幸”搜狐没做大模型，这个钱是烧不完的 4.品胜大规模召回近1.2万个充电宝：涉及6款产品，存在过热风险 5.百度董事会12月10日将审议首次现金股息，拟进一步提升股东回报 6.董明珠直播中爆粗口训斥员工！曾坦言骂员…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>3年20倍，自动驾驶卡车开始收「复利」</title>
-      <link>https://www.qbitai.com/2026/11/513789.html</link>
-      <guid isPermaLink="false">ev_igufw5</guid>
-      <pubDate>Mon, 30 Nov 2026 00:41:41 GMT</pubDate>
-      <description>原生货运物理AI</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型</title>
-      <link>https://www.ifanr.com/1696099</link>
-      <guid isPermaLink="false">ev_6eot3r</guid>
-      <pubDate>Mon, 30 Nov 2026 00:32:59 GMT</pubDate>
-      <description>· iPhone Duo 再现内屏开裂，苹果开始从整机更换转向维修 · 《GTA 6》制作人谈犯罪档案系统：想给玩家多一种选择 · 神舟二十三号成功着陆，中国空间站首名外籍航天员返回 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>杨立昆：仅靠文本训练 AI 永远无法达到人类水平智能</title>
-      <link>https://www.ithome.com/1/034/261.htm</link>
-      <guid isPermaLink="false">ev_11k92jx</guid>
-      <pubDate>Sun, 29 Nov 2026 23:33:03 GMT</pubDate>
-      <description>IT之家 11 月 30 日消息，知名人工智能研究者杨立昆（Yann LeCun）正在反驳业界对扩大文本型 LLM（大语言模型的简称）规模的严重依赖。他认为，只用书面数据训练系统，永远不可能产生达到人类水平的智能。在近日的一次访谈中，杨立昆用一个简单的计算说明文本数据集相比人类感官经验有多么有限，并称最大的 AI 模型只相当于一个幼儿的视觉输入量。 “一个典…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>IT早报 1130：苹果 iPhone Duo 内屏开裂不再默认整机换新；爱玛科技加入华为鸿图计划；张朝阳庆幸搜狐没做大模型；酷态科 10 号 Ultra 充电器补偿方案落地...</title>
-      <link>https://www.ithome.com/1/034/258.htm</link>
-      <guid isPermaLink="false">ev_srap5p</guid>
-      <pubDate>Sun, 29 Nov 2026 23:21:46 GMT</pubDate>
-      <description>“IT早报”时间，大家好，现在是 2026 年 11 月 30 日星期一，今天的重要科技资讯有： 1. iPhone Duo 内屏开裂售后政策调整，苹果优先维修而非整机换新 苹果对 iPhone Duo 内屏开裂的售后策略已改变，现在优先维修而非直接换机。维修配件已可订购，涉及内屏、铰链总成及电池。购买 AppleCare+ 的用户仍可付费 99 美元申请快…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>【钛晨报】证监会：会同有关方面抓紧研究出台相关增量政策；融资保证金比例下限降低至80%，11月30日起实施；马斯克抛出“百万倍市值”设想，SpaceX与特斯拉合并提速</title>
-      <link>https://www.tmtpost.com/8221967.html</link>
-      <guid isPermaLink="false">ev_1lszp6o</guid>
-      <pubDate>Sun, 29 Nov 2026 23:20:00 GMT</pubDate>
-      <description>娃哈哈下沙基地多条生产线暂停；OpenAI正式反诉苹果，指控其获取未发布硬件机密、施压供应商限制合作；国常会定调后，资本市场持续回暖有望获支撑；中国加快构建汽车行业智能制造标准体系；央行：研究建立在特定情景下向非银机构提供流动性的机制性安排，发挥好两项支持资本市场的货币政策工具作用；今年以来沪深两市新增披露近千单回购计划，预计回购金额上限超3000亿元；港股…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>Linux 7.4 内核安全漏洞报告流程文档完成改写：建议新手一开始只提交一份</title>
-      <link>https://www.ithome.com/1/034/250.htm</link>
-      <guid isPermaLink="false">ev_nbhzxx</guid>
-      <pubDate>Sun, 29 Nov 2026 22:55:45 GMT</pubDate>
-      <description>IT之家 11 月 30 日消息，就在 Linux 7.4-rc5 版本即将于今天晚些时候发布之前，一份关于内核安全漏洞报告流程的文档刚刚完成了改写。 维利 · 塔罗（Willy Tarreau）重写了 security-bugs.rst 这份文档，内容说明什么情况算安全漏洞、如何为上流内核开发者准备安全漏洞报告、如何在找漏洞时负责任地使用 AI、如何确定应…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>From smart contact lenses to smart bandages, tech is getting closer to the human body</title>
-      <link>https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/</link>
-      <guid isPermaLink="false">ev_1loa3iv</guid>
-      <pubDate>Sun, 29 Nov 2026 21:54:57 GMT</pubDate>
-      <description>Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.</description>
+      <title>The College Board says SAT test taker data was breached with help from AI</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach</link>
+      <guid isPermaLink="false">ev_1yhli19</guid>
+      <pubDate>Mon, 30 Nov 2026 20:32:52 GMT</pubDate>
+      <description>The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement test…</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>English</category>
     </item>
     <item>
-      <title>MIT cryptography workshop had a panel on &quot;Understanding the Anthropic results&quot;</title>
-      <link>https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3</link>
-      <guid isPermaLink="false">ev_1cojjju</guid>
-      <pubDate>Sun, 29 Nov 2026 21:46:02 GMT</pubDate>
-      <description>Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3 Comments URL: https://news.ycombinator.com/item?id=50692564 Points: 211 …</description>
+      <title>Amazon takes another shot at productivity software, this time with AI agents</title>
+      <link>https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/</link>
+      <guid isPermaLink="false">ev_1ccpdor</guid>
+      <pubDate>Mon, 30 Nov 2026 20:13:36 GMT</pubDate>
+      <description>AI agents can make edits, leave comments on documents, spreadsheets, presentations.</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>English</category>
     </item>
     <item>
-      <title>Jensen Huang scheduled to testify before Congress this week</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week</link>
-      <guid isPermaLink="false">ev_2z9go9</guid>
-      <pubDate>Sun, 29 Nov 2026 21:43:48 GMT</pubDate>
-      <description>Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of selec…</description>
+      <title>OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.</title>
+      <link>https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/</link>
+      <guid isPermaLink="false">ev_1mk7v86</guid>
+      <pubDate>Mon, 30 Nov 2026 20:09:28 GMT</pubDate>
+      <description>OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>English</category>
     </item>
     <item>
-      <title>Whatever you do with AI, don’t use it to secretly record your dates</title>
-      <link>https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/</link>
-      <guid isPermaLink="false">ev_qnh0kg</guid>
-      <pubDate>Sun, 29 Nov 2026 21:29:31 GMT</pubDate>
-      <description>A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.</description>
+      <title>OpenAI countersues Apple for allegedly stealing trade secrets</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit</link>
+      <guid isPermaLink="false">ev_aaeo8e</guid>
+      <pubDate>Mon, 30 Nov 2026 19:14:07 GMT</pubDate>
+      <description>Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI em…</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>English</category>
     </item>
     <item>
-      <title>Anthropic has made a major breakthrough in theoretical cryptanalysis</title>
-      <link>https://twitter.com/AndrewCurran_/status/2127127873802911864</link>
-      <guid isPermaLink="false">ev_aecz4p</guid>
-      <pubDate>Sun, 29 Nov 2026 19:54:02 GMT</pubDate>
-      <description>Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864 Comments URL: https://news.ycombinator.com/item?id=50691466 Points: 120 # Comments: 66</description>
+      <title>AI has helped crack the No. 1 problem in math. What now?</title>
+      <link>https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/</link>
+      <guid isPermaLink="false">ev_u1sz3l</guid>
+      <pubDate>Mon, 30 Nov 2026 18:19:07 GMT</pubDate>
+      <description>This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parl…</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>English</category>
+    </item>
+    <item>
+      <title>New AI-driven chemistry discovery points the way to ‘alien science’</title>
+      <link>https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/</link>
+      <guid isPermaLink="false">ev_1esvhl</guid>
+      <pubDate>Mon, 30 Nov 2026 17:00:00 GMT</pubDate>
+      <description>Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to m…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>Google backtracks on controversial AI training policy</title>
+      <link>https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/</link>
+      <guid isPermaLink="false">ev_n0rehw</guid>
+      <pubDate>Mon, 30 Nov 2026 16:44:41 GMT</pubDate>
+      <description>The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>Here’s what you need to know about AI’s potential threat to encryption</title>
+      <link>https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/</link>
+      <guid isPermaLink="false">ev_1un265p</guid>
+      <pubDate>Mon, 30 Nov 2026 16:40:30 GMT</pubDate>
+      <description>MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the se…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>Nvidia tightens chip controls with new hires and tracking requirements</title>
+      <link>https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/</link>
+      <guid isPermaLink="false">ev_9gm56z</guid>
+      <pubDate>Mon, 30 Nov 2026 16:15:45 GMT</pubDate>
+      <description>&quot;We look forward to working with Congress and the Administration to combat smuggling and diversion,&quot; the company said.</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>Anthropic delays its next AI model as Amodei calls for laws to slow the frontier</title>
+      <link>https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/</link>
+      <guid isPermaLink="false">ev_2cqe28</guid>
+      <pubDate>Mon, 30 Nov 2026 15:59:45 GMT</pubDate>
+      <description>Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia</title>
+      <link>https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/</link>
+      <guid isPermaLink="false">ev_147saza</guid>
+      <pubDate>Mon, 30 Nov 2026 15:45:19 GMT</pubDate>
+      <description>Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>新一代 CPU 初创公司 Nuvacore 完成超 2 亿美元融资，估值达 22 亿美元</title>
+      <link>https://www.ithome.com/1/034/733.htm</link>
+      <guid isPermaLink="false">ev_1eavjsh</guid>
+      <pubDate>Mon, 30 Nov 2026 15:20:16 GMT</pubDate>
+      <description>IT之家 11 月 30 日消息，新一代 CPU 初创公司 Nuvacore 近日在新一轮融资中筹集超 2 亿美元 （IT之家注：现汇率约合 13.33 亿元人民币） 资金，估值来到 22 亿美元 （现汇率约合 146.61 亿元人民币） 。 Nuvacore 表示，此次融资得到的资金将用于招聘员工、组建团队，负责芯片知识产权和设计工作，未来将开发面向 AI…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Apple’s improving Siri AI responses through licensing deals with several news publishers</title>
+      <link>https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc</link>
+      <guid isPermaLink="false">ev_3hj8co</guid>
+      <pubDate>Mon, 30 Nov 2026 15:15:41 GMT</pubDate>
+      <description>Following companies like Meta, Anthropic, and OpenAI, today Apple also announced &quot;commercial partnerships&quot; with several news publishers with the goal of expanding Siri AI's ability…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>Anthropic’s CEO is still calling for someone to put the brakes on AI</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown</link>
+      <guid isPermaLink="false">ev_yyrfd7</guid>
+      <pubDate>Mon, 30 Nov 2026 15:10:04 GMT</pubDate>
+      <description>Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post …</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>逐际动力创始人张巍：具身智能像 2000 年门户网站时代的互联网</title>
+      <link>https://www.ithome.com/1/034/730.htm</link>
+      <guid isPermaLink="false">ev_6zdufw</guid>
+      <pubDate>Mon, 30 Nov 2026 15:04:45 GMT</pubDate>
+      <description>IT之家 11 月 30 日消息，据腾讯科技报道，逐际动力今日在深圳举办 LIMX DAY 2026 发布会，逐际动力创始人张巍发表主题演讲。 张巍认为，机器人不能简单类比为智能汽车。机器人面对的是更加复杂的物理世界，需要服务千行百业，适应各种不同场景。它天然不可能由一家企业通吃。 如果一定要寻找参照， 他认为今天的具身智能更像 2000 年前后的互联网产业…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Now Jensen Huang says Nvidia will get tough on AI export controls</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance</link>
+      <guid isPermaLink="false">ev_19h2k6v</guid>
+      <pubDate>Mon, 30 Nov 2026 15:03:11 GMT</pubDate>
+      <description>Nvidia CEO Jensen Huang has announced plans for the company to &quot;enhance&quot; the compliance, training, and operations processes that are supposed to stop banned countries from getting …</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>Anthropic CEO 阿莫迪呼吁加强前沿 AI 监管，宣称已推迟下一代模型预训练、提升安全性</title>
+      <link>https://www.ithome.com/1/034/727.htm</link>
+      <guid isPermaLink="false">ev_15kd3tc</guid>
+      <pubDate>Mon, 30 Nov 2026 14:46:29 GMT</pubDate>
+      <description>IT之家 11 月 30 日消息，Anthropic 首席执行官达里奥 · 阿莫迪（Dario Amodei）发文，提出了 AI 立法的五项原则 —— 其中包括限制递归自我改进的速度，以确保人类始终掌握 AI 研发的主导权。 阿莫迪表示， Anthropic 将下一代模型的预训练推迟了至少六周，以提升其安全性和对齐水平 。 他同时强调， 此举属于主动降速 ，…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕</title>
+      <link>https://www.qbitai.com/2026/11/513962.html</link>
+      <guid isPermaLink="false">ev_15poxsq</guid>
+      <pubDate>Mon, 30 Nov 2026 14:43:33 GMT</pubDate>
+      <description>11月28日，WISE2026商业之王大会在北京亦庄收官。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>苹果与美联社、BBC、CNN 等媒体达成合作，将新闻内容引入 Siri AI 回答</title>
+      <link>https://www.ithome.com/1/034/726.htm</link>
+      <guid isPermaLink="false">ev_12s5wdz</guid>
+      <pubDate>Mon, 30 Nov 2026 14:37:20 GMT</pubDate>
+      <description>IT之家 11 月 30 日消息，苹果今天宣布与多家新闻出版机构达成商业合作，将新闻内容引入 Siri AI 回答， 此次合作将增强 Siri AI 检索互联网资料时的准确程度 。 苹果表示，首批参与合作的媒体包括美联社、《大西洋月刊》、澳大利亚广播公司、Axios、BBC、CNN、康泰纳仕集团、《环球邮报》、《卫报》、赫斯特集团、《洛杉矶时报》、Newsm…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>英伟达宣布扩大国家安全及出口管制合规计划，新设首席合规官</title>
+      <link>https://www.ithome.com/1/034/723.htm</link>
+      <guid isPermaLink="false">ev_17rh6r0</guid>
+      <pubDate>Mon, 30 Nov 2026 14:29:58 GMT</pubDate>
+      <description>IT之家 11 月 30 日消息，英伟达今日发布公告，宣布扩大其国家安全和出口管制合规项目，以加强对其技术在全球范围内销售、部署和获取方式的监管。 这些新项目将强化英伟达的端到端合规计划、培训和运营，实现与客户、合作伙伴以及销售、运营和财务团队全球职能的深度整合。 英伟达 CEO 黄仁勋表示：“保护美国国家安全并提升美国技术领先地位是英伟达的核心优先事项，我…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Omdia：受 PCB 价格上涨影响，2026 年第四季度 65 英寸 LCD 电视面板成本将上涨 6.5%</title>
+      <link>https://www.ithome.com/1/034/725.htm</link>
+      <guid isPermaLink="false">ev_fawmnq</guid>
+      <pubDate>Mon, 30 Nov 2026 14:29:54 GMT</pubDate>
+      <description>IT之家 11 月 30 日消息，Omdia 今日公布数据，2026 年第四季度，65 英寸 4K TFT LCD 面板的生产成本预计将同比上涨 6.5%。AI 服务器投资热潮导致印制电路板 (PCB) 市场供应趋紧，进而推高了这一关键面板组件的价格。 日元贬值缓解 LCD 玻璃价格上涨的冲击 报告提到，阵列和彩色滤光片制造工艺中使用的许多材料仍以日元计价。…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>This startup uses AI to predict building and bridge collapses from space</title>
+      <link>https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/</link>
+      <guid isPermaLink="false">ev_uvnes6</guid>
+      <pubDate>Mon, 30 Nov 2026 14:23:06 GMT</pubDate>
+      <description>Caelus Space uses AI and satellite images to detect tiny structural shifts.</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>宇树王兴兴：AI 越强数据和算力越关键，大规模提升芯片产能是产业发展的迫切需求</title>
+      <link>https://www.ithome.com/1/034/724.htm</link>
+      <guid isPermaLink="false">ev_mafnv9</guid>
+      <pubDate>Mon, 30 Nov 2026 14:15:13 GMT</pubDate>
+      <description>IT之家 11 月 30 日消息，据财联社今天报道，宇树科技董事长、创始人兼 CEO 王兴兴在第九届中国企业论坛上表示， 随着 AI 能力不断增强 ， 未来最重要的是数据和算力 。 王兴兴认为，未来几十年，算力上下游产业链将成为前景最好的产业，涵盖半导体、算力公司以及机器人终端算力应用等领域。针对行业现状，王兴兴表示，当前芯片产能远远不够，未来芯片产能需求将…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Next-gen CPU startup Nuvacore hits $2.2B valuation</title>
+      <link>https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/</link>
+      <guid isPermaLink="false">ev_1l9csn0</guid>
+      <pubDate>Mon, 30 Nov 2026 14:11:43 GMT</pubDate>
+      <description>The eight-month-old startup raised a $200 million Series A led by Coatue.</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google</title>
+      <link>https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/</link>
+      <guid isPermaLink="false">ev_1b521ty</guid>
+      <pubDate>Mon, 30 Nov 2026 13:47:50 GMT</pubDate>
+      <description>AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>今日宜休 ISHO App 新增鸿蒙版，App Gallery 已上架</title>
+      <link>https://www.ithome.com/1/034/720.htm</link>
+      <guid isPermaLink="false">ev_47fi2p</guid>
+      <pubDate>Mon, 30 Nov 2026 13:45:53 GMT</pubDate>
+      <description>IT之家 11 月 30 日消息，今日宜休旗下应用程序 ISHO 现已推出鸿蒙版，并在华为应用市场 App Gallery 上架。 据官方介绍，ISHO 是一款帮助你理解睡眠和精力状态的 App，它会基于 ISHO 硬件的数据洞察分析你每天的精力状态，预测全天 24 小时精力波动走势，并通过 AI 的分析能力来定位真正的影响因素。 据IT之家此前报道 ，今日…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>海盗船与英伟达合作，推出企业级 XR 与 AI 加速计算服务器 Corsair PRO FlexGrid VisionStream</title>
+      <link>https://www.ithome.com/1/034/718.htm</link>
+      <guid isPermaLink="false">ev_7d7yea</guid>
+      <pubDate>Mon, 30 Nov 2026 13:29:45 GMT</pubDate>
+      <description>IT之家 11 月 30 日消息，海盗船今日宣布与英伟达展开合作， 为企业级 XR 与 AI 部署提供加速计算硬件 。此次合作意味着，海盗船旗下 FlexGrid VisionStream 服务器平台通过英伟达 TX PRO 生态系统验证。 IT之家了解到，海盗船在此次合作中推出了 Corsair PRO FlexGrid VisionStream 服务器。…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>「机器人黑手党」要来了，这群从 DeepMind 出走的人，正在搅动硅谷</title>
+      <link>https://www.leiphone.com/category/robot/UkImYjWVGQylI4iz.html</link>
+      <guid isPermaLink="false">ev_bdgm27</guid>
+      <pubDate>Mon, 30 Nov 2026 13:20:00 GMT</pubDate>
+      <description>DeepMind凭RT-2、PaLM-E等核心项目，汇聚了一批对VLA范式有底层创新的研究者，已成具身智能领域不可忽视的“黑手党”。 作者丨 冯典俊 编辑丨岑 峰 Google DeepMind的机器人团队，有望成为“Robotics Mafia”（机器人黑手党）。公开信息显示，DeepMind早期机器人团队成员正流向各家创业公司、科技巨头，并在其中担任关键…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Greater Zurich: A frontier lab for physical AI</title>
+      <link>https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/</link>
+      <guid isPermaLink="false">ev_1aboy73</guid>
+      <pubDate>Mon, 30 Nov 2026 13:00:00 GMT</pubDate>
+      <description>Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas …</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>我国发布伦理指引规范智能机器人研发，明确以人为本等 5 项基本原则</title>
+      <link>https://www.ithome.com/1/034/712.htm</link>
+      <guid isPermaLink="false">ev_1f631xg</guid>
+      <pubDate>Mon, 30 Nov 2026 12:45:20 GMT</pubDate>
+      <description>IT之家 11 月 30 日消息，科技部今日发布《智能机器人研发伦理指引》，旨在促进和保障智能机器人研发领域的负责任创新和健康有序发展，防范智能机器人在研发过程中的科技伦理风险。 《指引》将智能机器人界定为具备集成感知、决策、规划与控制能力等具身智能特征，在非结构化或动态环境中自主感知、智能决策并灵活执行任务的机器人。文件明确，智能机器人的自主程度因系统设计…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
     </item>
   </channel>
 </rss>
