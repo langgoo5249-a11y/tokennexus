@@ -6,8 +6,107 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 13:01:50 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:46:03 GMT</lastBuildDate>
     <ttl>120</ttl>
+    <item>
+      <title>Anthropic is not living up to its ideals</title>
+      <link>https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals</link>
+      <guid isPermaLink="false">ev_1nq55t6</guid>
+      <pubDate>Sat, 05 Dec 2026 20:43:01 GMT</pubDate>
+      <description>Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals Comments URL: https://news.ycombinator.com/item?id=50777628 Points: 115 # Co…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</title>
+      <link>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</link>
+      <guid isPermaLink="false">ev_10nvfdj</guid>
+      <pubDate>Sat, 05 Dec 2026 20:22:40 GMT</pubDate>
+      <description>OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</link>
+      <guid isPermaLink="false">ev_1eoe0m7</guid>
+      <pubDate>Sat, 05 Dec 2026 19:49:32 GMT</pubDate>
+      <description>OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into th…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts</title>
+      <link>https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</link>
+      <guid isPermaLink="false">ev_75grdv</guid>
+      <pubDate>Sat, 05 Dec 2026 18:51:03 GMT</pubDate>
+      <description>YouTube stopped short of removing or fully demonetizing AI-generated music.</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>Jensen Huang does not recall</title>
+      <link>https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/</link>
+      <guid isPermaLink="false">ev_1iotc42</guid>
+      <pubDate>Sat, 05 Dec 2026 16:45:11 GMT</pubDate>
+      <description>Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>AI Cyberattack on the Government of Canada has left defence vulnerable</title>
+      <link>https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/</link>
+      <guid isPermaLink="false">ev_1xl5jvg</guid>
+      <pubDate>Sat, 05 Dec 2026 15:34:07 GMT</pubDate>
+      <description>Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/ Comments URL: https://news.ycombinator.com/item?id=…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>62 台燃气发电机昼夜轰鸣如“喷气发动机”：美国新泽西州居民起诉微软等公司，指控 AI 数据中心严重扰民</title>
+      <link>https://www.ithome.com/1/037/556.htm</link>
+      <guid isPermaLink="false">ev_19d4e0j</guid>
+      <pubDate>Sat, 05 Dec 2026 15:15:29 GMT</pubDate>
+      <description>IT之家 12 月 5 日消息，据英国《独立报》报道，美国新泽西州多个家庭正起诉微软以及一座人工智能数据中心背后的两家公司，称该中心持续不断的噪音导致孩子无法入睡、房屋震颤，并影响居民健康。 根据起诉书，居民们表示， 60 多台燃气发电机发出持续的轰鸣声，堪比“喷气发动机” ，在夜间尤为明显。 提起诉讼的三名房主之一杰森 · 埃尔南德斯（Jason Hern…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>How to train your robot, with Odyssey CEO Oliver Cameron</title>
+      <link>https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation</link>
+      <guid isPermaLink="false">ev_l42usw</guid>
+      <pubDate>Sat, 05 Dec 2026 15:00:00 GMT</pubDate>
+      <description>We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment</title>
+      <link>https://journals.sagepub.com/doi/10.1177/10949968261487442</link>
+      <guid isPermaLink="false">ev_15sm8io</guid>
+      <pubDate>Sat, 05 Dec 2026 14:23:49 GMT</pubDate>
+      <description>Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442 Comments URL: https://news.ycombinator.com/item?id=50773867 Points: 87 # Comments: 36</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>OpenAI mcpfs: MCP Filesystem Tools</title>
+      <link>https://github.com/openai/mcpfs</link>
+      <guid isPermaLink="false">ev_f5yrot</guid>
+      <pubDate>Sat, 05 Dec 2026 13:06:08 GMT</pubDate>
+      <description>Article URL: https://github.com/openai/mcpfs Comments URL: https://news.ycombinator.com/item?id=50773105 Points: 101 # Comments: 51</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>业界唯一：英特尔宣布 9 倍光罩尺寸 AI 芯片封装启动生产，120×120 毫米</title>
+      <link>https://www.ithome.com/1/037/539.htm</link>
+      <guid isPermaLink="false">ev_1m2nsjk</guid>
+      <pubDate>Sat, 05 Dec 2026 12:39:19 GMT</pubDate>
+      <description>IT之家 12 月 5 日消息，英特尔于当地时间 12 月 4 日举行的先进封装技术媒体圆桌会上宣布，公司已启动约 120×120 毫米、相当于 9 倍光罩尺寸的超大型 AI 芯片封装初期批量生产。 英特尔代工执行副总裁李锡熙表示，目前英特尔是该规格下业内唯一具备量产能力的厂商，相关产品良率表现也超过了年末目标。 英特尔还在开发尺寸达到 240×240mm …</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
     <item>
       <title>消息称阶跃星辰与多名前员工对簿公堂，涉期权回购纠纷</title>
       <link>https://www.ithome.com/1/037/537.htm</link>
@@ -176,105 +275,6 @@
       <guid isPermaLink="false">ev_zq2znt</guid>
       <pubDate>Sat, 05 Dec 2026 08:01:34 GMT</pubDate>
       <description>具身智能进入“大脑贬值，身体升值”的时代</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑</title>
-      <link>https://www.qbitai.com/2026/12/515458.html</link>
-      <guid isPermaLink="false">ev_zvnt23</guid>
-      <pubDate>Sat, 05 Dec 2026 07:43:14 GMT</pubDate>
-      <description>MiniCPM5-15B-A2.5B，了解一下~</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>最新研究：失眠怕不是缺维D了</title>
-      <link>https://www.qbitai.com/2026/12/515422.html</link>
-      <guid isPermaLink="false">ev_44rcuw</guid>
-      <pubDate>Sat, 05 Dec 2026 05:18:55 GMT</pubDate>
-      <description>想睡个好觉，原来咱还得关心下维D补的够不够。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>Claude之父：黄仁勋是个贪婪的人</title>
-      <link>https://www.qbitai.com/2026/12/515393.html</link>
-      <guid isPermaLink="false">ev_ybmdzv</guid>
-      <pubDate>Sat, 05 Dec 2026 05:16:43 GMT</pubDate>
-      <description>CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>给机器人算时薪、给skill建工厂，逐际动力又爆非共识了</title>
-      <link>https://www.qbitai.com/2026/12/515122.html</link>
-      <guid isPermaLink="false">ev_krhr85</guid>
-      <pubDate>Sat, 05 Dec 2026 05:13:53 GMT</pubDate>
-      <description>机器的身体可以被丢进火炉，但本事得留下来。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了</title>
-      <link>https://www.ifanr.com/1698821</link>
-      <guid isPermaLink="false">ev_1pj3kxy</guid>
-      <pubDate>Sat, 05 Dec 2026 04:00:48 GMT</pubDate>
-      <description>给每个人都配一台「云端真电脑」，国内最像Muse的居然是中国电信的Agent #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊</title>
-      <link>https://www.qbitai.com/2026/12/515109.html</link>
-      <guid isPermaLink="false">ev_1pzfw8k</guid>
-      <pubDate>Sat, 05 Dec 2026 02:55:22 GMT</pubDate>
-      <description>AI解题就像直接抄答案</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了</title>
-      <link>https://www.qbitai.com/2026/12/515097.html</link>
-      <guid isPermaLink="false">ev_gxpwx4</guid>
-      <pubDate>Sat, 05 Dec 2026 02:22:46 GMT</pubDate>
-      <description>同一块英伟达板子，开源手搓反杀官方TensorRT？</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>用了 AI 之后，我变得不幸福了</title>
-      <link>https://www.ifanr.com/1698631</link>
-      <guid isPermaLink="false">ev_1qticv5</guid>
-      <pubDate>Sat, 05 Dec 2026 02:03:35 GMT</pubDate>
-      <description>年轻人的 AI 困境 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>比尔 · 盖茨警告美国国会：AI 或使大规模生物恐怖袭击成为可能</title>
-      <link>https://www.ithome.com/1/037/359.htm</link>
-      <guid isPermaLink="false">ev_18eih9c</guid>
-      <pubDate>Sat, 05 Dec 2026 01:30:58 GMT</pubDate>
-      <description>IT之家 12 月 5 日消息，据《商业内幕》报道，比尔 · 盖茨向美国第 120 届国会的连任议员和新任议员提出建议。 当地时间 3 日，盖茨发布了致国会的公开信，建议新一届国会在履职后的前 100 天推动一项“跨党派 AI 议程”。 议程共列出七项行动，包括加强美国的生物安全和网络安全防御，以应对快速发展的 AI 技术。“ARTEX 等 AI 攻击智能体…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>In new SEC filing, Nvidia faults its own bosses as Huang probe continues</title>
-      <link>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</link>
-      <guid isPermaLink="false">ev_12h6rmx</guid>
-      <pubDate>Sat, 05 Dec 2026 01:29:08 GMT</pubDate>
-      <description>Explaining why its quarterly report is late, the company pointed to a problem with the &quot;tone at the top.&quot;</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>目标本地运行 1000 亿参数模型，高通正为手机 / 平板酝酿专用 AI 协处理器</title>
-      <link>https://www.ithome.com/1/037/356.htm</link>
-      <guid isPermaLink="false">ev_uct3ax</guid>
-      <pubDate>Sat, 05 Dec 2026 01:10:45 GMT</pubDate>
-      <description>IT之家 12 月 5 日消息，科技媒体 Android Headline 昨日（12 月 4 日）发布博文，报道称高通有望在明年 3 月召开的世界移动通信大会（MWC 2027）上，面向手机和平板电脑推出专用 AI 协处理器。 IT之家援引博文介绍，在瑞银全球科技与人工智能大会上，高通首席执行官克里斯蒂亚诺 · 阿蒙（Cristiano Amon）表示，公…</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
     </item>
