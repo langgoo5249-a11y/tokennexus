@@ -6,8 +6,71 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 21:46:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:01:40 GMT</lastBuildDate>
     <ttl>120</ttl>
+    <item>
+      <title>咪咕音乐公布自主研发中国特色音乐大模型“咕得国风音乐模型”：支持东方乐曲生成、精细化编辑</title>
+      <link>https://www.ithome.com/1/037/607.htm</link>
+      <guid isPermaLink="false">ev_1mi2s2o</guid>
+      <pubDate>Sun, 06 Dec 2026 02:06:15 GMT</pubDate>
+      <description>IT之家 12 月 6 日消息，咪咕音乐宣布正式发布自主研发的“咕得国风音乐模型（MGC Music）”，号称是“首个立足中华传统音乐体系、具备强可控生成能力的中国特色音乐大模型”。 咪咕音乐表示，多数主流模型以西方范式为基础，对五声音阶、民族调式、戏曲声腔等东方音乐表达形式的识别和还原仍有不足。而“咕得国风音乐模型”能够“真正读懂东方审美”，实现谱音融合的…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Edge AI Daily 早报（12月6日）</title>
+      <link>https://www.tmtpost.com/8230339.html</link>
+      <guid isPermaLink="false">ev_zrscd</guid>
+      <pubDate>Sun, 06 Dec 2026 01:47:01 GMT</pubDate>
+      <description>前沿AI竞争从用户入口争夺转向收入质量与安全治理的双重验证。英伟达因出口管制与财务报告内控重大缺陷延期提交10-Q，黄仁勋主导年审50至100家投资与并购标的；特朗普一边推动1.5万亿美元防务预算押注AI芯片及国内供应链，一边对英伟达保留调查裁量。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Anthropic 数学家借助 Claude 攻克黎曼猜想，百万美元奖金该给谁成难题</title>
+      <link>https://www.ithome.com/1/037/599.htm</link>
+      <guid isPermaLink="false">ev_108laka</guid>
+      <pubDate>Sun, 06 Dec 2026 01:39:17 GMT</pubDate>
+      <description>IT之家 12 月 6 日消息，一名任职于 Anthropic 的数学家上个月利用 Claude，破解了数学界最知名的未解难题。不过为这道难题设立百万美元奖金的机构，目前还无法确定这笔奖金该发给谁，或者说该不该发给人工智能。 这名研究者是 Anthropic 的员工莱文特 · 阿尔珀厄（Levent Alpöge），他在解题过程中高度依赖人工智能。克雷数学研…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段</title>
+      <link>https://www.tmtpost.com/8230262.html</link>
+      <guid isPermaLink="false">ev_d2fzao</guid>
+      <pubDate>Sun, 06 Dec 2026 01:25:38 GMT</pubDate>
+      <description>从最新榜单变化切入，复盘国产大模型此前依靠工程优化、蒸馏快速追赶的历程，剖析算力受限、蒸馏通道收窄等挑战，重点解读 RSI 递归自改进带来的新竞争逻辑，提出中国需搭建自主闭环研发体系的判断。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>GitHub 前 CEO 聘用 14 岁高中生：用 AI 写代码效率堪比资深工程师</title>
+      <link>https://www.ithome.com/1/037/593.htm</link>
+      <guid isPermaLink="false">ev_13bffd8</guid>
+      <pubDate>Sun, 06 Dec 2026 01:06:23 GMT</pubDate>
+      <description>IT之家 12 月 6 日消息，据 Business Insider 报道，当地时间本周在拉斯维加斯举办的 AI Insider 线下活动上，前 GitHub 首席执行官托马斯 · 多姆克（Thomas Dohmke）分享了一则很有意思的故事。 据IT之家了解，多姆克新创办的公司 Entire，正在打造适配 AI 时代的软件开发与管理新方式。他招入的员工里，…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁</title>
+      <link>https://www.ifanr.com/1698991</link>
+      <guid isPermaLink="false">ev_cqja6</guid>
+      <pubDate>Sat, 05 Dec 2026 23:42:33 GMT</pubDate>
+      <description>人类原本为量子计算时代准备的安全方案，如今也因为 AI 的到来，不得不提前启用。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Brooklyn art space faces backlash after hosting Palantir holiday party</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party</link>
+      <guid isPermaLink="false">ev_14rf568</guid>
+      <pubDate>Sat, 05 Dec 2026 22:46:47 GMT</pubDate>
+      <description>Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists,…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
     <item>
       <title>Anthropic is not living up to its ideals</title>
       <link>https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals</link>
@@ -212,69 +275,6 @@
       <guid isPermaLink="false">ev_1fw1t1s</guid>
       <pubDate>Sat, 05 Dec 2026 09:22:59 GMT</pubDate>
       <description>循环放进编码器，真的更有用吗？</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>Claude预训练loss曲线公开！烧掉的算力远低预期</title>
-      <link>https://www.qbitai.com/2026/12/515539.html</link>
-      <guid isPermaLink="false">ev_11s45jt</guid>
-      <pubDate>Sat, 05 Dec 2026 09:19:34 GMT</pubDate>
-      <description>Anthropic公开历代Claude训练底牌</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品</title>
-      <link>https://www.qbitai.com/2026/12/515519.html</link>
-      <guid isPermaLink="false">ev_j92f0r</guid>
-      <pubDate>Sat, 05 Dec 2026 09:13:19 GMT</pubDate>
-      <description>1999年，Agent就得有记忆了</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！</title>
-      <link>https://www.qbitai.com/2026/12/515507.html</link>
-      <guid isPermaLink="false">ev_1ajs6ty</guid>
-      <pubDate>Sat, 05 Dec 2026 09:05:18 GMT</pubDate>
-      <description>两条技术路线，寻找四维空间的反例</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>AI 是水电，但修路的人不赚钱</title>
-      <link>https://www.tmtpost.com/8229888.html</link>
-      <guid isPermaLink="false">ev_rppzt8</guid>
-      <pubDate>Sat, 05 Dec 2026 08:38:55 GMT</pubDate>
-      <description>48.5% 的企业说，AI 项目回报低于预期。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>豆包开始卖AI同事：字节想让AI真正进入企业</title>
-      <link>https://www.tmtpost.com/8229788.html</link>
-      <guid isPermaLink="false">ev_w4y2wf</guid>
-      <pubDate>Sat, 05 Dec 2026 08:16:45 GMT</pubDate>
-      <description>豆包开始卖AI同事：字节想让AI真正进入企业</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>2026年AI短剧：狂欢、清场与还债</title>
-      <link>https://www.tmtpost.com/8229709.html</link>
-      <guid isPermaLink="false">ev_1d15jei</guid>
-      <pubDate>Sat, 05 Dec 2026 08:16:37 GMT</pubDate>
-      <description>进入强监管时代。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>大模型越强，机器人的“大脑”越不值钱</title>
-      <link>https://www.tmtpost.com/8229539.html</link>
-      <guid isPermaLink="false">ev_zq2znt</guid>
-      <pubDate>Sat, 05 Dec 2026 08:01:34 GMT</pubDate>
-      <description>具身智能进入“大脑贬值，身体升值”的时代</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
     </item>
