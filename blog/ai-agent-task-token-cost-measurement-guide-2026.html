@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+ <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"> <meta name="googlebot" content="index, follow"> <meta name="bingbot" content="index, follow"> <meta name="baiduspider" content="index, follow, max-snippet:-1"> <title>AI Agent 跑一次任务烧多少 Token？多步调用成本测算与控制（2026 版）</title>
+    <meta name="description" content="聊天一次几厘钱，Agent 跑完一个任务几毛钱——差距来自多轮上下文重复计费。本文用一个可逐行复算的客服 Agent 案例拆解多步调用成本结构，代入 GPT-5 与 DeepSeek 官方价格测算单次任务与月度账单，并给出 4 个成本失控原因与 5 个控制手段。"> <meta name="keywords" content="AI Agent Token 成本, Agent 任务成本测算, 工具调用计费, Agent 上下文膨胀, AI Agent 成本控制, Agent 每次任务成本, 多步调用 Token 用量"> <meta name="author" content="TokenNexus"> <link rel="canonical" href="https://www.tokenfind.cn/blog/ai-agent-task-token-cost-measurement-guide-2026"> <link rel="alternate" hreflang="zh-CN" href="https://www.tokenfind.cn/blog/ai-agent-task-token-cost-measurement-guide-2026"> <link rel="alternate" hreflang="x-default" href="https://www.tokenfind.cn/blog/ai-agent-task-token-cost-measurement-guide-2026"> <meta property="og:type" content="article"> <meta property="og:site_name" content="TokenNexus"> <meta property="og:title" content="AI Agent 跑一次任务烧多少 Token？多步调用成本测算与控制（2026 版）"> <meta property="og:description" content="可复算的客服 Agent 成本拆解：8 轮循环的 Token 用量、GPT-5 与 DeepSeek 双方案月账单、4 个失控原因与 5 个控制手段。"> <meta property="og:url" content="https://www.tokenfind.cn/blog/ai-agent-task-token-cost-measurement-guide-2026"> <meta property="og:image" content="https://www.tokenfind.cn/blog/images/ai-agent-task-token-cost-measurement-guide-2026.jpg"> <meta property="article:published_time" content="2026-12-08"> <meta property="article:modified_time" content="2026-12-08"> <meta property="article:section" content="省钱攻略"> <meta property="article:tag" content="AI Agent,Token成本,工具调用,上下文膨胀,成本控制,账单测算"> <meta name="twitter:card" content="summary_large_image"> <meta name="twitter:title" content="AI Agent 跑一次任务烧多少 Token？多步调用成本测算与控制"> <meta name="twitter:description" content="8 轮 Agent 任务的可复算成本拆解 + 双模型月账单对比 + 4 个失控原因与 5 个控制手段。"> <meta name="twitter:image" content="https://www.tokenfind.cn/blog/images/ai-agent-task-token-cost-measurement-guide-2026.jpg"> <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet"> <style> :root { --neon-cyan: #00f0ff; --neon-purple: #b829dd; --dark-bg: #050508; --card-bg: rgba(10, 10, 18, 0.9); --card-border: rgba(0, 240, 255, 0.15); --text-primary: #ffffff; --text-secondary: #8b92a8; } * { margin: 0; padding: 0; box-sizing: border-box; } body { font-family: 'Noto Sans SC', sans-serif; background: var(--dark-bg); color: var(--text-primary); min-height: 100vh; line-height: 1.8; } .navbar { position: fixed; top: 0; left: 0; right: 0; height: 80px; background: rgba(5, 5, 8, 0.95); backdrop-filter: blur(20px); border-bottom: 1px solid var(--card-border); display: flex; align-items: center; justify-content: space-between; padding: 0 60px; z-index: 1000; } .logo { display: flex; align-items: center; gap: 16px; } .logo-icon { width: 40px; height: 40px; } .logo-text { font-family: 'Orbitron', sans-serif; font-size: 1.5rem; font-weight: 700; color: var(--neon-cyan); } .nav-links { display: flex; gap: 32px; } .nav-links a { color: var(--text-secondary); text-decoration: none; font-size: 0.95rem; transition: color 0.3s; } .nav-links a:hover, .nav-links a.active { color: var(--neon-cyan); } .article-container { max-width: 900px; margin: 0 auto; padding: 120px 40px 60px; } .article-header { text-align: center; margin-bottom: 40px; } .article-category { display: inline-block; background: linear-gradient(135deg, var(--neon-cyan), var(--neon-purple)); color: #fff; padding: 6px 16px; border-radius: 20px; font-size: 0.85rem; font-weight: 500; margin-bottom: 16px; } .article-title { font-size: 2.2rem; font-weight: 700; line-height: 1.4; margin-bottom: 20px; background: linear-gradient(135deg, var(--text-primary), var(--neon-cyan)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; } .article-meta { display: flex; align-items: center; justify-content: center; gap: 20px; color: var(--text-secondary); font-size: 0.9rem; } .article-hero { width: 100%; border-radius: 16px; margin: 30px 0; border: 1px solid var(--card-border); } .article-content { font-size: 1.05rem; } .article-content h2 { font-size: 1.6rem; font-weight: 600; margin-top: 40px; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid var(--card-border); color: var(--neon-cyan); } .article-content h3 { font-size: 1.3rem; font-weight: 600; margin-top: 30px; margin-bottom: 15px; color: var(--text-primary); } .article-content p { margin-bottom: 20px; color: var(--text-secondary); } .article-content ul, .article-content ol { margin: 20px 0; padding-left: 30px; } .article-content li { margin: 10px 0; color: var(--text-secondary); } .article-content strong { color: var(--text-primary); } .article-content a { color: var(--neon-cyan); text-decoration: none; } .article-content a:hover { text-decoration: underline; } .article-content pre { background: rgba(0, 240, 255, 0.06); border: 1px solid var(--card-border); border-radius: 8px; padding: 18px; overflow-x: auto; margin: 20px 0; font-size: 0.9rem; line-height: 1.6; } .article-content code { font-family: Consolas, Monaco, monospace; color: var(--neon-cyan); } .tip-box { background: rgba(0, 240, 255, 0.1); border-left: 4px solid var(--neon-cyan); padding: 20px; margin: 25px 0; border-radius: 0 8px 8px 0; } .tip-box-title { font-weight: 600; color: var(--neon-cyan); margin-bottom: 10px; } .data-table { width: 100%; border-collapse: collapse; margin: 25px 0; background: var(--card-bg); border-radius: 8px; overflow: hidden; } .data-table th, .data-table td { padding: 14px 18px; text-align: left; border-bottom: 1px solid var(--card-border); } .data-table th { background: rgba(0, 240, 255, 0.15); color: var(--neon-cyan); font-weight: 600; } .data-table td { color: var(--text-secondary); } .data-table tr:last-child td { border-bottom: none; } .footer { background: rgba(5, 5, 8, 0.95); border-top: 1px solid var(--card-border); padding: 40px 60px; margin-top: 60px; text-align: center; } .footer-logo { font-family: 'Orbitron', sans-serif; font-size: 1.3rem; font-weight: 700; color: var(--neon-cyan); margin-bottom: 10px; } .footer-text { color: var(--text-secondary); font-size: 0.9rem; } .footer-links { display: flex; justify-content: center; gap: 24px; margin-top: 20px; flex-wrap: wrap; } .footer-links a { color: var(--text-secondary); text-decoration: none; font-size: 0.85rem; } .footer-links a:hover { color: var(--neon-cyan); } @media (max-width: 768px) { .navbar { padding: 0 20px; } .nav-links { display: none; } .article-container { padding: 100px 20px 40px; } .article-title { font-size: 1.6rem; } .article-content { font-size: 0.95rem; } .data-table th, .data-table td { padding: 10px 12px; font-size: 0.9rem; } } </style> <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "BlogPosting",
+            "headline": "AI Agent 跑一次任务烧多少 Token？多步调用成本测算与控制（2026 版）",
+            "description": "可复算的客服 Agent 成本拆解：8 轮循环的 Token 用量、GPT-5 与 DeepSeek 双方案月账单、4 个失控原因与 5 个控制手段。",
+            "image": "https://www.tokenfind.cn/blog/images/ai-agent-task-token-cost-measurement-guide-2026.jpg",
+            "author": { "@type": "Organization", "name": "TokenNexus", "url": "https://www.tokenfind.cn" },
+            "publisher": { "@type": "Organization", "name": "TokenNexus", "url": "https://www.tokenfind.cn" },
+            "datePublished": "2026-12-08",
+            "dateModified": "2026-12-08",
+            "inLanguage": "zh-CN",
+            "keywords": "AI Agent Token 成本, Agent 任务成本测算, 工具调用计费, 上下文膨胀, Agent 成本控制",
+            "mainEntityOfPage": "https://www.tokenfind.cn/blog/ai-agent-task-token-cost-measurement-guide-2026"
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://www.tokenfind.cn/" },
+                { "@type": "ListItem", "position": 2, "name": "攻略", "item": "https://www.tokenfind.cn/blog/guides" },
+                { "@type": "ListItem", "position": 3, "name": "AI Agent 任务成本测算与控制" }
+            ]
+        },
+        {
+            "@type": "FAQPage",
+            "mainEntity": [
+                { "@type": "Question", "name": "为什么 AI Agent 比普通聊天贵 10 倍以上？", "acceptedAnswer": { "@type": "Answer", "text": "普通聊天只有一轮输入输出，Agent 完成一个任务要循环调用模型多次，每轮都要重发全部历史上下文并追加工具返回结果，输入 Token 随轮次近似平方级增长，本文案例中 8 轮任务的累计输入是单轮聊天的约 15 倍。" } },
+                { "@type": "Question", "name": "工具调用本身要额外收费吗？", "acceptedAnswer": { "@type": "Answer", "text": "自建工具（函数调用）本身不单独收费，计费的是每轮请求的输入输出 Token；但厂商内置工具（如联网搜索、代码解释器）通常单独按次或按量计费，上线前要查清对应条款。" } },
+                { "@type": "Question", "name": "怎么给单个 Agent 任务设预算上限？", "acceptedAnswer": { "@type": "Answer", "text": "用 P95 轮次数乘以每轮用量估算单任务 Token 上限，跑一段真实流量后校准；运行时累计每次请求的 usage 字段，超过阈值即熔断降级或转人工，绝不放任循环。" } },
+                { "@type": "Question", "name": "哪些模型适合跑 Agent 性价比更高？", "acceptedAnswer": { "@type": "Answer", "text": "Agent 的账单大头是多轮累计的输入 Token，输出单价低、支持缓存命中优惠的模型性价比最高；更稳妥的做法是分级调用——调度与判断用轻量模型，只有最终生成环节用旗舰模型。" } }
+            ]
+        }
+    ]
+}
+</script></head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <svg class="logo-icon" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="17" stroke="#00f0ff" stroke-width="2.5"/><path d="M12 24 L18 14 L23 21 L28 12" stroke="#b829dd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="logo-text">TokenNexus</span>
+        </div>
+        <div class="nav-links">
+            <a href="/">首页</a>
+            <a href="/platforms">平台对比</a>
+            <a href="/blog/guides" class="active">攻略</a>
+        </div>
+    </nav>
+
+    <main class="article-container">
+        <header class="article-header">
+            <span class="article-category">省钱攻略</span>
+            <h1 class="article-title">AI Agent 跑一次任务烧多少 Token？多步调用成本测算与控制（2026 版）</h1>
+            <div class="article-meta"><span>TokenNexus团队</span><span>2026-12-08</span><span>约 12 分钟读完</span></div>
+        </header>
+        <img class="article-hero" src="images/ai-agent-task-token-cost-measurement-guide-2026.jpg" alt="AI Agent 多步任务 Token 成本测算示意图" loading="eager">
+
+        <div class="article-content">
+            <p>不少团队上线 Agent 后都撞上同一堵墙：原型阶段聊天一次几厘钱，感觉成本可以忽略；真实跑起来才发现，<strong>一个 Agent 任务动辄十几轮模型调用，账单是普通聊天的 10 倍以上</strong>。这篇文章把 Agent 的成本结构拆开给你看：为什么多步任务的 Token 消耗是平方级增长的，一个"查订单+查物流+写回复"的客服 Agent 跑一次到底花多少钱——所有数字都可以逐行复算，最后给出 4 个成本失控的真实原因和 5 个立竿见影的控制手段。</p>
+            <p>先说结论：<strong>Agent 的账单大头不是"输出"，而是每一轮都重发的"累计上下文"</strong>。看不懂这一点，任何省钱技巧都是隔靴搔痒。</p>
+
+            <h2>一、Agent 成本结构：每一轮都在为全部历史买单</h2>
+            <p>普通聊天是一次请求：输入 X Token、输出 Y Token，结束。Agent 不一样——它的工作模式是<strong>循环调用</strong>：模型思考 → 调用工具 → 拿到结果 → 再思考 → 再调用……直到任务完成。关键在于：当前主流 API 的计费方式下，<strong>第 k 轮请求要把前 k-1 轮的全部历史（系统提示、工具定义、历次工具返回结果）原封不动重新作为输入发送</strong>，而输入按每百万 Token 单价全额计费。计费基础我们在 <a href="/blog/llm-api-pricing-comparison-token-cost-guide-2026">大模型 API 价格对比与账单拆解</a>里讲过：输入输出分开计价，输出普遍贵 3～8 倍。</p>
+            <p>于是一个 Agent 任务的总成本是：</p>
+            <pre>任务成本 = Σ 每轮(输入Token × 输入单价 + 输出Token × 输出单价)
+第 k 轮输入 ≈ 固定前缀（系统提示+工具定义） + 前k-1轮全部工具结果</pre>
+            <p>注意输入的增长曲线：固定前缀每轮都发（8 轮就发 8 次），工具结果每轮新增一块且后续每轮都重发。<strong>轮数翻倍，累计输入远不止翻倍——这是平方级增长</strong>，也是 Agent 账单暴涨的数学根源。</p>
+
+            <h2>二、可复算案例：一个客服 Agent 跑一次任务的真实账单</h2>
+            <p>设一个典型的客服 Agent：固定前缀（系统提示 + 3 个工具的 JSON Schema 定义）3,000 Token；每轮工具返回结果约 1,500 Token（订单记录、物流轨迹等）；每轮模型输出约 500 Token（思考 + 工具调用指令）；平均 8 轮完成一个任务。累计用量可以直接算出来：</p>
+            <pre>累计输入 = 8 × 3,000 + 1,500 × (0+1+…+7) = 24,000 + 42,000 = 66,000 Token
+累计输出 = 8 × 500 = 4,000 Token</pre>
+            <p>作为对照，普通单轮聊天（同样的前缀 + 一轮工具结果，输入 4,500、输出 500）只需 5,000 Token。代入两家的官方价格（2026 年 12 月发稿口径，美元/每百万 Token）：</p>
+            <table class="data-table">
+                <thead><tr><th>方案</th><th>单轮聊天</th><th>Agent 任务（8 轮）</th><th>倍数</th></tr></thead>
+                <tbody>
+                    <tr><td>GPT-5（$1.25 / $10）</td><td>4,500×$1.25÷1M + 500×$10÷1M ≈ $0.0106 ≈ ¥0.08</td><td>66,000×$1.25÷1M + 4,000×$10÷1M = <strong>$0.1225 ≈ ¥0.88</strong></td><td>约 11.5 倍</td></tr>
+                    <tr><td>DeepSeek V3.2（$0.28 / $0.42）</td><td>≈ $0.0015 ≈ ¥0.011</td><td>66,000×$0.28÷1M + 4,000×$0.42÷1M = <strong>$0.0202 ≈ ¥0.15</strong></td><td>约 13.5 倍</td></tr>
+                </tbody>
+            </table>
+            <p>放大到月账单更直观：日均 1,000 次任务、每月 30 天，全量 GPT-5 是 $0.1225 × 30,000 ≈ <strong>$3,675（约 ¥26,500）</strong>；全量 DeepSeek V3.2 约 <strong>$605（约 ¥4,360）</strong>——同一套 Agent 逻辑，选型不同月账单差 6 倍。这就是为什么 Agent 团队必须把模型单价放进架构评审，选型数据可以直接用我们的 <a href="/platforms">平台对比页</a>横向筛。</p>
+            <p>还有一个容易被忽略的杠杆：缓存。上面 66,000 Token 输入里，固定前缀和历次工具结果都是"每轮重复发送"的内容，前缀稳定的情况下可以命中提示缓存价（GPT-5 缓存输入约 $0.125/1M，是标准价的十分之一）。在较理想的缓存命中假设下，这个任务的成本可以压到约 $0.08，省下 35% 左右——实际收益取决于前缀是否足够稳定，机制见 <a href="/blog/ai-api-caching-optimization-2026">提示缓存优化指南</a>。</p>
+
+            <h2>三、Agent 成本失控的 4 个真实原因</h2>
+            <h3>1. 工具循环没有上限</h3>
+            <p>最常见的翻车方式：模型陷入"查了又查"的循环，一个任务跑了几十轮才撞到超时。没有 <code>max_iterations</code> 上限的 Agent，单任务成本放大 100 倍不是玩笑。我们的 <a href="/blog/ai-api-bill-explosion-hidden-costs-2026">账单暴涨排查指南</a>里就有重试和循环叠加导致账单翻 4 倍的真实案例。</p>
+            <h3>2. 工具结果全量塞进上下文</h3>
+            <p>把整个网页 HTML、整张数据库表、整个 JSON 文件直接塞给模型，是最典型的浪费。一个 50,000 Token 的网页如果被 8 轮引用，仅它一项就贡献 40 万 Token 输入。<strong>正确做法是工具侧裁剪：只返回字段化摘要，长文本截断，超出部分给链接而不是内容。</strong></p>
+            <h3>3. 用推理模型做每一轮调度</h3>
+            <p>推理模型（o 系列、DeepSeek R1 等）每一轮都会生成思维链并按输出价计费。第 1 轮"判断该调哪个工具"这种简单决策，用推理模型纯属高射炮打蚊子——参考 <a href="/blog/ai-api-reasoning-token-billing-guide-2026">推理模型思考 Token 计费指南</a>，该用旗舰的环节只有一个：最终生成。</p>
+            <h3>4. 失败重试全价计费</h3>
+            <p>工具调用失败后自动重试，每次重试都是一轮完整的请求。没有去重和退避机制的重试风暴，会在业务高峰期把成本和限流问题同时放大，429 的处理方式见 <a href="/blog/ai-api-rate-limit-429-solution-guide-2026">限流应对指南</a>。</p>
+
+            <h2>四、5 个立竿见影的成本控制手段</h2>
+            <ul>
+                <li><strong>双重熔断：迭代上限 + 任务预算</strong>。给每个任务设 <code>max_iterations</code>（如 12 轮）和 Token 预算（累计 usage 超阈值即熔断降级或转人工），这是保底线，没有它其他优化都白搭；</li>
+                <li><strong>工具结果瘦身</strong>：字段化返回、长文本截断、大对象给引用。经验上这一条能砍掉 Agent 输入量的 40%～60%；</li>
+                <li><strong>上下文压缩</strong>：超过阈值后把早期轮次的工具结果摘要化或滑动窗口截断，多轮长任务收益极大，方法见 <a href="/blog/ai-api-conversation-context-memory-management-guide-2026">上下文与记忆管理指南</a>；</li>
+                <li><strong>固定前缀 + 提示缓存</strong>：系统提示词和工具定义保持逐字节稳定，享受约十分之一的缓存输入价；</li>
+                <li><strong>分级调用</strong>：调度、判断、路由用轻量模型（GPT-5 mini、Haiku 4.5、Flash 这一档），只在最终生成时请旗舰出场，整体可省 50% 以上，设计模板见 <a href="/blog/ai-api-llm-routing-tiered-playbook-guide-2026">分级路由实战手册</a>；离线批量任务（如夜间批量跑 Agent）还可以叠加 Batch API 官方五折，见 <a href="/blog/ai-api-batch-mode-half-price-guide-2026">Batch API 半价实战</a>。</li>
+            </ul>
+            <p>上线后别让优化停在纸面：按任务维度记录每次请求的 usage 字段，统计轮次分布和单任务成本分布，异常任务自动告警，具体做法见 <a href="/blog/ai-api-cost-attribution-tracking-2026">成本归因与用量追踪</a>。</p>
+
+            <h2>五、Agent 成本控制决策清单</h2>
+            <ul>
+                <li><strong>上线前用真实任务跑 20 次</strong>，统计轮次数和 Token 分布，代入本文公式估算单任务成本，别用感觉代替数据；</li>
+                <li><strong>迭代上限和 Token 预算双熔断是第一优先级</strong>，先于一切模型选型讨论；</li>
+                <li><strong>工具返回值做字段化裁剪</strong>，禁止把原始 HTML、完整文件塞进上下文；</li>
+                <li><strong>调度用轻量模型，生成才用旗舰</strong>，推理模型只出现在真正需要深度推理的环节；</li>
+                <li><strong>固定前缀逐字节稳定</strong>，让每一轮重复输入都能命中缓存价；</li>
+                <li><strong>重试必须带退避和去重</strong>，失败任务设硬上限；</li>
+                <li><strong>每月复盘一次单任务成本</strong>，轮次数涨了先查提示词改动，再查模型行为漂移。</li>
+            </ul>
+            <p>更多省钱方法可以浏览 <a href="/blog/guides">全部攻略</a>，或者从 <a href="/blog/ai-api-cost-optimization-2026">AI API 成本优化全景路线</a>看整体框架。</p>
+
+            <h2>常见问题</h2>
+            <h3>为什么 Agent 比普通聊天贵 10 倍以上？</h3>
+            <p>因为多轮循环下输入是平方级增长的：普通聊天只发一次输入，Agent 第 k 轮要重发前 k-1 轮的全部历史。本文案例中 8 轮任务的累计输入（66,000 Token）是单轮聊天（4,500 Token）的约 15 倍，叠加输出多 8 倍，综合成本放大 10 倍以上。</p>
+            <h3>工具调用本身要额外收费吗？</h3>
+            <p>自建函数调用（Function Calling）本身不单独收费，计费的仍是每轮请求的输入输出 Token。但厂商的内置工具——联网搜索、代码解释器、文件检索等——通常按次或按量单独计费，选型时要把这部分结构性费用算进去。</p>
+            <h3>怎么给单个 Agent 任务设预算？</h3>
+            <p>用 P95 轮次 × 每轮用量估算单任务 Token 上限，再乘以模型单价换算成金额；运行时逐轮累加 API 响应里的 usage 字段，超过 80% 预算就告警，超过 100% 熔断降级或转人工。预算值要用真实流量持续校准，不是定一次就完事。</p>
+            <h3>哪些模型跑 Agent 性价比高？</h3>
+            <p>Agent 的账单大头是重复发送的输入 Token，所以<strong>输入单价低、缓存命中价低、输出单价低</strong>的模型占优——这正是国产模型（如 DeepSeek V3.2）在 Agent 场景价格优势极大的原因。质量不够时再上分级调用：轻量模型跑调度，旗舰模型跑最终生成。</p>
+
+            <div class="tip-box">
+                <div class="tip-box-title">本文参考的官方定价来源</div>
+                <p>测算所用单价取自各厂商官方定价页发稿时列示口径，后续可能随版本调整：OpenAI API Pricing（openai.com/api/pricing）、Anthropic Pricing（anthropic.com/pricing）、DeepSeek Pricing（api-docs.deepseek.com）。文中 Agent 任务用量为方法论演示用的典型假设，实际请以你的真实 usage 数据为准；本文不构成任何消费或投资建议。</p>
+            </div>
+
+            <h2>延伸阅读</h2>
+            <ul>
+                <li><a href="/blog/ai-agent-development-guide-2026">AI Agent 开发完整指南</a></li>
+                <li><a href="/blog/llm-api-pricing-comparison-token-cost-guide-2026">大模型 API 价格对比与账单拆解（2026 版）</a></li>
+                <li><a href="/blog/ai-api-llm-routing-tiered-playbook-guide-2026">LLM 分级路由实战手册</a></li>
+                <li><a href="/blog/ai-api-caching-optimization-2026">提示缓存（Prompt Caching）优化指南</a></li>
+                <li><a href="/blog/ai-api-conversation-context-memory-management-guide-2026">对话上下文与记忆管理指南</a></li>
+                <li><a href="/blog/ai-api-reasoning-token-billing-guide-2026">推理模型思考 Token 计费指南</a></li>
+                <li><a href="/blog/ai-api-bill-explosion-hidden-costs-2026">AI API 账单暴涨与隐藏费用排查</a></li>
+                <li><a href="/blog/ai-api-cost-attribution-tracking-2026">AI API 成本归因与用量追踪</a></li>
+                <li><a href="/blog/guides">更多攻略文章</a></li>
+            </ul>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-logo">TokenNexus</div>
+        <p class="footer-text">全球 AI API 平台导航 · 价格对比 · 实用攻略</p>
+        <div class="footer-links">
+            <a href="/">首页</a>
+            <a href="/platforms">平台对比</a>
+            <a href="/blog/guides">攻略合集</a>
+        </div>
+    </footer>
+</body>
+</html>
