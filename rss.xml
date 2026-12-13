@@ -6,8 +6,80 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 13 Dec 2026 01:52:28 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 15:41:16 GMT</lastBuildDate>
     <ttl>120</ttl>
+    <item>
+      <title>Researchers found that video games like Tetris can hinder AI cyberattacks</title>
+      <link>https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/</link>
+      <guid isPermaLink="false">ev_1iwb4z4</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <description>Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>微软 AI 产品负责人之一 Bustamante 给 React 判死刑：明年智能体会让世界 Rust、Solid 化</title>
+      <link>https://www.ithome.com/1/041/245.htm</link>
+      <guid isPermaLink="false">ev_z9y94z</guid>
+      <pubDate>Sun, 13 Dec 2026 13:15:19 GMT</pubDate>
+      <description>IT之家 12 月 13 日消息，据 Windows Latest 今日报道，微软 Outlook 与 Copilot 应用内 AI 信息流的产品负责人尼古拉斯・布斯塔曼特（Nicolas Bustamante）12 月 12 日在 X 上写道“ RIP React（2013-2026） ”，断言明年起智能体会改写人类写过的所有软件，Solid 将接手，20…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>20min做出网页版“王者荣耀”，GPT-6.3这次是真藏不住了</title>
+      <link>https://www.tmtpost.com/8238721.html</link>
+      <guid isPermaLink="false">ev_b6yeye</guid>
+      <pubDate>Sun, 13 Dec 2026 09:56:52 GMT</pubDate>
+      <description>GPT-6.3 Astra实测对账：能力达标，成本优势突出</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>净利涨 105%，英伟达却撕了普华永道的意见</title>
+      <link>https://www.tmtpost.com/8238639.html</link>
+      <guid isPermaLink="false">ev_5xdzmc</guid>
+      <pubDate>Sun, 13 Dec 2026 08:30:07 GMT</pubDate>
+      <description>你心中的女神，可能并不完美。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Meta不再执着造一个“万物原点”？</title>
+      <link>https://www.tmtpost.com/8238644.html</link>
+      <guid isPermaLink="false">ev_1ekafq8</guid>
+      <pubDate>Sun, 13 Dec 2026 08:30:05 GMT</pubDate>
+      <description>硬件只是AI得以栖身的交互载体</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>澳门这场自动驾驶圆桌，三家公司谈的都是全球市场的规模化门槛</title>
+      <link>https://www.tmtpost.com/8237015.html</link>
+      <guid isPermaLink="false">ev_17bucdl</guid>
+      <pubDate>Sun, 13 Dec 2026 08:17:07 GMT</pubDate>
+      <description>人类司机一天开8小时，无人车理论上可以开24小时。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>实测GPT-6.3 Astra：VibeResearch，等来了它的Persistent Mode</title>
+      <link>https://www.tmtpost.com/8238444.html</link>
+      <guid isPermaLink="false">ev_1fax5yi</guid>
+      <pubDate>Sun, 13 Dec 2026 07:47:23 GMT</pubDate>
+      <description>单次任务最长可设置24小时的执行时间。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜</title>
+      <link>https://www.ifanr.com/1700755</link>
+      <guid isPermaLink="false">ev_x5q5iq</guid>
+      <pubDate>Sun, 13 Dec 2026 03:00:08 GMT</pubDate>
+      <description>GitHub 快成「野生数学顶刊」了 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
     <item>
       <title>报告称 AI 导致入门级岗位流失，美国经济每年或损失 110 亿美元</title>
       <link>https://www.ithome.com/1/041/091.htm</link>
@@ -153,6 +225,15 @@
       <category>English</category>
     </item>
     <item>
+      <title>AI has cracked Russia's doomsday radio, the most famous numbers station</title>
+      <link>https://100toolkit.com/blog/uvb-76/</link>
+      <guid isPermaLink="false">ev_tidc08</guid>
+      <pubDate>Sat, 12 Dec 2026 21:12:56 GMT</pubDate>
+      <description>Article URL: https://100toolkit.com/blog/uvb-76/ Comments URL: https://news.ycombinator.com/item?id=50869673 Points: 55 # Comments: 21</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
       <title>Google may have paused its work with data labeling startup Mercor</title>
       <link>https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/</link>
       <guid isPermaLink="false">ev_99o6ev</guid>
@@ -162,20 +243,11 @@
       <category>English</category>
     </item>
     <item>
-      <title>Researchers derailed AI cyberattacks with video games</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games</link>
-      <guid isPermaLink="false">ev_1ho9azy</guid>
-      <pubDate>Sat, 12 Dec 2026 19:13:02 GMT</pubDate>
-      <description>Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked seve…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
       <title>Anthropic employees using newfound wealth to build sprawling doomsday compounds</title>
       <link>https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds</link>
       <guid isPermaLink="false">ev_wsj4dz</guid>
       <pubDate>Sat, 12 Dec 2026 18:43:23 GMT</pubDate>
-      <description>Article URL: https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds Comments URL: https://news.ycombinator.com/item?id=50868206 Points: 64 # …</description>
+      <description>Article URL: https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds Comments URL: https://news.ycombinator.com/item?id=50868206 Points: 69 # …</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>English</category>
     </item>
@@ -205,78 +277,6 @@
       <description>OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog p…</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>English</category>
-    </item>
-    <item>
-      <title>AI办公进企业，WPS Comate的To B生意怎么做？</title>
-      <link>https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html</link>
-      <guid isPermaLink="false">ev_ov6k6e</guid>
-      <pubDate>Sat, 12 Dec 2026 13:49:00 GMT</pubDate>
-      <description>过去半年，AI办公赛道持续升温。雷峰网与多位业内人士交流市场竞争态势时，有一个玩家常被视为有力竞争者——金山办公。 今年7月，金山办公正式推出面向组织级场景的AI办公智能体WPS Comate。金山办公何以被视为有力竞争者？ 一方面，金山办公在办公领域已积累了政企与民企的客户基本盘；另一方面，在AI办公竞争逐渐转向企业上下文的过程中，WPS 365也有自己的…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>AI fan films have none of their low-budget predecessors’ human charm</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman</link>
-      <guid isPermaLink="false">ev_1sfdodo</guid>
-      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Most of this year's bigger AI &quot;films&quot; like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were …</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>清华 北大 港大 加州伯克利等名校选手亮相，ATEC2026香港山地拼真机</title>
-      <link>https://www.leiphone.com/category/ai/l0vMO6alf72c1GZu.html</link>
-      <guid isPermaLink="false">ev_eduemw</guid>
-      <pubDate>Sat, 12 Dec 2026 10:25:00 GMT</pubDate>
-      <description>香港麦理浩径起点附近，一条约1公里的山地环线成为机器人的考场。越野行进、垃圾拾取与分类投放、复杂地形越障，三项任务连续完成，限时60分钟。 12月12日，2026年度ATEC科技精英赛（以下简称“ATEC2026”）线下决赛在中国香港开幕。本届大赛以“AI and Robotics Real-World Extreme Challenge”为主题，经过线上赛…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>左手数据、右手整机，鹿明机器人数亿融资后的身份焦虑</title>
-      <link>https://www.tmtpost.com/8238148.html</link>
-      <guid isPermaLink="false">ev_1ls5ns7</guid>
-      <pubDate>Sat, 12 Dec 2026 10:07:22 GMT</pubDate>
-      <description>谁是具身智能中的“藤真”？</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>全景复盘12月密码惊魂周：从币圈大爆仓到全球基建换锁</title>
-      <link>https://www.tmtpost.com/8238236.html</link>
-      <guid isPermaLink="false">ev_rkoffv</guid>
-      <pubDate>Sat, 12 Dec 2026 10:06:56 GMT</pubDate>
-      <description>量子计算机还没来，AI先动手了。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>2026年，打工人给AI烧了多少钱？</title>
-      <link>https://www.tmtpost.com/8238085.html</link>
-      <guid isPermaLink="false">ev_1ledrhj</guid>
-      <pubDate>Sat, 12 Dec 2026 09:55:09 GMT</pubDate>
-      <description>AI付费正在从个人消费变成生产成本。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>想不起扔在哪的机械硬盘，还有大批人在狂买</title>
-      <link>https://www.tmtpost.com/8238141.html</link>
-      <guid isPermaLink="false">ev_f3jjiq</guid>
-      <pubDate>Sat, 12 Dec 2026 09:55:04 GMT</pubDate>
-      <description>消费设备转向固态盘，数据中心却仍在为备份、媒体素材和AI训练数据扩充大容量近线盘。2027年需求能否延续，要看长期留存数据和云厂商订单；换更大硬盘还须兼顾读写性能、系统验证与供货节奏。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>丘成桐：必须加大基础科学投入，让科学家与 AI 和产业界共同发展</title>
-      <link>https://www.ithome.com/1/040/973.htm</link>
-      <guid isPermaLink="false">ev_1agrv2g</guid>
-      <pubDate>Sat, 12 Dec 2026 08:32:41 GMT</pubDate>
-      <description>IT之家 12 月 12 日消息，据《财经》杂志，12 月 11 日，菲尔兹奖得主、清华大学讲席教授丘成桐在特别主旨演讲中指出：“科学界对 AI 有很多不同看法。 我主张 AI 仍然是个工具 ，我们做研究，是为了揭开大自然的奥秘。既然目标是求真， 凡能帮助我们更快接近真理的工具，都该在合理的范围内使用 。” 目前，AI 虽拥有逻辑推理能力， 但无法提出有价值…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
     </item>
   </channel>
 </rss>
