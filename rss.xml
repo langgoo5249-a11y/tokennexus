@@ -6,8 +6,62 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 18:41:29 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 23:25:17 GMT</lastBuildDate>
     <ttl>120</ttl>
+    <item>
+      <title>ChatGPT’s Skydive voice control is now on Windows</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control</link>
+      <guid isPermaLink="false">ev_1vbhcsk</guid>
+      <pubDate>Fri, 18 Dec 2026 23:04:08 GMT</pubDate>
+      <description>OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>OpenAI 内部自曝：AI 搞科研开始“自作主张”，一半关键操作根本不告诉人类</title>
+      <link>https://www.ithome.com/1/044/347.htm</link>
+      <guid isPermaLink="false">ev_1c4tqz1</guid>
+      <pubDate>Fri, 18 Dec 2026 22:54:36 GMT</pubDate>
+      <description>IT之家 12 月 19 日消息，OpenAI 昨日（12 月 18 日）发布博文，报告称 公司内部的 AI 智能体正越来越多地替研究人员“拿主意”，而且不少关键决策并未告知人类。 IT之家附上相关截图如下： 研究分析了 4 月 1 日至 11 月 30 日期间的 15 万个内部上下文窗口。结果显示，剔除批量工作流后，Codex 做出的研究设计决策在 4 月…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>股价暴涨 12% 创新高：Anthropic 市值冲破 2 万亿美元，跻身全球第七大上市公司</title>
+      <link>https://www.ithome.com/1/044/349.htm</link>
+      <guid isPermaLink="false">ev_8a64j</guid>
+      <pubDate>Fri, 18 Dec 2026 22:43:42 GMT</pubDate>
+      <description>IT之家 12 月 19 日消息，AI 公司 Anthropic 股价本周五股价收盘上涨 12%，市值首次突破 2 万亿美元 （IT之家注：现汇率约合 13.43 万亿元人民币） 大关。这也是其股价连续六天上涨后的结果。 在美国东部时间 12 月 18 日周五 16 点（北京时间 12 月 19 日凌晨 5 点）美股收盘后， Anthropic 股价报收 1…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>FTC and DOJ say that reverse acquihires need to go through antitrust review</title>
+      <link>https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust</link>
+      <guid isPermaLink="false">ev_opsvm2</guid>
+      <pubDate>Fri, 18 Dec 2026 22:37:33 GMT</pubDate>
+      <description>Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal T…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension</title>
+      <link>https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/</link>
+      <guid isPermaLink="false">ev_mxnrnb</guid>
+      <pubDate>Fri, 18 Dec 2026 22:19:44 GMT</pubDate>
+      <description>The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>Anthropic wants to pace AI development. Wall Street is betting on acceleration.</title>
+      <link>https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</link>
+      <guid isPermaLink="false">ev_1wdsx13</guid>
+      <pubDate>Fri, 18 Dec 2026 20:48:26 GMT</pubDate>
+      <description>Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasin…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
     <item>
       <title>谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍</title>
       <link>https://www.ithome.com/1/044/345.htm</link>
@@ -144,6 +198,15 @@
       <category>中文</category>
     </item>
     <item>
+      <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
+      <link>https://openai.com/index/human-oversight-of-ai-research</link>
+      <guid isPermaLink="false">ev_ht39cj</guid>
+      <pubDate>Fri, 18 Dec 2026 11:30:00 GMT</pubDate>
+      <description>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
       <title>人工智能基础设施的另一面：从能力建设到价值体系构建</title>
       <link>https://www.tmtpost.com/8246124.html</link>
       <guid isPermaLink="false">ev_1e9m6jo</guid>
@@ -212,69 +275,6 @@
       <guid isPermaLink="false">ev_1tcnxbj</guid>
       <pubDate>Fri, 18 Dec 2026 10:39:30 GMT</pubDate>
       <description>IT之家 12 月 18 日消息，铭瑄 (Maxsun) 今日宣布推出 Intel Arc Pro B65 Super 32G Turbo 专业显卡。其 GPU 核心频率为 2.68GHz ， 提供 226 TOPS 的 INT8 AI 算力 ，功耗设定为 260W。 这款显卡 三维 267×111×38.15 (mm) ，搭载单涡轮风扇散热，配备防护背板；…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>“正常履职”四天后，AI算力新贵董事长全面辞任</title>
-      <link>https://www.tmtpost.com/8244990.html</link>
-      <guid isPermaLink="false">ev_1poyn0j</guid>
-      <pubDate>Fri, 18 Dec 2026 10:24:16 GMT</pubDate>
-      <description>利通电子澄清传闻四天后，公司董事长、副总裁双双辞任。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>博主教我学 AI，ChatGPT 却说这是在毁掉我？</title>
-      <link>https://www.ifanr.com/1702504</link>
-      <guid isPermaLink="false">ev_pv32ao</guid>
-      <pubDate>Fri, 18 Dec 2026 10:03:05 GMT</pubDate>
-      <description>与不确定性共处 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>When the U.S. Military Implemented AI, Civilian Deaths Rose</title>
-      <link>https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/</link>
-      <guid isPermaLink="false">ev_1uobre2</guid>
-      <pubDate>Fri, 18 Dec 2026 09:50:47 GMT</pubDate>
-      <description>Article URL: https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/ Comments URL: https://news.ycombinator.com/item?id=50949205 Points: 62 # Comments: 34</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>三星面向移动设备的 LPDDR6 内存预计于 2027 年底推出</title>
-      <link>https://www.ithome.com/1/044/218.htm</link>
-      <guid isPermaLink="false">ev_zxpe4q</guid>
-      <pubDate>Fri, 18 Dec 2026 09:49:56 GMT</pubDate>
-      <description>IT之家 12 月 18 日消息，据韩媒 The Elec 报道，三星电子设备解决方案（DS）部门存储事业部商品企划团队负责人崔长锡于当地时间 16 日在首尔举行的人工智能半导体未来技术会议上表示：“从明年开始，多家 GPU 和 CPU 企业将采用基于 LPDDR6 的服务器用内存模组 SOCAMM。” IT之家注意到，在演讲结束后的媒体交流环节，崔长锡在回…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>OpenAI 发布重组后首份公共利益影响力报告：周活超 12 亿，90% 以上用户使用免费方案</title>
-      <link>https://www.ithome.com/1/044/217.htm</link>
-      <guid isPermaLink="false">ev_18v9njb</guid>
-      <pubDate>Fri, 18 Dec 2026 09:46:58 GMT</pubDate>
-      <description>IT之家 12 月 18 日消息，OpenAI 于 12 月 17 日发布 2026 年度《Public Benefit Impact Report》（公共利益影响力报告），这是其 2025 年资本重组后的首份年度公开影响力报告。OpenAI 表示， 计划此后每年发布该报告 ，公开其向使命推进的进展，包括仍需改进之处。 用户规模方面，OpenAI 称截至 2…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞</title>
-      <link>https://www.qbitai.com/2026/12/517873.html</link>
-      <guid isPermaLink="false">ev_ye78ts</guid>
-      <pubDate>Fri, 18 Dec 2026 09:38:37 GMT</pubDate>
-      <description>两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>对话陈安妮：搞破产了都要做仿生Agent</title>
-      <link>https://www.qbitai.com/2026/12/517876.html</link>
-      <guid isPermaLink="false">ev_soyn01</guid>
-      <pubDate>Fri, 18 Dec 2026 09:38:27 GMT</pubDate>
-      <description>Livo要做仿生大脑。</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
     </item>
