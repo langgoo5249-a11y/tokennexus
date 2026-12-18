@@ -6,8 +6,134 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 04:27:09 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:11:06 GMT</lastBuildDate>
     <ttl>120</ttl>
+    <item>
+      <title>视频大模型，一年跑进决赛圈</title>
+      <link>https://www.tmtpost.com/8245860.html</link>
+      <guid isPermaLink="false">ev_gsqtto</guid>
+      <pubDate>Fri, 18 Dec 2026 11:31:26 GMT</pubDate>
+      <description>最近两周有至少六款AI视频相关模型上线，背后是一个诱人的市场</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>人工智能基础设施的另一面：从能力建设到价值体系构建</title>
+      <link>https://www.tmtpost.com/8246124.html</link>
+      <guid isPermaLink="false">ev_1e9m6jo</guid>
+      <pubDate>Fri, 18 Dec 2026 11:14:45 GMT</pubDate>
+      <description>超越五层蛋糕，重新思考智能时代的文明基座及安全体系。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>英伟达 GeForce NOW 将于 2027H1 率先支持 HDR10+ GAMING 特性</title>
+      <link>https://www.ithome.com/1/044/260.htm</link>
+      <guid isPermaLink="false">ev_2k569h</guid>
+      <pubDate>Fri, 18 Dec 2026 11:09:27 GMT</pubDate>
+      <description>IT之家 12 月 18 日消息，三星电子当地时间今日宣布与 NVIDIA（英伟达）展开合作： GeForce NOW 将于 2027 年上半年在云游戏类别中率先支持 HDR10+ GAMING 与 ADAPTIVE 特性 。 IT之家注： HDR10+ 是一项三星电子牵头并主导的 HDR 内容生态规范，主打开放和免版税。 HDR10+ GAMING 能够分…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>大厂进入“大收权时代”：AI竞争下字节、阿里、腾讯的三种集中逻辑</title>
+      <link>https://www.tmtpost.com/8245726.html</link>
+      <guid isPermaLink="false">ev_1bgkcop</guid>
+      <pubDate>Fri, 18 Dec 2026 11:00:47 GMT</pubDate>
+      <description>过去大厂可以按业务成熟度来分配权力——成熟业务放权、新业务收权；但AI竞争的特殊性在于，它同时要求资源高度集中和场景高度分散，这两股力量方向相反，架构调整因此面临更复杂的考验。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>“香港高考”DSE 新规：考生不得佩戴智能眼镜进入考场</title>
+      <link>https://www.ithome.com/1/044/256.htm</link>
+      <guid isPermaLink="false">ev_w4hhic</guid>
+      <pubDate>Fri, 18 Dec 2026 10:47:35 GMT</pubDate>
+      <description>IT之家 12 月 18 日消息，香港考评局今日（18 日）出版 2027 年文凭试《考生手册》，同时公布推行一系列强化防作弊措施。 IT之家注：香港中学文凭考试（简称 DSE 或“文凭试”）是香港考试及评核局主办的公开考试，俗称“香港高考”，成绩受香港、内地及海外高校广泛认可。 其中， 考生不得在考场范围内佩戴智能眼镜 ，包括配备人工智能（AI）或增强现实…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>微软用 Rust 重写 Win11 系统监视器 Sysmon 15.3，Sysinternals 组件陆续迁移中</title>
+      <link>https://www.ithome.com/1/044/254.htm</link>
+      <guid isPermaLink="false">ev_dkhqmi</guid>
+      <pubDate>Fri, 18 Dec 2026 10:42:18 GMT</pubDate>
+      <description>IT之家 12 月 18 日消息，据 Neowin 今日报道，微软正将旗下 Sysinternals 工具套件中的关键代码迁移至 Rust 语言，系统监控工具 Sysmon 成为首个完成迁移的组件。 微软 Azure CTO、副首席信息安全官及技术研究员 Mark Russinovich 在领英发文确认，该项目大量使用了智能体 AI 辅助开发，Sysmon …</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>铭瑄推出 Arc Pro B65 Super 32G Turbo 专业显卡，算力 226 TOPS</title>
+      <link>https://www.ithome.com/1/044/253.htm</link>
+      <guid isPermaLink="false">ev_1tcnxbj</guid>
+      <pubDate>Fri, 18 Dec 2026 10:39:30 GMT</pubDate>
+      <description>IT之家 12 月 18 日消息，铭瑄 (Maxsun) 今日宣布推出 Intel Arc Pro B65 Super 32G Turbo 专业显卡。其 GPU 核心频率为 2.68GHz ， 提供 226 TOPS 的 INT8 AI 算力 ，功耗设定为 260W。 这款显卡 三维 267×111×38.15 (mm) ，搭载单涡轮风扇散热，配备防护背板；…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>“正常履职”四天后，AI算力新贵董事长全面辞任</title>
+      <link>https://www.tmtpost.com/8244990.html</link>
+      <guid isPermaLink="false">ev_1poyn0j</guid>
+      <pubDate>Fri, 18 Dec 2026 10:24:16 GMT</pubDate>
+      <description>利通电子澄清传闻四天后，公司董事长、副总裁双双辞任。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>博主教我学 AI，ChatGPT 却说这是在毁掉我？</title>
+      <link>https://www.ifanr.com/1702504</link>
+      <guid isPermaLink="false">ev_pv32ao</guid>
+      <pubDate>Fri, 18 Dec 2026 10:03:05 GMT</pubDate>
+      <description>与不确定性共处 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>三星面向移动设备的 LPDDR6 内存预计于 2027 年底推出</title>
+      <link>https://www.ithome.com/1/044/218.htm</link>
+      <guid isPermaLink="false">ev_zxpe4q</guid>
+      <pubDate>Fri, 18 Dec 2026 09:49:56 GMT</pubDate>
+      <description>IT之家 12 月 18 日消息，据韩媒 The Elec 报道，三星电子设备解决方案（DS）部门存储事业部商品企划团队负责人崔长锡于当地时间 16 日在首尔举行的人工智能半导体未来技术会议上表示：“从明年开始，多家 GPU 和 CPU 企业将采用基于 LPDDR6 的服务器用内存模组 SOCAMM。” IT之家注意到，在演讲结束后的媒体交流环节，崔长锡在回…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>OpenAI 发布重组后首份公共利益影响力报告：周活超 12 亿，90% 以上用户使用免费方案</title>
+      <link>https://www.ithome.com/1/044/217.htm</link>
+      <guid isPermaLink="false">ev_18v9njb</guid>
+      <pubDate>Fri, 18 Dec 2026 09:46:58 GMT</pubDate>
+      <description>IT之家 12 月 18 日消息，OpenAI 于 12 月 17 日发布 2026 年度《Public Benefit Impact Report》（公共利益影响力报告），这是其 2025 年资本重组后的首份年度公开影响力报告。OpenAI 表示， 计划此后每年发布该报告 ，公开其向使命推进的进展，包括仍需改进之处。 用户规模方面，OpenAI 称截至 2…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>云图知行张凡：放弃地面采集，押注 AI 生成地图 | 世界模型 50 人</title>
+      <link>https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html</link>
+      <guid isPermaLink="false">ev_clnugm</guid>
+      <pubDate>Fri, 18 Dec 2026 09:38:00 GMT</pubDate>
+      <description>从高德到腾讯，一位深耕地图行业十余年的亲历者，如何用AI重绘世界地图。 作者丨 李秋悦 编辑丨 吴 彤 地图行业，早已越过了创业的黄金时代。 谷歌、高德、腾讯等地图厂商用十几年乃至几十年积累的地理数据，对一家创业公司而言，如果继续沿用传统路径采集、生产和维护全球地图，无疑是一笔沉重投入。 2025年7月，张凡离开腾讯，与两位高德时期老同事创办云图知行。他们选…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>从好莱坞工作室到车企与机器人团队，Seedance 客户生态亮相 FORCE 大会</title>
+      <link>https://www.leiphone.com/category/industrynews/GY9mCJ8U13ouONut.html</link>
+      <guid isPermaLink="false">ev_1c10r7b</guid>
+      <pubDate>Fri, 18 Dec 2026 09:23:00 GMT</pubDate>
+      <description>12 月 18 日，2026 火山引擎 FORCE 原动力大会 GenMedia 板块在上海世博中心举行。围绕 Seedance 视频生成模型及其创作生态，即梦、LibTV 专场的品牌方、内容团队与创作者与其他客户一并到场，覆盖影视制作、广告营销、电商短视频、游戏互动、汽车、机器人、教育、短剧出海等方向，分享 AI 进入真实生产链路的实践案例。 本次大会上，…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>GAIR 2026 空间智能与多模态分论坛：MMLab 首次四代同台，十位产学先锋拆解产业下一程</title>
+      <link>https://www.leiphone.com/category/industrynews/2f7EOzTps7ZZrQun.html</link>
+      <guid isPermaLink="false">ev_1fhz4q4</guid>
+      <pubDate>Fri, 18 Dec 2026 06:12:00 GMT</pubDate>
+      <description>12 月 18 至 19 日，第九届 GAIR 全球人工智能与机器人大会将在深圳前海华侨城 JW 万豪酒店举行。主论坛之外，大会开设五个分论坛， “空间智能与多模态”是其中之一。 雷峰网雷峰网 2026 年，让 AI 从数字世界走进物理世界，成了不少论坛共同的开场白。落到这个专场，命题还要再具体一点：多模态攒下的理解能力，怎么接到空间表示与真机执行上，又怎么…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
     <item>
       <title>湖北重拳整治涉企网络黑嘴：一批 AI 造假抹黑、恶意拉踩账号依法遭罚</title>
       <link>https://www.ithome.com/1/043/946.htm</link>
@@ -144,137 +270,11 @@
       <category>English</category>
     </item>
     <item>
-      <title>Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it</title>
+      <title>Thinking Machines launches its real-time AI model in limited preview</title>
       <link>https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/</link>
       <guid isPermaLink="false">ev_mxhnp0</guid>
       <pubDate>Fri, 18 Dec 2026 01:32:25 GMT</pubDate>
       <description>After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>India’s deep tech ambitions collide with its VCs’ risk appetite</title>
-      <link>https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/</link>
-      <guid isPermaLink="false">ev_bgrqvw</guid>
-      <pubDate>Fri, 18 Dec 2026 01:02:00 GMT</pubDate>
-      <description>Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>AI巨头买空旧书：一道正在消失的护城河</title>
-      <link>https://www.tmtpost.com/8245169.html</link>
-      <guid isPermaLink="false">ev_14112z4</guid>
-      <pubDate>Fri, 18 Dec 2026 00:59:53 GMT</pubDate>
-      <description>买书、切脊、扫描。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>Edge AI Daily 早报（12月18日）</title>
-      <link>https://www.tmtpost.com/8245130.html</link>
-      <guid isPermaLink="false">ev_1rvrdve</guid>
-      <pubDate>Fri, 18 Dec 2026 00:38:34 GMT</pubDate>
-      <description>美国拟为受限英伟达GPU加装地理停用机制，出口管制由禁售延伸至禁用；英伟达拟130亿美元收购Hugging Face，并以自持设备、容量分成和定制芯片重塑AI基建。四州检察长起诉OpenAI、谷歌、Meta，要求10%算力安全配额。Anthropic洽谈170亿美元购芯融资，推Claude登录入口；OpenAI IPO窗口前移，Skydive/Freefal…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录</title>
-      <link>https://www.ifanr.com/1702325</link>
-      <guid isPermaLink="false">ev_5tvlxn</guid>
-      <pubDate>Fri, 18 Dec 2026 00:30:11 GMT</pubDate>
-      <description>· 《GTA VI》成为美国历史上首发规模最大的游戏 · 保时捷 CEO：911 永远不会推出纯电版 · 赛力斯首款消费级机器狗 Brio 亮相，搭载豆包大模型 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>【钛晨报】十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南</title>
-      <link>https://www.tmtpost.com/8245032.html</link>
-      <guid isPermaLink="false">ev_qiw1id</guid>
-      <pubDate>Thu, 17 Dec 2026 23:20:00 GMT</pubDate>
-      <description>幸运咖中国大区CEO潘国飞被免职；腾讯混元发布新一代图像模型Hy Image3.5；大韩航空与韩亚航空完成整合，韩国诞生超大型航空公司；亚马逊云服务：加快后量子密码技术迁移，90%服务已提供支持；Anthropic据报因网络攻击暂停与AI数据公司Mercor合作；两部门：《通知》制定支撑外向型企业产品绿色声明，应对国际碳关税等贸易壁垒；市场监管总局公开征集2…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>Grok offered suicide advice to a man who gambled away his savings, lawsuit says</title>
-      <link>https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/</link>
-      <guid isPermaLink="false">ev_1a88fl1</guid>
-      <pubDate>Thu, 17 Dec 2026 22:16:36 GMT</pubDate>
-      <description>The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal laws…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>Congress found a guy they’re madder at than Jensen Huang</title>
-      <link>https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing</link>
-      <guid isPermaLink="false">ev_bxyp69</guid>
-      <pubDate>Thu, 17 Dec 2026 21:56:23 GMT</pubDate>
-      <description>Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with &quot;LFG&quot; energy. But over three hours, his attempt to redi…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>Mercor acknowledges customers paused projects after security incident</title>
-      <link>https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/</link>
-      <guid isPermaLink="false">ev_6flgkv</guid>
-      <pubDate>Thu, 17 Dec 2026 20:58:38 GMT</pubDate>
-      <description>The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>Lutnick stands by embattled Nvidia CEO Jensen Huang</title>
-      <link>https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/</link>
-      <guid isPermaLink="false">ev_h0q63j</guid>
-      <pubDate>Thu, 17 Dec 2026 20:52:29 GMT</pubDate>
-      <description>&quot;You realize how crazy this is,&quot; one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security a…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China</title>
-      <link>https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/</link>
-      <guid isPermaLink="false">ev_j1xx69</guid>
-      <pubDate>Thu, 17 Dec 2026 19:55:41 GMT</pubDate>
-      <description>Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>Small pipes could be a big business—if Autofac can automate it</title>
-      <link>https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/</link>
-      <guid isPermaLink="false">ev_yoarip</guid>
-      <pubDate>Thu, 17 Dec 2026 19:30:32 GMT</pubDate>
-      <description>Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as e…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>People are going viral turning GPT-6.3 Astra into a surveillance machine</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine</link>
-      <guid isPermaLink="false">ev_s05g1j</guid>
-      <pubDate>Thu, 17 Dec 2026 18:53:08 GMT</pubDate>
-      <description>From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an u…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>Mistral takes aim at China’s open AI dominance with two new models</title>
-      <link>https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/</link>
-      <guid isPermaLink="false">ev_bbu63r</guid>
-      <pubDate>Thu, 17 Dec 2026 18:29:37 GMT</pubDate>
-      <description>French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>You can use Claude to dictate text in other apps and websites now</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation</link>
-      <guid isPermaLink="false">ev_1a2bg7q</guid>
-      <pubDate>Thu, 17 Dec 2026 18:12:25 GMT</pubDate>
-      <description>A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over …</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>English</category>
     </item>
