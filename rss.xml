@@ -6,8 +6,134 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 12:11:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:41:29 GMT</lastBuildDate>
     <ttl>120</ttl>
+    <item>
+      <title>谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍</title>
+      <link>https://www.ithome.com/1/044/345.htm</link>
+      <guid isPermaLink="false">ev_vsiy1b</guid>
+      <pubDate>Fri, 18 Dec 2026 16:46:18 GMT</pubDate>
+      <description>IT之家 12 月 19 日消息，谷歌推出 Gemini Helium 模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。 该模型定价与上下文配置如下： 输入：每百万 Tokens 1.5 美元 （IT之家注：现汇率约合 10.1 元人民币） 输出：每百万 Tokens 7.5 美元 （现汇率约合 50.3 元人民币） …</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Anthropic's Rattle Language</title>
+      <link>https://github.com/anthropics/rattle</link>
+      <guid isPermaLink="false">ev_1kb7c09</guid>
+      <pubDate>Fri, 18 Dec 2026 16:15:01 GMT</pubDate>
+      <description>Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 268 # Comments: 203</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>GPT‑Live‑1.2 with full-duplex video</title>
+      <link>https://openai.com/index/introducing-gpt-live-1-2/</link>
+      <guid isPermaLink="false">ev_uwtavs</guid>
+      <pubDate>Fri, 18 Dec 2026 16:04:39 GMT</pubDate>
+      <description>Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 223 # Comments: 86</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>OpenAI adds live video chat to ChatGPT</title>
+      <link>https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/</link>
+      <guid isPermaLink="false">ev_uuy2je</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度</title>
+      <link>https://www.ithome.com/1/044/340.htm</link>
+      <guid isPermaLink="false">ev_1rgh77o</guid>
+      <pubDate>Fri, 18 Dec 2026 15:13:06 GMT</pubDate>
+      <description>IT之家 12 月 18 日消息，据西班牙 IE 大学 17 日发布的《2026 年欧洲科技洞察》（European Tech Insights Report 2026）报告， 92% 的欧洲受访者认为应主动放缓 AI 发展速度 ，先落地社会层面的保护措施；仅 8% 认为不应为保护措施牺牲发展速度。 该报告由 IE 大学变革治理中心发布。调查于 2026 年…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>OpenCode 母公司推出开源免费 PDF 编辑器 Darkline：基于 Rust 开发，支持 Windows、macOS 多平台</title>
+      <link>https://www.ithome.com/1/044/339.htm</link>
+      <guid isPermaLink="false">ev_1qj4p0c</guid>
+      <pubDate>Fri, 18 Dec 2026 15:12:55 GMT</pubDate>
+      <description>IT之家 12 月 18 日消息，OpenCode 母公司 Anomaly 今日宣布推出免费 PDF 阅读与编辑工具 Darkline 并开源，支持 macOS、Windows、Linux 和 Web 平台，同时提供命令行工具（CLI）和 MCP 服务，方便开发者及 AI Agent 调用。 据 Darkline 官网介绍，该工具支持 PDF 文档阅读、文本…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>地平线星空 Starry 6P 舱驾融合芯片与咖咖虾量产落地，全新风云 T9L 全球首搭</title>
+      <link>https://www.ithome.com/1/044/338.htm</link>
+      <guid isPermaLink="false">ev_bnilb7</guid>
+      <pubDate>Fri, 18 Dec 2026 15:02:45 GMT</pubDate>
+      <description>IT之家 12 月 18 日消息，12 月 18 日，第二届地平线技术生态大会 (Horizon Together 2026) 在深圳开幕。大会上，地平线创始人兼 CEO 余凯与奇瑞汽车股份有限公司副总裁胡伟龙共同宣布，全新风云 T9L 将成为 全球首款 量产搭载地平线星空 Starry ® 6P 舱驾融合芯片与 咖咖虾 KKClaw ® 整车智能体操作系统…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>创造奇迹！腾势Z量产电车纽北圈速第一</title>
+      <link>https://www.qbitai.com/2026/12/517984.html</link>
+      <guid isPermaLink="false">ev_57yqqf</guid>
+      <pubDate>Fri, 18 Dec 2026 14:40:25 GMT</pubDate>
+      <description>腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>160 块 SSD 塞进 4U 机箱：超微电脑推出 Petascale 全闪服务器，最高支持 20PB 原始容量</title>
+      <link>https://www.ithome.com/1/044/333.htm</link>
+      <guid isPermaLink="false">ev_1cm958q</guid>
+      <pubDate>Fri, 18 Dec 2026 14:39:29 GMT</pubDate>
+      <description>IT之家 12 月 18 日消息，超微电脑（Supermicro）于当地时间 12 月 17 日宣布面向 AI 数据中心领域推出新款 Petascale 全闪存存储服务器，支持在一台 4U 机箱中提供最高 20PB 的原始容量。 据超微官方介绍，这款服务器最多支持 160 块 U.2 NVMe SSD，并额外提供 4 个 E1.S SSD 插槽。在搭配单盘容…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>智谱：根据 2026 年度股份激励计划授予 84.1 万股 H 股的奖励，购买价每股 0.1 元</title>
+      <link>https://www.ithome.com/1/044/332.htm</link>
+      <guid isPermaLink="false">ev_ykjknt</guid>
+      <pubDate>Fri, 18 Dec 2026 14:35:47 GMT</pubDate>
+      <description>IT之家 12 月 18 日消息，智谱 12 月 18 日在港交所公告，董事会宣布，于 2026 年 12 月 18 日，公司根据 2026 年度股份激励计划授予涉及合共 840,964 股 H 股的奖励，该次授予需待激励对象接受后方可生效。 激励对象的类别为 员工参与者 ，奖励的购买价为 每股 H 股人民币 0.1 元 。上述奖励授予完成后，截至本公告发布…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>TCL：2026 年 Token 消耗量超 14 万亿，AI 设计的首款显示器面板已发布</title>
+      <link>https://www.ithome.com/1/044/322.htm</link>
+      <guid isPermaLink="false">ev_1nrhpyw</guid>
+      <pubDate>Fri, 18 Dec 2026 13:36:55 GMT</pubDate>
+      <description>IT之家 12 月 18 日消息，2026 TCL 全球技术创新大会（TIC2026）今日在广州举办。 TCL 披露，目前已上线超 1 万个 AI Agent， 实现全流程 AI 渗透率超 30% ，培养约 2000 名 AI 人才， 2026 年 Token 消耗量超过 14 万亿 。2023 年至 2025 年，TCL 通过 AI 应用累计创造综合效益超…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创</title>
+      <link>https://www.qbitai.com/2026/12/517972.html</link>
+      <guid isPermaLink="false">ev_1dpa7rs</guid>
+      <pubDate>Fri, 18 Dec 2026 13:33:17 GMT</pubDate>
+      <description>大Bench理论是对的</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</link>
+      <guid isPermaLink="false">ev_j0idb4</guid>
+      <pubDate>Fri, 18 Dec 2026 13:00:03 GMT</pubDate>
+      <description>Anthropic says its Claude AI agents have generated &quot;tens of thousands&quot; of potential discoveries in biology. Now, the company needs human scientists to help test Claude's &quot;conjectur…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>AI 助理帮我们做了很多，但让我们更自由了吗？｜2026 明日产品榜单年度对话</title>
+      <link>https://www.ifanr.com/1702586</link>
+      <guid isPermaLink="false">ev_1ucneda</guid>
+      <pubDate>Fri, 18 Dec 2026 12:16:11 GMT</pubDate>
+      <description>在 Agent 时代守护人的意义 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
     <item>
       <title>视频大模型，一年跑进决赛圈</title>
       <link>https://www.tmtpost.com/8245860.html</link>
@@ -45,6 +171,15 @@
       <category>中文</category>
     </item>
     <item>
+      <title>特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报</title>
+      <link>https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html</link>
+      <guid isPermaLink="false">ev_84ijdu</guid>
+      <pubDate>Fri, 18 Dec 2026 10:48:00 GMT</pubDate>
+      <description>要闻提示 1.特朗普称支持放松对华芯片管制：即便美国不卖，中国也能造好芯片 2.欧盟对字节TikTok罚款137亿元，TikTok指决定基于政治原因并将上诉 3.知名酒企宣布：因为AI，员工每周只上4.5天班，全员年涨薪6000元 4.长安汽车：暂缓阿维塔10%股权转让 5.泡泡玛特旗下IP星星人成为春晚官方吉祥物 6.美国四州联合起诉中美AI巨头，Deep…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
       <title>“香港高考”DSE 新规：考生不得佩戴智能眼镜进入考场</title>
       <link>https://www.ithome.com/1/044/256.htm</link>
       <guid isPermaLink="false">ev_w4hhic</guid>
@@ -59,6 +194,15 @@
       <guid isPermaLink="false">ev_dkhqmi</guid>
       <pubDate>Fri, 18 Dec 2026 10:42:18 GMT</pubDate>
       <description>IT之家 12 月 18 日消息，据 Neowin 今日报道，微软正将旗下 Sysinternals 工具套件中的关键代码迁移至 Rust 语言，系统监控工具 Sysmon 成为首个完成迁移的组件。 微软 Azure CTO、副首席信息安全官及技术研究员 Mark Russinovich 在领英发文确认，该项目大量使用了智能体 AI 辅助开发，Sysmon …</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>60万保时捷报价13万无人买！网友：这些豪车买得起养不起；新国标充电宝卖到四百多元，涨价60元到100元；曝黄仁勋承认与更多女性发生关系</title>
+      <link>https://www.leiphone.com/category/zaobao/IL9Ps5W2QsZ073yI.html</link>
+      <guid isPermaLink="false">ev_kgia8r</guid>
+      <pubDate>Fri, 18 Dec 2026 10:42:00 GMT</pubDate>
+      <description>要闻提示 1.60万保时捷报价13万无人买！网友：这些豪车买得起养不起 2.新国标充电宝卖到四百多元，涨价60元到100元！网友：充电宝成了“年抛” 3.豆包App图标更新！网友：豆包已整容 4.海底捞CEO张勇任新职，年薪1000万元 5.字节跳动CEO梁汝波：高性能算力目前几乎全给大语言模型 6.研发投入不足3亿不如猪企？宇树回应用35亿闲置募集资金“理…</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
     </item>
@@ -90,6 +234,15 @@
       <category>中文</category>
     </item>
     <item>
+      <title>When the U.S. Military Implemented AI, Civilian Deaths Rose</title>
+      <link>https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/</link>
+      <guid isPermaLink="false">ev_1uobre2</guid>
+      <pubDate>Fri, 18 Dec 2026 09:50:47 GMT</pubDate>
+      <description>Article URL: https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/ Comments URL: https://news.ycombinator.com/item?id=50949205 Points: 62 # Comments: 34</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
       <title>三星面向移动设备的 LPDDR6 内存预计于 2027 年底推出</title>
       <link>https://www.ithome.com/1/044/218.htm</link>
       <guid isPermaLink="false">ev_zxpe4q</guid>
@@ -108,175 +261,22 @@
       <category>中文</category>
     </item>
     <item>
-      <title>云图知行张凡：放弃地面采集，押注 AI 生成地图 | 世界模型 50 人</title>
-      <link>https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html</link>
-      <guid isPermaLink="false">ev_clnugm</guid>
-      <pubDate>Fri, 18 Dec 2026 09:38:00 GMT</pubDate>
-      <description>从高德到腾讯，一位深耕地图行业十余年的亲历者，如何用AI重绘世界地图。 作者丨 李秋悦 编辑丨 吴 彤 地图行业，早已越过了创业的黄金时代。 谷歌、高德、腾讯等地图厂商用十几年乃至几十年积累的地理数据，对一家创业公司而言，如果继续沿用传统路径采集、生产和维护全球地图，无疑是一笔沉重投入。 2025年7月，张凡离开腾讯，与两位高德时期老同事创办云图知行。他们选…</description>
+      <title>两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞</title>
+      <link>https://www.qbitai.com/2026/12/517873.html</link>
+      <guid isPermaLink="false">ev_ye78ts</guid>
+      <pubDate>Fri, 18 Dec 2026 09:38:37 GMT</pubDate>
+      <description>两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
     </item>
     <item>
-      <title>从好莱坞工作室到车企与机器人团队，Seedance 客户生态亮相 FORCE 大会</title>
-      <link>https://www.leiphone.com/category/industrynews/GY9mCJ8U13ouONut.html</link>
-      <guid isPermaLink="false">ev_1c10r7b</guid>
-      <pubDate>Fri, 18 Dec 2026 09:23:00 GMT</pubDate>
-      <description>12 月 18 日，2026 火山引擎 FORCE 原动力大会 GenMedia 板块在上海世博中心举行。围绕 Seedance 视频生成模型及其创作生态，即梦、LibTV 专场的品牌方、内容团队与创作者与其他客户一并到场，覆盖影视制作、广告营销、电商短视频、游戏互动、汽车、机器人、教育、短剧出海等方向，分享 AI 进入真实生产链路的实践案例。 本次大会上，…</description>
+      <title>对话陈安妮：搞破产了都要做仿生Agent</title>
+      <link>https://www.qbitai.com/2026/12/517876.html</link>
+      <guid isPermaLink="false">ev_soyn01</guid>
+      <pubDate>Fri, 18 Dec 2026 09:38:27 GMT</pubDate>
+      <description>Livo要做仿生大脑。</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
-    </item>
-    <item>
-      <title>GAIR 2026 空间智能与多模态分论坛：MMLab 首次四代同台，十位产学先锋拆解产业下一程</title>
-      <link>https://www.leiphone.com/category/industrynews/2f7EOzTps7ZZrQun.html</link>
-      <guid isPermaLink="false">ev_1fhz4q4</guid>
-      <pubDate>Fri, 18 Dec 2026 06:12:00 GMT</pubDate>
-      <description>12 月 18 至 19 日，第九届 GAIR 全球人工智能与机器人大会将在深圳前海华侨城 JW 万豪酒店举行。主论坛之外，大会开设五个分论坛， “空间智能与多模态”是其中之一。 雷峰网雷峰网 2026 年，让 AI 从数字世界走进物理世界，成了不少论坛共同的开场白。落到这个专场，命题还要再具体一点：多模态攒下的理解能力，怎么接到空间表示与真机执行上，又怎么…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>湖北重拳整治涉企网络黑嘴：一批 AI 造假抹黑、恶意拉踩账号依法遭罚</title>
-      <link>https://www.ithome.com/1/043/946.htm</link>
-      <guid isPermaLink="false">ev_2o8urp</guid>
-      <pubDate>Fri, 18 Dec 2026 03:55:17 GMT</pubDate>
-      <description>IT之家 12 月 18 日消息，“网信湖北”公众号今天（12 月 18 日）公布了“清朗荆楚 · 优化营商网络环境整治恶意炒作涉企信息”专项行动治理成果，有关部门处置了一批侵害企业合法权益的违法违规账号，具体部分案例通报如下： 案例一 ：抖音账号“旧 ** 口”借助 AI 技术炮制传播某车企汽车事故视频，贬损企业产品质量，抹黑企业形象声誉。该账号已被依法依…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>好莱坞影星本 · 阿弗莱克认为 AI 并无意识：说到底只是浮点运算、线性代数</title>
-      <link>https://www.ithome.com/1/043/940.htm</link>
-      <guid isPermaLink="false">ev_12sbgkj</guid>
-      <pubDate>Fri, 18 Dec 2026 03:53:31 GMT</pubDate>
-      <description>IT之家 12 月 18 日消息，据《商业内幕》报道，当地时间 16 日，主业是演戏、业余爱好是钻研 AI 的好莱坞影星本 · 阿弗莱克在播客节目中谈到了 AI 模型究竟有没有感知能力的争议。 这个问题在 AI 圈内争论已久，也逐渐进入公众视野。今年 4 月，Anthropic 启动了一项研究，试图弄清 AI 模型将来究竟有没有可能产生意识。 阿弗莱克直言：…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>比 Siri 好用：iPhone 版 Skydive AI 智能体 Poki 登场，动嘴就能刷小红书</title>
-      <link>https://www.ithome.com/1/043/939.htm</link>
-      <guid isPermaLink="false">ev_vl798r</guid>
-      <pubDate>Fri, 18 Dec 2026 03:52:01 GMT</pubDate>
-      <description>IT之家 12 月 18 日消息，开发者 @openmys 今天（12 月 18 日）在 X 平台发布推文， 宣布开源 Poki 智能体项目，是一款在 iPhone 上运行的开源智能体项目，可以完成当前 Siri 无法做到的任务。 推文称，Poki 支持实时语音控制（无需语音 API）、持续屏幕感知、在你说话的同时还能点击和滑动浏览真实的 iOS 应用，在视…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>AI 原生汽车“超级具身智能”登场：首款“纯血豆包车型”赛力斯赛豆科技 AIVA ME7 官宣“生命进化日”活动 12 月 21 日举办</title>
-      <link>https://www.ithome.com/1/043/936.htm</link>
-      <guid isPermaLink="false">ev_1x8k79i</guid>
-      <pubDate>Fri, 18 Dec 2026 03:45:33 GMT</pubDate>
-      <description>IT之家 12 月 18 日消息，火山引擎和赛力斯投资的赛豆科技 AIVA 宣布，将于 12 月 21 日 14:00 举行“AIVA 生命进化日”活动，并预告将跟随影视飓风走近 AIVA ME7 背后的技术，展示其所称的“超级具身智能”如何改变汽车。 公开信息显示，AIVA 是赛豆科技于今年 6 月发布的汽车品牌，定位“AI 先锋生态出行品牌”， ME7 …</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>地平线余凯发布征程 7P 智驾芯片：迈向 L4 级自动驾驶的超级计算平台，2027 年推向市场</title>
-      <link>https://www.ithome.com/1/043/934.htm</link>
-      <guid isPermaLink="false">ev_80xw2o</guid>
-      <pubDate>Fri, 18 Dec 2026 03:36:27 GMT</pubDate>
-      <description>IT之家 12 月 18 日消息，2026 地平线技术生态大会于今日（12 月 18 日）举行，地平线创始人兼 CEO 余凯正式发布 征程 7P 智驾芯片 。 面效比提升 3 倍 感知信息量提升 16 倍 典型模型性能提升 5 倍 系统总线带宽提升 4 倍 BPU 可用带宽提升 4 倍 视觉链路延时降至 1/50 征程 7P 号称是迈向 L4 级自动驾驶的超…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>Mistral 预览 DeepSeek V4.1 Flash 1214 同档性能模型，仅需 55% 参数</title>
-      <link>https://www.ithome.com/1/043/930.htm</link>
-      <guid isPermaLink="false">ev_l216d8</guid>
-      <pubDate>Fri, 18 Dec 2026 03:26:05 GMT</pubDate>
-      <description>IT之家 12 月 18 日消息，法国人工智能企业 Mistral AI 当地时间 17 日发布了其最新高效开源模型 Mistral 5 Nano / Flash 的预览版。 这两款模型也被称为 &quot;NemoChonks&quot;，是 NVIDIA（英伟达）Nemotron 联盟计划的产物， 由 Mistral AI 与 NVIDIA 联合团队预训练 ，Mistral…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>美国一男子听信 Grok 赌博建议输光积蓄后自杀，遗属把 xAI 告上法庭</title>
-      <link>https://www.ithome.com/1/043/929.htm</link>
-      <guid isPermaLink="false">ev_peuj0a</guid>
-      <pubDate>Fri, 18 Dec 2026 03:25:59 GMT</pubDate>
-      <description>IT之家 12 月 18 日消息，据彭博社报道，美国马里兰州 27 岁男子理查德 · 韦布五世的家人将马斯克旗下的 xAI 告上法庭，称其 听信聊天机器人 Grok 的赌博建议，输光毕生积蓄 ，后来又 按照 Grok 提供的方法自杀身亡 。 当地时间 17 日，韦布一家向得克萨斯州一家联邦法院提起诉讼。起诉书称，其最初向 Grok 咨询体育博彩时，没有任何成…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>动嘴不动手：iPhone Duo 版 Skydive 上线，让 AI 听话自动加购星巴克</title>
-      <link>https://www.ithome.com/1/043/927.htm</link>
-      <guid isPermaLink="false">ev_wfjxv4</guid>
-      <pubDate>Fri, 18 Dec 2026 03:23:15 GMT</pubDate>
-      <description>IT之家 12 月 18 日消息，开发者 Eliot Hertenstein 今天（12 月 18 日）在 X 平台发布推文， 宣布在苹果首款折叠 iPhone Duo 上，成功移植 OpenAI 的 AI 电脑操作工具 Skydive。 该开发者还附上了一段 69 秒的演示视频，成功在 iPhone Duo 上通过语音指令调用 AI 智能体，让其打开星巴克…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>2026 年度单词：AI 时代，我们更需要「能动性」</title>
-      <link>https://www.ifanr.com/1701933</link>
-      <guid isPermaLink="false">ev_1tksf9l</guid>
-      <pubDate>Fri, 18 Dec 2026 03:07:10 GMT</pubDate>
-      <description>Use agents. Have agency. #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台</title>
-      <link>https://www.ifanr.com/1702137</link>
-      <guid isPermaLink="false">ev_1gc8vui</guid>
-      <pubDate>Fri, 18 Dec 2026 03:00:11 GMT</pubDate>
-      <description>一个既懂你审美，又懂你需求的 AI 工作台 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>国内首个物理 AI 原生智能计算架构：地平线推出“BPU 黎曼”，征程 7P 首搭</title>
-      <link>https://www.ithome.com/1/043/914.htm</link>
-      <guid isPermaLink="false">ev_e9ggoe</guid>
-      <pubDate>Fri, 18 Dec 2026 02:50:05 GMT</pubDate>
-      <description>IT之家 12 月 18 日消息，在今天（18 日）上午的 2026 地平线技术生态大会上，地平线推出国内首个物理 AI 原生智能计算架构 ——BPU 黎曼。 地平线创始人兼 CEO 余凯表示，BPU 黎曼是 国内首个物理 AI 原生智能计算架构 ，将首搭载于征程 7P 上。BPU 黎曼带来强大计算性能、灵活通用算力、丰富精度支持，面向物理 AI 又快又准。…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>英伟达与云提供商探索新收入分成模式，股价大涨 11.75%</title>
-      <link>https://www.ithome.com/1/043/912.htm</link>
-      <guid isPermaLink="false">ev_16q10ro</guid>
-      <pubDate>Fri, 18 Dec 2026 02:49:56 GMT</pubDate>
-      <description>IT之家 12 月 18 日消息，彭博社昨日（12 月 17 日）发布博文，报道称售英伟达与云提供商探索新收入分成模式等利好消息影响， 英伟达股价周四大涨 11.75%，并带动芯片板块整体走高。 在美国东部时间 12 月 17 日 16 点（北京时间 12 月 18 日凌晨 5 点）美股收盘后，英伟达收报 137.77 美元 （现汇率约合 924.9 元人民…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>曾因使用 AI 遭差评的游戏开发商 Paradox 在内部强推 AI，“拒绝使用会有后果”</title>
-      <link>https://www.ithome.com/1/043/906.htm</link>
-      <guid isPermaLink="false">ev_sa6o75</guid>
-      <pubDate>Fri, 18 Dec 2026 02:43:42 GMT</pubDate>
-      <description>IT之家 12 月 18 日消息，据外媒 Vertical Slice 记者克里斯・克尔（Chris Kerr）当地时间 12 月 17 日报道，《十字军之王 3》《群星》开发商 Paradox Interactive 当天在一场面向员工的 AI 专题会上明确表示， 员工必须使用生成式 AI，“拒绝使用会有后果” 。 Paradox 在会上展示的一页幻灯片上…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>地平线余凯：智驾行业过度营销算力现象正在透支用户信任，呼吁算力回归真实</title>
-      <link>https://www.ithome.com/1/043/877.htm</link>
-      <guid isPermaLink="false">ev_xyxbuq</guid>
-      <pubDate>Fri, 18 Dec 2026 02:30:32 GMT</pubDate>
-      <description>IT之家 12 月 18 日消息，2026 地平线技术生态大会于今日（12 月 18 日）举行，地平线创始人兼 CEO 余凯在大会上提出， 智驾行业过度营销算力现象，正在透支用户信任，呼吁算力回归真实 。 IT之家从大会获悉，余凯宣布，地平线与中国汽车芯片标准检测认证联盟，联合倡导行业采用科学严谨的算力宣传口径，地平线郑重承诺“ 未来采用 8bit 稠密算力…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>Meta’s massive AI data center is putting Congress’ new permitting law to the test</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law</link>
-      <guid isPermaLink="false">ev_vcdkq8</guid>
-      <pubDate>Fri, 18 Dec 2026 02:01:55 GMT</pubDate>
-      <description>To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI cou…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>Thinking Machines launches its real-time AI model in limited preview</title>
-      <link>https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/</link>
-      <guid isPermaLink="false">ev_mxhnp0</guid>
-      <pubDate>Fri, 18 Dec 2026 01:32:25 GMT</pubDate>
-      <description>After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
     </item>
   </channel>
 </rss>
