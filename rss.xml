@@ -6,8 +6,170 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 23:25:17 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:21:40 GMT</lastBuildDate>
     <ttl>120</ttl>
+    <item>
+      <title>107 万篇新闻洞察：AI 让出稿提速 7.6%、信源减少 6%、评论区冷清 23%</title>
+      <link>https://www.ithome.com/1/044/412.htm</link>
+      <guid isPermaLink="false">ev_8imqcq</guid>
+      <pubDate>Sat, 19 Dec 2026 03:35:26 GMT</pubDate>
+      <description>IT之家 12 月 19 日消息，卑诗大学尚德商学院最新研究显示，记者使用 ChatGPT、Claude 等大语言模型辅助写稿，虽然能提高发稿速度，却会减少文章的信息来源，并降低读者的互动热度。 IT之家注：卑诗大学全称不列颠哥伦比亚大学，创立于 1908 年，是加拿大卑诗省的公立研究型大学。而尚德商学院是加拿大领先的学术型商学院，在 2026 年全球 QS…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>拒绝让 AI 造出“脱缰野马”：Claude 下一代 Opus 不再帮你研究大模型预训练</title>
+      <link>https://www.ithome.com/1/044/408.htm</link>
+      <guid isPermaLink="false">ev_39txnl</guid>
+      <pubDate>Sat, 19 Dec 2026 03:20:13 GMT</pubDate>
+      <description>IT之家 12 月 19 日消息，Anthropic 昨日（12 月 18 日）发布博文，宣布在 AI 研究领域扩大对 Claude 的安全限制： 从下一代 Opus 模型起，将屏蔽大语言模型预训练相关研究。 Anthropic 联合创始人萨姆 · 麦坎德利什（Sam McCandlish）宣布从下一代 Opus 模型起，Claude 将屏蔽 LLM 预训练…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活</title>
+      <link>https://www.tmtpost.com/8246158.html</link>
+      <guid isPermaLink="false">ev_jw4p39</guid>
+      <pubDate>Sat, 19 Dec 2026 03:18:48 GMT</pubDate>
+      <description>何谓AI汽车，有了新的答案</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>特斯拉在瑞士申请“TESLA ROBOT TAXI”商标，为进一步拓展自动驾驶网约车市场做准备</title>
+      <link>https://www.ithome.com/1/044/407.htm</link>
+      <guid isPermaLink="false">ev_1m665rs</guid>
+      <pubDate>Sat, 19 Dec 2026 03:16:05 GMT</pubDate>
+      <description>IT之家 12 月 19 日消息，特斯拉于 12 月 14 日向瑞士相关部门提交了“TESLA ROBOT TAXI”商标申请，显示该公司正考虑将 Robotaxi 自动驾驶网约车服务拓展至瑞士市场做准备。 目前，相应商标仍在等待审核。申请涵盖自动驾驶电动汽车、网约车预订软件、车队管理及路线规划工具、乘客和货物运输服务、车辆租赁，以及个人车主之间的车辆共享服…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>内存占用仅约 30MB：开源版 Skydive 项目 Dive Makeup 登场，能当桌面 AI 导师</title>
+      <link>https://www.ithome.com/1/044/405.htm</link>
+      <guid isPermaLink="false">ev_dk715q</guid>
+      <pubDate>Sat, 19 Dec 2026 03:07:34 GMT</pubDate>
+      <description>IT之家 12 月 19 日消息，Notebookcheck 昨日（12 月 18 日）发布博文，介绍了名为 Dive Makeup 的开源项目，成为 OpenAI 全新电脑交互功能 Skydive 的开源平替。 Skydive 是 OpenAI 推出的电脑操控型 AI 智能体，可按指令接管电脑执行操作，官方称其默认模式速度最高提升 17 倍，最快模式提升 …</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>“天书代码”甩给学术界后 Anthropic 数学家低头致歉：一半怪我，一半怪 Claude AI</title>
+      <link>https://www.ithome.com/1/044/403.htm</link>
+      <guid isPermaLink="false">ev_16qsqj8</guid>
+      <pubDate>Sat, 19 Dec 2026 02:51:04 GMT</pubDate>
+      <description>IT之家 12 月 19 日消息，Anthropic 内部数学研究员莱文特 · 阿尔珀格（Levent Alpöge）于周五在 X 平台发布长文，就近一个月来令人困惑的发帖和难以理解的证明向数学界道歉。 他坦言自己的行为“有些反常”， 并称此事一半是自己的错，一半是 Claude 的错。 IT之家附上相关截图如下： 阿尔珀格 11 月宣布破解黎曼猜想。他表示…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>2027 考研今日开考，教育部将加强检测智能作弊设备、严防“AI 作弊”</title>
+      <link>https://www.ithome.com/1/044/402.htm</link>
+      <guid isPermaLink="false">ev_1lyl3iz</guid>
+      <pubDate>Sat, 19 Dec 2026 02:48:12 GMT</pubDate>
+      <description>IT之家 12 月 19 日消息，据央视新闻报道，2027 年全国硕士研究生招生考试今天开考。考试报名人数为 347 万，共设考点 2400 多个，考场 12 万个。初试分两天进行， 成绩预计明年 1 月底前公布 ，考生可以提前了解相关安排，留出充足时间备战复试。 2027 年全国硕士研究生招生考试分为初试和复试两个阶段。初试为期两天，均为笔试，其中，12 …</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>11 个程序员撑起微软 AI 王牌？前顾问拆台微软 CEO 纳德拉，他们只是做了面子工程</title>
+      <link>https://www.ithome.com/1/044/400.htm</link>
+      <guid isPermaLink="false">ev_2fmosp</guid>
+      <pubDate>Sat, 19 Dec 2026 02:35:12 GMT</pubDate>
+      <description>IT之家 12 月 19 日消息，科技媒体 Windows Latest 今天（12 月 19 日）发布博文， 报道称针对微软 CEO 萨蒂亚 · 纳德拉（Satya Nadella）所宣传的“11 人团队打造热门 Copilot Cowork”，遭到多名前微软员工反驳和吐槽。 在 12 月 8 日召开的股东大会上，微软 CEO 纳德拉再次把 Copilot…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>文远知行启动右舵版 Robotaxi 自动驾驶出租车量产，首批车辆将面向新加坡及中国香港市场</title>
+      <link>https://www.ithome.com/1/044/397.htm</link>
+      <guid isPermaLink="false">ev_15zh8mc</guid>
+      <pubDate>Sat, 19 Dec 2026 02:22:27 GMT</pubDate>
+      <description>IT之家 12 月 19 日消息，文远知行（WeRide）宣布，已启动右舵版 Robotaxi 自动驾驶出租车的量产工作。该车型基于与吉利远程合作打造的 GXR 车型开发，首批车辆将面向新加坡和中国香港市场。 据介绍，右舵版 GXR 针对靠左行驶地区的交通环境进行了专门调整，将驾驶座移至车辆右侧，同时把侧滑门调整至左侧，方便乘客从靠近路边的一侧上下车。新车还…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>非营利组织呼吁谷歌开放关闭 AI 搜索功能权限，并推出插件帮你屏蔽 AI 概览</title>
+      <link>https://www.ithome.com/1/044/396.htm</link>
+      <guid isPermaLink="false">ev_14utiwb</guid>
+      <pubDate>Sat, 19 Dec 2026 02:21:19 GMT</pubDate>
+      <description>IT之家 12 月 19 日消息，谷歌本周与美国联邦贸易委员会（FTC）达成一项金额为 10 亿美元 （现汇率约合 67.1 亿元人民币） 的和解协议，承诺允许学校关闭 AI 功能，同时保留谷歌搜索的使用权限。 据外媒 TechCrunch 报道，数字权益保护非营利组织电子前沿基金会（EFF）呼吁谷歌 把同样的选择权交给所有用户 。在谷歌开放这一选项之前，E…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>谷歌 Gemini Helium 跑分出炉：AI 性能追平 Claude Opus 5.5、成本只要 1/3 左右</title>
+      <link>https://www.ithome.com/1/044/395.htm</link>
+      <guid isPermaLink="false">ev_nfhhqi</guid>
+      <pubDate>Sat, 19 Dec 2026 02:15:56 GMT</pubDate>
+      <description>IT之家 12 月 19 日消息，评测机构 Artificial Analysis 今天（12 月 19 日）在 X 平台发布推文， 称谷歌最新发布的 Gemini Helium 模型在综合智能指数上追平了 Claude Opus 5.5，而单项任务成本只有后者的三分之一左右。 IT之家附上相关截图如下： 作为 Gemini 4 Hydrogen 的继任者，…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>地平线公布最新技术进展，携手产业伙伴共赴物理AI新征程</title>
+      <link>https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html</link>
+      <guid isPermaLink="false">ev_snxjy1</guid>
+      <pubDate>Sat, 19 Dec 2026 02:09:00 GMT</pubDate>
+      <description>12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。地平线…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>影响约 19 分钟：Claude Mythos 5.2 AI 模型昨日报告错误率上升问题</title>
+      <link>https://www.ithome.com/1/044/394.htm</link>
+      <guid isPermaLink="false">ev_8p0sd5</guid>
+      <pubDate>Sat, 19 Dec 2026 02:01:53 GMT</pubDate>
+      <description>IT之家 12 月 19 日消息，根据 Anthropic 状态页面显示， Claude Mythos 5.2 和 Claude Fable 5.2 两款模型昨日出现错误率上升问题，持续约 51 分钟，目前已经修复。 IT之家附上本次问题事件时间情况如下： 事件 协调世界时 (12 月 18 日) 北京时间 影响开始 15:08 12 月 18 日 23:0…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件</title>
+      <link>https://www.ifanr.com/1702719</link>
+      <guid isPermaLink="false">ev_1g988tc</guid>
+      <pubDate>Sat, 19 Dec 2026 01:49:53 GMT</pubDate>
+      <description>当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Plus 用户每周 1 小时体验：ChatGPT 语音控电脑功能 Skydive 登陆微软 Win10/Win11</title>
+      <link>https://www.ithome.com/1/044/391.htm</link>
+      <guid isPermaLink="false">ev_l8fmem</guid>
+      <pubDate>Sat, 19 Dec 2026 01:49:05 GMT</pubDate>
+      <description>IT之家 12 月 19 日消息，@ChatGPT 今天（12 月 19 日）在 X 平台发布推文，宣布扩展 Skydive 语音控制模式， 在 macOS 系统之外，现已支持微软 Windows 10/Windows 11 系统。 OpenAI 于 12 月 14 日推出 Skydive 电脑交互体验，上线初期仅限于苹果 macOS 系统，用户用语音或文字…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线</title>
+      <link>https://www.ifanr.com/1702691</link>
+      <guid isPermaLink="false">ev_bddz3z</guid>
+      <pubDate>Sat, 19 Dec 2026 00:50:02 GMT</pubDate>
+      <description>把智商维持在够用的及格线之上，再把速度和价格卷到极致，也是接下来所有模型厂商都要硬啃的本分。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Edge AI Daily 早报（12月19日）</title>
+      <link>https://www.tmtpost.com/8246327.html</link>
+      <guid isPermaLink="false">ev_8r3hg1</guid>
+      <pubDate>Sat, 19 Dec 2026 00:46:11 GMT</pubDate>
+      <description>谷歌Gemini Helium全球推送百万Token上下文与并行子代理，主打可预测的单位任务成本；OpenAI推出GPT-Live-1.2全双工实时视频与API；Meta以Muse Realtime Voice开放语音到语音模型，支持任务后台异步委派；xAI以Loop Transformer将Grok竞赛转向有效计算深度；Anthropic Quick Wr…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse</title>
+      <link>https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/</link>
+      <guid isPermaLink="false">ev_kp2dux</guid>
+      <pubDate>Fri, 18 Dec 2026 23:43:27 GMT</pubDate>
+      <description>Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
     <item>
       <title>ChatGPT’s Skydive voice control is now on Windows</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control</link>
@@ -113,168 +275,6 @@
       <guid isPermaLink="false">ev_1qj4p0c</guid>
       <pubDate>Fri, 18 Dec 2026 15:12:55 GMT</pubDate>
       <description>IT之家 12 月 18 日消息，OpenCode 母公司 Anomaly 今日宣布推出免费 PDF 阅读与编辑工具 Darkline 并开源，支持 macOS、Windows、Linux 和 Web 平台，同时提供命令行工具（CLI）和 MCP 服务，方便开发者及 AI Agent 调用。 据 Darkline 官网介绍，该工具支持 PDF 文档阅读、文本…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>地平线星空 Starry 6P 舱驾融合芯片与咖咖虾量产落地，全新风云 T9L 全球首搭</title>
-      <link>https://www.ithome.com/1/044/338.htm</link>
-      <guid isPermaLink="false">ev_bnilb7</guid>
-      <pubDate>Fri, 18 Dec 2026 15:02:45 GMT</pubDate>
-      <description>IT之家 12 月 18 日消息，12 月 18 日，第二届地平线技术生态大会 (Horizon Together 2026) 在深圳开幕。大会上，地平线创始人兼 CEO 余凯与奇瑞汽车股份有限公司副总裁胡伟龙共同宣布，全新风云 T9L 将成为 全球首款 量产搭载地平线星空 Starry ® 6P 舱驾融合芯片与 咖咖虾 KKClaw ® 整车智能体操作系统…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>创造奇迹！腾势Z量产电车纽北圈速第一</title>
-      <link>https://www.qbitai.com/2026/12/517984.html</link>
-      <guid isPermaLink="false">ev_57yqqf</guid>
-      <pubDate>Fri, 18 Dec 2026 14:40:25 GMT</pubDate>
-      <description>腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>160 块 SSD 塞进 4U 机箱：超微电脑推出 Petascale 全闪服务器，最高支持 20PB 原始容量</title>
-      <link>https://www.ithome.com/1/044/333.htm</link>
-      <guid isPermaLink="false">ev_1cm958q</guid>
-      <pubDate>Fri, 18 Dec 2026 14:39:29 GMT</pubDate>
-      <description>IT之家 12 月 18 日消息，超微电脑（Supermicro）于当地时间 12 月 17 日宣布面向 AI 数据中心领域推出新款 Petascale 全闪存存储服务器，支持在一台 4U 机箱中提供最高 20PB 的原始容量。 据超微官方介绍，这款服务器最多支持 160 块 U.2 NVMe SSD，并额外提供 4 个 E1.S SSD 插槽。在搭配单盘容…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>智谱：根据 2026 年度股份激励计划授予 84.1 万股 H 股的奖励，购买价每股 0.1 元</title>
-      <link>https://www.ithome.com/1/044/332.htm</link>
-      <guid isPermaLink="false">ev_ykjknt</guid>
-      <pubDate>Fri, 18 Dec 2026 14:35:47 GMT</pubDate>
-      <description>IT之家 12 月 18 日消息，智谱 12 月 18 日在港交所公告，董事会宣布，于 2026 年 12 月 18 日，公司根据 2026 年度股份激励计划授予涉及合共 840,964 股 H 股的奖励，该次授予需待激励对象接受后方可生效。 激励对象的类别为 员工参与者 ，奖励的购买价为 每股 H 股人民币 0.1 元 。上述奖励授予完成后，截至本公告发布…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>TCL：2026 年 Token 消耗量超 14 万亿，AI 设计的首款显示器面板已发布</title>
-      <link>https://www.ithome.com/1/044/322.htm</link>
-      <guid isPermaLink="false">ev_1nrhpyw</guid>
-      <pubDate>Fri, 18 Dec 2026 13:36:55 GMT</pubDate>
-      <description>IT之家 12 月 18 日消息，2026 TCL 全球技术创新大会（TIC2026）今日在广州举办。 TCL 披露，目前已上线超 1 万个 AI Agent， 实现全流程 AI 渗透率超 30% ，培养约 2000 名 AI 人才， 2026 年 Token 消耗量超过 14 万亿 。2023 年至 2025 年，TCL 通过 AI 应用累计创造综合效益超…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创</title>
-      <link>https://www.qbitai.com/2026/12/517972.html</link>
-      <guid isPermaLink="false">ev_1dpa7rs</guid>
-      <pubDate>Fri, 18 Dec 2026 13:33:17 GMT</pubDate>
-      <description>大Bench理论是对的</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</link>
-      <guid isPermaLink="false">ev_j0idb4</guid>
-      <pubDate>Fri, 18 Dec 2026 13:00:03 GMT</pubDate>
-      <description>Anthropic says its Claude AI agents have generated &quot;tens of thousands&quot; of potential discoveries in biology. Now, the company needs human scientists to help test Claude's &quot;conjectur…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>AI 助理帮我们做了很多，但让我们更自由了吗？｜2026 明日产品榜单年度对话</title>
-      <link>https://www.ifanr.com/1702586</link>
-      <guid isPermaLink="false">ev_1ucneda</guid>
-      <pubDate>Fri, 18 Dec 2026 12:16:11 GMT</pubDate>
-      <description>在 Agent 时代守护人的意义 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>视频大模型，一年跑进决赛圈</title>
-      <link>https://www.tmtpost.com/8245860.html</link>
-      <guid isPermaLink="false">ev_gsqtto</guid>
-      <pubDate>Fri, 18 Dec 2026 11:31:26 GMT</pubDate>
-      <description>最近两周有至少六款AI视频相关模型上线，背后是一个诱人的市场</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
-      <link>https://openai.com/index/human-oversight-of-ai-research</link>
-      <guid isPermaLink="false">ev_ht39cj</guid>
-      <pubDate>Fri, 18 Dec 2026 11:30:00 GMT</pubDate>
-      <description>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>人工智能基础设施的另一面：从能力建设到价值体系构建</title>
-      <link>https://www.tmtpost.com/8246124.html</link>
-      <guid isPermaLink="false">ev_1e9m6jo</guid>
-      <pubDate>Fri, 18 Dec 2026 11:14:45 GMT</pubDate>
-      <description>超越五层蛋糕，重新思考智能时代的文明基座及安全体系。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>英伟达 GeForce NOW 将于 2027H1 率先支持 HDR10+ GAMING 特性</title>
-      <link>https://www.ithome.com/1/044/260.htm</link>
-      <guid isPermaLink="false">ev_2k569h</guid>
-      <pubDate>Fri, 18 Dec 2026 11:09:27 GMT</pubDate>
-      <description>IT之家 12 月 18 日消息，三星电子当地时间今日宣布与 NVIDIA（英伟达）展开合作： GeForce NOW 将于 2027 年上半年在云游戏类别中率先支持 HDR10+ GAMING 与 ADAPTIVE 特性 。 IT之家注： HDR10+ 是一项三星电子牵头并主导的 HDR 内容生态规范，主打开放和免版税。 HDR10+ GAMING 能够分…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>大厂进入“大收权时代”：AI竞争下字节、阿里、腾讯的三种集中逻辑</title>
-      <link>https://www.tmtpost.com/8245726.html</link>
-      <guid isPermaLink="false">ev_1bgkcop</guid>
-      <pubDate>Fri, 18 Dec 2026 11:00:47 GMT</pubDate>
-      <description>过去大厂可以按业务成熟度来分配权力——成熟业务放权、新业务收权；但AI竞争的特殊性在于，它同时要求资源高度集中和场景高度分散，这两股力量方向相反，架构调整因此面临更复杂的考验。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报</title>
-      <link>https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html</link>
-      <guid isPermaLink="false">ev_84ijdu</guid>
-      <pubDate>Fri, 18 Dec 2026 10:48:00 GMT</pubDate>
-      <description>要闻提示 1.特朗普称支持放松对华芯片管制：即便美国不卖，中国也能造好芯片 2.欧盟对字节TikTok罚款137亿元，TikTok指决定基于政治原因并将上诉 3.知名酒企宣布：因为AI，员工每周只上4.5天班，全员年涨薪6000元 4.长安汽车：暂缓阿维塔10%股权转让 5.泡泡玛特旗下IP星星人成为春晚官方吉祥物 6.美国四州联合起诉中美AI巨头，Deep…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>“香港高考”DSE 新规：考生不得佩戴智能眼镜进入考场</title>
-      <link>https://www.ithome.com/1/044/256.htm</link>
-      <guid isPermaLink="false">ev_w4hhic</guid>
-      <pubDate>Fri, 18 Dec 2026 10:47:35 GMT</pubDate>
-      <description>IT之家 12 月 18 日消息，香港考评局今日（18 日）出版 2027 年文凭试《考生手册》，同时公布推行一系列强化防作弊措施。 IT之家注：香港中学文凭考试（简称 DSE 或“文凭试”）是香港考试及评核局主办的公开考试，俗称“香港高考”，成绩受香港、内地及海外高校广泛认可。 其中， 考生不得在考场范围内佩戴智能眼镜 ，包括配备人工智能（AI）或增强现实…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>微软用 Rust 重写 Win11 系统监视器 Sysmon 15.3，Sysinternals 组件陆续迁移中</title>
-      <link>https://www.ithome.com/1/044/254.htm</link>
-      <guid isPermaLink="false">ev_dkhqmi</guid>
-      <pubDate>Fri, 18 Dec 2026 10:42:18 GMT</pubDate>
-      <description>IT之家 12 月 18 日消息，据 Neowin 今日报道，微软正将旗下 Sysinternals 工具套件中的关键代码迁移至 Rust 语言，系统监控工具 Sysmon 成为首个完成迁移的组件。 微软 Azure CTO、副首席信息安全官及技术研究员 Mark Russinovich 在领英发文确认，该项目大量使用了智能体 AI 辅助开发，Sysmon …</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>60万保时捷报价13万无人买！网友：这些豪车买得起养不起；新国标充电宝卖到四百多元，涨价60元到100元；曝黄仁勋承认与更多女性发生关系</title>
-      <link>https://www.leiphone.com/category/zaobao/IL9Ps5W2QsZ073yI.html</link>
-      <guid isPermaLink="false">ev_kgia8r</guid>
-      <pubDate>Fri, 18 Dec 2026 10:42:00 GMT</pubDate>
-      <description>要闻提示 1.60万保时捷报价13万无人买！网友：这些豪车买得起养不起 2.新国标充电宝卖到四百多元，涨价60元到100元！网友：充电宝成了“年抛” 3.豆包App图标更新！网友：豆包已整容 4.海底捞CEO张勇任新职，年薪1000万元 5.字节跳动CEO梁汝波：高性能算力目前几乎全给大语言模型 6.研发投入不足3亿不如猪企？宇树回应用35亿闲置募集资金“理…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>铭瑄推出 Arc Pro B65 Super 32G Turbo 专业显卡，算力 226 TOPS</title>
-      <link>https://www.ithome.com/1/044/253.htm</link>
-      <guid isPermaLink="false">ev_1tcnxbj</guid>
-      <pubDate>Fri, 18 Dec 2026 10:39:30 GMT</pubDate>
-      <description>IT之家 12 月 18 日消息，铭瑄 (Maxsun) 今日宣布推出 Intel Arc Pro B65 Super 32G Turbo 专业显卡。其 GPU 核心频率为 2.68GHz ， 提供 226 TOPS 的 INT8 AI 算力 ，功耗设定为 260W。 这款显卡 三维 267×111×38.15 (mm) ，搭载单涡轮风扇散热，配备防护背板；…</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
     </item>
