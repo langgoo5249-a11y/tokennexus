@@ -6,14 +6,41 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 19 Dec 2026 16:40:22 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:58:19 GMT</lastBuildDate>
     <ttl>120</ttl>
     <item>
-      <title>OpenAI GPT-6.3 Astra 学会汽修了，听声就能修</title>
-      <link>https://www.ithome.com/1/044/632.htm</link>
-      <guid isPermaLink="false">ev_1m2gd5i</guid>
-      <pubDate>Sat, 19 Dec 2026 15:40:38 GMT</pubDate>
-      <description>12 月 19 日消息，万万没想到， 程序员还没来得及转行学汽修，AI 已经先学会了。 爽玩 GPT-6.3 Astra 的过程中，有海外网友把一段汽车异响录音扔给了它。仅凭汽车发出的异响，GPT-6.3 Astra 就判断出故障源于外侧等速万向节磨损。 完事儿 GPT-6.3 Astra 还手搓了一个交互式 3D 模型，把零件怎么坏的、为什么会发出这种声音…</description>
+      <title>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</title>
+      <link>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</link>
+      <guid isPermaLink="false">ev_e139em</guid>
+      <pubDate>Sat, 19 Dec 2026 20:43:28 GMT</pubDate>
+      <description>An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrat…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</title>
+      <link>https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</link>
+      <guid isPermaLink="false">ev_j2leed</guid>
+      <pubDate>Sat, 19 Dec 2026 20:05:57 GMT</pubDate>
+      <description>Anthropic said, &quot;We expect this approach to be unpopular.&quot;</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>清华数学系退学转码做3A，他带着1个亿逐梦游戏圈</title>
+      <link>https://www.qbitai.com/2026/12/518011.html</link>
+      <guid isPermaLink="false">ev_14j18dx</guid>
+      <pubDate>Sat, 19 Dec 2026 15:59:08 GMT</pubDate>
+      <description>想成为死前发财的游戏界梵高。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>绷，GPT-6.3 Astra学会汽修了，听声就能修。。。</title>
+      <link>https://www.qbitai.com/2026/12/518009.html</link>
+      <guid isPermaLink="false">ev_1av10y2</guid>
+      <pubDate>Sat, 19 Dec 2026 15:56:44 GMT</pubDate>
+      <description>没拍到的东西，也能被AI猜出来了！</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
     </item>
@@ -189,6 +216,15 @@
       <category>中文</category>
     </item>
     <item>
+      <title>A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元</title>
+      <link>https://www.qbitai.com/2026/12/517999.html</link>
+      <guid isPermaLink="false">ev_1nymtrt</guid>
+      <pubDate>Sat, 19 Dec 2026 07:39:59 GMT</pubDate>
+      <description>A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
       <title>【数智周报】 中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview；</title>
       <link>https://www.tmtpost.com/8246516.html</link>
       <guid isPermaLink="false">ev_179fppf</guid>
@@ -239,42 +275,6 @@
       <guid isPermaLink="false">ev_jw4p39</guid>
       <pubDate>Sat, 19 Dec 2026 03:18:48 GMT</pubDate>
       <description>何谓AI汽车，有了新的答案</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>特斯拉在瑞士申请“TESLA ROBOT TAXI”商标，为进一步拓展自动驾驶网约车市场做准备</title>
-      <link>https://www.ithome.com/1/044/407.htm</link>
-      <guid isPermaLink="false">ev_1m665rs</guid>
-      <pubDate>Sat, 19 Dec 2026 03:16:05 GMT</pubDate>
-      <description>IT之家 12 月 19 日消息，特斯拉于 12 月 14 日向瑞士相关部门提交了“TESLA ROBOT TAXI”商标申请，显示该公司正考虑将 Robotaxi 自动驾驶网约车服务拓展至瑞士市场做准备。 目前，相应商标仍在等待审核。申请涵盖自动驾驶电动汽车、网约车预订软件、车队管理及路线规划工具、乘客和货物运输服务、车辆租赁，以及个人车主之间的车辆共享服…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>内存占用仅约 30MB：开源版 Skydive 项目 Dive Makeup 登场，能当桌面 AI 导师</title>
-      <link>https://www.ithome.com/1/044/405.htm</link>
-      <guid isPermaLink="false">ev_dk715q</guid>
-      <pubDate>Sat, 19 Dec 2026 03:07:34 GMT</pubDate>
-      <description>IT之家 12 月 19 日消息，Notebookcheck 昨日（12 月 18 日）发布博文，介绍了名为 Dive Makeup 的开源项目，成为 OpenAI 全新电脑交互功能 Skydive 的开源平替。 Skydive 是 OpenAI 推出的电脑操控型 AI 智能体，可按指令接管电脑执行操作，官方称其默认模式速度最高提升 17 倍，最快模式提升 …</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>“天书代码”甩给学术界后 Anthropic 数学家低头致歉：一半怪我，一半怪 Claude AI</title>
-      <link>https://www.ithome.com/1/044/403.htm</link>
-      <guid isPermaLink="false">ev_16qsqj8</guid>
-      <pubDate>Sat, 19 Dec 2026 02:51:04 GMT</pubDate>
-      <description>IT之家 12 月 19 日消息，Anthropic 内部数学研究员莱文特 · 阿尔珀格（Levent Alpöge）于周五在 X 平台发布长文，就近一个月来令人困惑的发帖和难以理解的证明向数学界道歉。 他坦言自己的行为“有些反常”， 并称此事一半是自己的错，一半是 Claude 的错。 IT之家附上相关截图如下： 阿尔珀格 11 月宣布破解黎曼猜想。他表示…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>2027 考研今日开考，教育部将加强检测智能作弊设备、严防“AI 作弊”</title>
-      <link>https://www.ithome.com/1/044/402.htm</link>
-      <guid isPermaLink="false">ev_1lyl3iz</guid>
-      <pubDate>Sat, 19 Dec 2026 02:48:12 GMT</pubDate>
-      <description>IT之家 12 月 19 日消息，据央视新闻报道，2027 年全国硕士研究生招生考试今天开考。考试报名人数为 347 万，共设考点 2400 多个，考场 12 万个。初试分两天进行， 成绩预计明年 1 月底前公布 ，考生可以提前了解相关安排，留出充足时间备战复试。 2027 年全国硕士研究生招生考试分为初试和复试两个阶段。初试为期两天，均为笔试，其中，12 …</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
     </item>
