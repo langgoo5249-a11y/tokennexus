@@ -6,8 +6,80 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 19 Dec 2026 11:38:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 16:40:22 GMT</lastBuildDate>
     <ttl>120</ttl>
+    <item>
+      <title>OpenAI GPT-6.3 Astra 学会汽修了，听声就能修</title>
+      <link>https://www.ithome.com/1/044/632.htm</link>
+      <guid isPermaLink="false">ev_1m2gd5i</guid>
+      <pubDate>Sat, 19 Dec 2026 15:40:38 GMT</pubDate>
+      <description>12 月 19 日消息，万万没想到， 程序员还没来得及转行学汽修，AI 已经先学会了。 爽玩 GPT-6.3 Astra 的过程中，有海外网友把一段汽车异响录音扔给了它。仅凭汽车发出的异响，GPT-6.3 Astra 就判断出故障源于外侧等速万向节磨损。 完事儿 GPT-6.3 Astra 还手搓了一个交互式 3D 模型，把零件怎么坏的、为什么会发出这种声音…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>The year AI got better, and the backlash got worse</title>
+      <link>https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</link>
+      <guid isPermaLink="false">ev_17yesup</guid>
+      <pubDate>Sat, 19 Dec 2026 15:00:00 GMT</pubDate>
+      <description>Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This w…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>为 AI Coding 而生：Anthropic 开源类 Rust 语言 Rattle，含 AnTT 定理证明器和 x86 形式化模型</title>
+      <link>https://www.ithome.com/1/044/616.htm</link>
+      <guid isPermaLink="false">ev_14wxl9w</guid>
+      <pubDate>Sat, 19 Dec 2026 14:50:23 GMT</pubDate>
+      <description>IT之家 12 月 19 日消息，Anthropic 于当地时间 12 月 17 日在 GitHub 上开源了一项名为 Rattle 的编程语言（仓库地址为 anthropics / rattle），目前仍处于预览状态。 据项目 README 介绍，Rattle 是一门类似 Rust 的依赖类型（dependent type）语言，定位于高性能系统编程与形式…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>联想百应 AI 主机 D50 发布：AMD R5 3500U、16+500GB 存储，2999 元</title>
+      <link>https://www.ithome.com/1/044/610.htm</link>
+      <guid isPermaLink="false">ev_ow0uda</guid>
+      <pubDate>Sat, 19 Dec 2026 14:21:58 GMT</pubDate>
+      <description>IT之家 12 月 19 日消息，联想百应 AI 主机 D50 已上架京东开启预约，售价显示为 2999 元。 京东 联想百应 AI 主机 D50 商用办公台式电脑台式机主机 (AMD R5 3500U 16G 500G SSD win11 Agent) 三年质保 2999 元 直达链接 D50 采用 8L 小机箱，尺寸为 95mm×292.9mm×275m…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Of course AI can’t make GTA VI</title>
+      <link>https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games</link>
+      <guid isPermaLink="false">ev_hy7m8s</guid>
+      <pubDate>Sat, 19 Dec 2026 14:00:00 GMT</pubDate>
+      <description>The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any vi…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>科大讯飞推出 AI 鼠标 AM60：磁吸录音 + 数字激光演示器，到手 657 元</title>
+      <link>https://www.ithome.com/1/044/606.htm</link>
+      <guid isPermaLink="false">ev_1k4vgp9</guid>
+      <pubDate>Sat, 19 Dec 2026 13:44:11 GMT</pubDate>
+      <description>IT之家 12 月 19 日消息，科大讯飞推出录音鼠标 AM60，定价为 697 元，现已开始预售， 预售到手价 657 元 。 这款鼠标厚 12.5mm，重约 59g，采用环形镂空设计；该产品定位“一机三用”，将 AI 鼠标、数字激光演示器与 AI 录音笔整合为一体，面向移动办公、会议记录与汇报演示场景。 这款产品支持磁吸贴附手机背面进行近场拾音，也可放置…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>基座模型时代，地平线筑起技术底座</title>
+      <link>https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html</link>
+      <guid isPermaLink="false">ev_1ff4b75</guid>
+      <pubDate>Sat, 19 Dec 2026 13:33:00 GMT</pubDate>
+      <description>近两年，智能驾驶是国内汽车市场的一大增长点。 2026年前十月，国内L2级及以上智驾乘用车销量达1068.96万辆，渗透率达到72.39%。高阶智驾也在加速向主流价格带渗透，今年7-10月，10万—15万元车型的城区NOA渗透率从9%提升至14.3%。 随着城区NOA等功能逐渐普及，车企之间的功能差异不断缩小。在智驾大模型的推动下，行业竞争逐渐从功能覆盖转向…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Our favorite Installer things of 2026</title>
+      <link>https://www.theverge.com/tech/1059462/best-things-installer-2026</link>
+      <guid isPermaLink="false">ev_1bedk3k</guid>
+      <pubDate>Sat, 19 Dec 2026 13:00:00 GMT</pubDate>
+      <description>Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old edit…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
     <item>
       <title>总部设中国上海，世界人工智能合作组织进入实体化运行新阶段</title>
       <link>https://www.ithome.com/1/044/591.htm</link>
@@ -203,78 +275,6 @@
       <guid isPermaLink="false">ev_1lyl3iz</guid>
       <pubDate>Sat, 19 Dec 2026 02:48:12 GMT</pubDate>
       <description>IT之家 12 月 19 日消息，据央视新闻报道，2027 年全国硕士研究生招生考试今天开考。考试报名人数为 347 万，共设考点 2400 多个，考场 12 万个。初试分两天进行， 成绩预计明年 1 月底前公布 ，考生可以提前了解相关安排，留出充足时间备战复试。 2027 年全国硕士研究生招生考试分为初试和复试两个阶段。初试为期两天，均为笔试，其中，12 …</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>11 个程序员撑起微软 AI 王牌？前顾问拆台微软 CEO 纳德拉，他们只是做了面子工程</title>
-      <link>https://www.ithome.com/1/044/400.htm</link>
-      <guid isPermaLink="false">ev_2fmosp</guid>
-      <pubDate>Sat, 19 Dec 2026 02:35:12 GMT</pubDate>
-      <description>IT之家 12 月 19 日消息，科技媒体 Windows Latest 今天（12 月 19 日）发布博文， 报道称针对微软 CEO 萨蒂亚 · 纳德拉（Satya Nadella）所宣传的“11 人团队打造热门 Copilot Cowork”，遭到多名前微软员工反驳和吐槽。 在 12 月 8 日召开的股东大会上，微软 CEO 纳德拉再次把 Copilot…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>文远知行启动右舵版 Robotaxi 自动驾驶出租车量产，首批车辆将面向新加坡及中国香港市场</title>
-      <link>https://www.ithome.com/1/044/397.htm</link>
-      <guid isPermaLink="false">ev_15zh8mc</guid>
-      <pubDate>Sat, 19 Dec 2026 02:22:27 GMT</pubDate>
-      <description>IT之家 12 月 19 日消息，文远知行（WeRide）宣布，已启动右舵版 Robotaxi 自动驾驶出租车的量产工作。该车型基于与吉利远程合作打造的 GXR 车型开发，首批车辆将面向新加坡和中国香港市场。 据介绍，右舵版 GXR 针对靠左行驶地区的交通环境进行了专门调整，将驾驶座移至车辆右侧，同时把侧滑门调整至左侧，方便乘客从靠近路边的一侧上下车。新车还…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>非营利组织呼吁谷歌开放关闭 AI 搜索功能权限，并推出插件帮你屏蔽 AI 概览</title>
-      <link>https://www.ithome.com/1/044/396.htm</link>
-      <guid isPermaLink="false">ev_14utiwb</guid>
-      <pubDate>Sat, 19 Dec 2026 02:21:19 GMT</pubDate>
-      <description>IT之家 12 月 19 日消息，谷歌本周与美国联邦贸易委员会（FTC）达成一项金额为 10 亿美元 （现汇率约合 67.1 亿元人民币） 的和解协议，承诺允许学校关闭 AI 功能，同时保留谷歌搜索的使用权限。 据外媒 TechCrunch 报道，数字权益保护非营利组织电子前沿基金会（EFF）呼吁谷歌 把同样的选择权交给所有用户 。在谷歌开放这一选项之前，E…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>谷歌 Gemini Helium 跑分出炉：AI 性能追平 Claude Opus 5.5、成本只要 1/3 左右</title>
-      <link>https://www.ithome.com/1/044/395.htm</link>
-      <guid isPermaLink="false">ev_nfhhqi</guid>
-      <pubDate>Sat, 19 Dec 2026 02:15:56 GMT</pubDate>
-      <description>IT之家 12 月 19 日消息，评测机构 Artificial Analysis 今天（12 月 19 日）在 X 平台发布推文， 称谷歌最新发布的 Gemini Helium 模型在综合智能指数上追平了 Claude Opus 5.5，而单项任务成本只有后者的三分之一左右。 IT之家附上相关截图如下： 作为 Gemini 4 Hydrogen 的继任者，…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>影响约 19 分钟：Claude Mythos 5.2 AI 模型昨日报告错误率上升问题</title>
-      <link>https://www.ithome.com/1/044/394.htm</link>
-      <guid isPermaLink="false">ev_8p0sd5</guid>
-      <pubDate>Sat, 19 Dec 2026 02:01:53 GMT</pubDate>
-      <description>IT之家 12 月 19 日消息，根据 Anthropic 状态页面显示， Claude Mythos 5.2 和 Claude Fable 5.2 两款模型昨日出现错误率上升问题，持续约 51 分钟，目前已经修复。 IT之家附上本次问题事件时间情况如下： 事件 协调世界时 (12 月 18 日) 北京时间 影响开始 15:08 12 月 18 日 23:0…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件</title>
-      <link>https://www.ifanr.com/1702719</link>
-      <guid isPermaLink="false">ev_1g988tc</guid>
-      <pubDate>Sat, 19 Dec 2026 01:49:53 GMT</pubDate>
-      <description>当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>Plus 用户每周 1 小时体验：ChatGPT 语音控电脑功能 Skydive 登陆微软 Win10/Win11</title>
-      <link>https://www.ithome.com/1/044/391.htm</link>
-      <guid isPermaLink="false">ev_l8fmem</guid>
-      <pubDate>Sat, 19 Dec 2026 01:49:05 GMT</pubDate>
-      <description>IT之家 12 月 19 日消息，@ChatGPT 今天（12 月 19 日）在 X 平台发布推文，宣布扩展 Skydive 语音控制模式， 在 macOS 系统之外，现已支持微软 Windows 10/Windows 11 系统。 OpenAI 于 12 月 14 日推出 Skydive 电脑交互体验，上线初期仅限于苹果 macOS 系统，用户用语音或文字…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线</title>
-      <link>https://www.ifanr.com/1702691</link>
-      <guid isPermaLink="false">ev_bddz3z</guid>
-      <pubDate>Sat, 19 Dec 2026 00:50:02 GMT</pubDate>
-      <description>把智商维持在够用的及格线之上，再把速度和价格卷到极致，也是接下来所有模型厂商都要硬啃的本分。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
     </item>
