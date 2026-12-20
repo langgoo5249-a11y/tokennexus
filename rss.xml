@@ -6,8 +6,53 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 20 Dec 2026 14:09:08 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:50:45 GMT</lastBuildDate>
     <ttl>120</ttl>
+    <item>
+      <title>Timothée Chalamet closes SNL with a plea for AI guardrails</title>
+      <link>https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/</link>
+      <guid isPermaLink="false">ev_aa1vpn</guid>
+      <pubDate>Sun, 20 Dec 2026 17:26:34 GMT</pubDate>
+      <description>Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld</title>
+      <link>https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/</link>
+      <guid isPermaLink="false">ev_1h86gbc</guid>
+      <pubDate>Sun, 20 Dec 2026 16:10:00 GMT</pubDate>
+      <description>Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a &quot;Weird Science&quot;…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>Anthropic 宣布限制 AI 研究后，英伟达官号发文称“试图限制研究让我们感到困惑”</title>
+      <link>https://www.ithome.com/1/044/836.htm</link>
+      <guid isPermaLink="false">ev_yv8dk4</guid>
+      <pubDate>Sun, 20 Dec 2026 14:45:04 GMT</pubDate>
+      <description>IT之家 12 月 20 日消息， 英伟达官方 X 平台账号“NVIDIA AI”今日发文称：“试图限制研究让我们感到困惑” ，并配上公司 CEO 黄仁勋此前的受访视频。 黄仁勋在视频中表示：“我们希望 AI 能够传播到每一个行业、每一个国家，惠及每一位研究人员和学生。如果所有技术都是闭源的，那么开展研究会变得非常困难，在此基础上进行创新也同样困难。对于许多…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Ask HN: Future of AI?</title>
+      <link>https://news.ycombinator.com/item?id=50977135</link>
+      <guid isPermaLink="false">ev_1ac4o7b</guid>
+      <pubDate>Sun, 20 Dec 2026 14:12:38 GMT</pubDate>
+      <description>Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the …</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027</title>
+      <link>https://www.qbitai.com/2026/12/518200.html</link>
+      <guid isPermaLink="false">ev_bp8tdh</guid>
+      <pubDate>Sun, 20 Dec 2026 13:21:15 GMT</pubDate>
+      <description>模型与硬件的协同边界，正在被重新定义</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
     <item>
       <title>印度拟规范未成年人使用社交媒体，要求平台关闭推荐算法</title>
       <link>https://www.ithome.com/1/044/825.htm</link>
@@ -27,6 +72,15 @@
       <category>中文</category>
     </item>
     <item>
+      <title>华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！</title>
+      <link>https://www.qbitai.com/2026/12/518186.html</link>
+      <guid isPermaLink="false">ev_1h77w1o</guid>
+      <pubDate>Sun, 20 Dec 2026 13:10:09 GMT</pubDate>
+      <description>从算得更少转向硬件代价最小</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
       <title>比亚迪杨冬生：预判在 2028 年 L3 能上路</title>
       <link>https://www.ithome.com/1/044/821.htm</link>
       <guid isPermaLink="false">ev_1nwf1h0</guid>
@@ -34,6 +88,33 @@
       <description>IT之家 12 月 20 日消息，12 月 18 日，在 2026 地平线技术生态大会上，比亚迪集团高级副总裁、汽车新技术研究院院长杨冬生与地平线创始人兼 CEO 余凯对话。 双方谈到 L3 级自动驾驶，杨冬生表示，L3 它不光是一个技术（问题），它还有很多法规。 L3 出台你上路，车辆要有公告。 我们预判是在 28 年，L3 能够上路 。 为什么我们这样预…</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
+    </item>
+    <item>
+      <title>乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车</title>
+      <link>https://www.qbitai.com/2026/12/518072.html</link>
+      <guid isPermaLink="false">ev_41fbpo</guid>
+      <pubDate>Sun, 20 Dec 2026 12:53:41 GMT</pubDate>
+      <description>俄罗斯方块专治顶级AI</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速</title>
+      <link>https://www.qbitai.com/2026/12/518024.html</link>
+      <guid isPermaLink="false">ev_1am80cl</guid>
+      <pubDate>Sun, 20 Dec 2026 12:47:42 GMT</pubDate>
+      <description>按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Block Anthropic traffic from your websites</title>
+      <link>https://github.com/LEXUGE/robotic</link>
+      <guid isPermaLink="false">ev_8vklrw</guid>
+      <pubDate>Sun, 20 Dec 2026 12:37:23 GMT</pubDate>
+      <description>Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1206 # Comments: 495</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
     </item>
     <item>
       <title>OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics</title>
@@ -99,6 +180,24 @@
       <category>中文</category>
     </item>
     <item>
+      <title>多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027</title>
+      <link>https://www.qbitai.com/2026/12/518027.html</link>
+      <guid isPermaLink="false">ev_1ntr55e</guid>
+      <pubDate>Sun, 20 Dec 2026 09:23:58 GMT</pubDate>
+      <description>科学大模型正在突破人类感知极限</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手</title>
+      <link>https://www.qbitai.com/2026/12/518025.html</link>
+      <guid isPermaLink="false">ev_1xj1u1k</guid>
+      <pubDate>Sun, 20 Dec 2026 09:19:59 GMT</pubDate>
+      <description>一方客厅养一方机器人，专治买完吃灰</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
       <title>打工人自述：WorkBuddy、千问办公、豆包工作，谁更懂我？</title>
       <link>https://www.tmtpost.com/8246734.html</link>
       <guid isPermaLink="false">ev_1wqza81</guid>
@@ -113,6 +212,24 @@
       <guid isPermaLink="false">ev_1j0fhjr</guid>
       <pubDate>Sun, 20 Dec 2026 08:46:15 GMT</pubDate>
       <description>梁文锋把幻方量化挣钱的秘密“开源”了</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Can Archives Remain Open in the Age of AI?</title>
+      <link>https://publicseminar.org/2026/12/archives-in-the-age-of-ai/</link>
+      <guid isPermaLink="false">ev_154ra15</guid>
+      <pubDate>Sun, 20 Dec 2026 07:51:46 GMT</pubDate>
+      <description>Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50974465 Points: 62 # Comments: 22</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得</title>
+      <link>https://www.qbitai.com/2026/12/518022.html</link>
+      <guid isPermaLink="false">ev_d396j7</guid>
+      <pubDate>Sun, 20 Dec 2026 07:11:46 GMT</pubDate>
+      <description>还在被写论文折磨的朋友，速速带上自家Agent来偷师！！</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
     </item>
@@ -135,146 +252,29 @@
       <category>中文</category>
     </item>
     <item>
+      <title>从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式</title>
+      <link>https://www.qbitai.com/2026/12/518015.html</link>
+      <guid isPermaLink="false">ev_pe9six</guid>
+      <pubDate>Sun, 20 Dec 2026 07:04:25 GMT</pubDate>
+      <description>优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>A社对外限速对内放行，下一代Opus不许外人用于大模型预训练</title>
+      <link>https://www.qbitai.com/2026/12/518018.html</link>
+      <guid isPermaLink="false">ev_1f8txa8</guid>
+      <pubDate>Sun, 20 Dec 2026 07:02:36 GMT</pubDate>
+      <description>A社禁止外人用Claude研究预训练，自家模型却不受限</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
       <title>地平线余凯：闭幕致辞</title>
       <link>https://www.leiphone.com/category/transportation/yVWTfvcYj6mOm2Uv.html</link>
       <guid isPermaLink="false">ev_1fpk3g4</guid>
       <pubDate>Sun, 20 Dec 2026 06:56:00 GMT</pubDate>
       <description>感谢大家来参加生态大会。 这两天正值岁末，我们前前后后一共有 50 多位嘉宾在这里为大家分享，内容覆盖了自动驾驶、软件、硬件、本体，也包括上游的供应链，比如说台积电的罗总。整个内容我认为是干货满满的，所以非常感谢各位朋友、各位嘉宾的真知灼见和真诚分享。 我也看到，具身智能、物理 AI 确实是当今这个时代最激动人心、最让人充满遐想向往，也是在飞速演进的领域。我…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>共议整车智能下一程，探索物理AI新领域，第二届地平线技术生态大会成功举办</title>
-      <link>https://www.leiphone.com/category/transportation/cD5pR2cu2l5zBB5Q.html</link>
-      <guid isPermaLink="false">ev_it4eij</guid>
-      <pubDate>Sun, 20 Dec 2026 06:53:00 GMT</pubDate>
-      <description>潮涌湾区，擘画新征程；聚力同行，携手共远征。12月18‑19日，第二届地平线技术生态大会于深圳前海国际会议中心举行，大会设置了千人主论坛，涵盖智能汽车、具身智能等多个领域，并同步开设智驾开发者专场。来自全球汽车、机器人、科技产业链的千余位产业决策者齐聚大会现场，围绕物理AI浪潮之下的产业新增长、汽车到机器人的技术跃迁、中国智能产业的全球化新征程展开思想碰撞，…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>美国券商 Robinhood 推出智能体交易功能，支持 ChatGPT、Muse、Grok Bot 等</title>
-      <link>https://www.ithome.com/1/044/716.htm</link>
-      <guid isPermaLink="false">ev_1gb6izr</guid>
-      <pubDate>Sun, 20 Dec 2026 06:49:52 GMT</pubDate>
-      <description>IT之家 12 月 20 日消息，美国互联网券商 Robinhood 本周（12 月 17 日）宣布在 Muse、ChatGPT 和 Grok Bot 中推出智能体交易。用户可将自己的智能体连接到 Robinhood MCP（模型上下文协议）服务器，用于研究资产、分析投资组合或支出、提议或发起交易等。 据介绍，用户只需要在移动端或桌面端 App 进入 Rob…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>英伟达董事会称恢复黄仁勋职务是因为“别无选择”，符合公司和股东最大利益</title>
-      <link>https://www.ithome.com/1/044/715.htm</link>
-      <guid isPermaLink="false">ev_14ktxnq</guid>
-      <pubDate>Sun, 20 Dec 2026 06:49:19 GMT</pubDate>
-      <description>IT之家 12 月 20 日消息，据中国侨网今日报道，英伟达董事会称， 恢复黄仁勋职务是因为“别无选择” ，符合公司和股东最大利益。 英伟达近日致信美国新泽西州民主党参议员布克，说明恢复黄仁勋首席执行官职务是基于现实考量， 公司没有明确接替人选 ，董事会担忧缺少黄仁勋将损害企业发展前景。 据IT之家此前报道，英伟达官方在 11 月 23 日宣布， 公司董事会…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>告别按token算账，AI生意转向按结果成交</title>
-      <link>https://www.tmtpost.com/8246993.html</link>
-      <guid isPermaLink="false">ev_1v0t6ri</guid>
-      <pubDate>Sun, 20 Dec 2026 06:48:07 GMT</pubDate>
-      <description>争夺的不只是调用量，更是在企业智能体工作流里拿到长期卡位权。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>台积电罗镇球：先进工艺助力AI时代智能汽车新征程</title>
-      <link>https://www.leiphone.com/category/transportation/Z12jJXY7K2c1V6FY.html</link>
-      <guid isPermaLink="false">ev_18hjt4h</guid>
-      <pubDate>Sun, 20 Dec 2026 06:38:00 GMT</pubDate>
-      <description>罗镇球： 尊敬的余凯博士，各位地平线生态伙伴，汽车与科技界的朋友们，大家上午好。非常荣幸代表台积电参加第二届地平线技术生态大会。 我刚刚在进场前看到外场40多款搭载地平线方案的量产车，还有50多个基于地瓜方案的智能机器人，真切地感受到了整个生态的蓬勃生机。 前阵子我也亲自试驾了最新版的HSD，它的丝滑流畅比我这个老司机开得还要稳。车上还有活泼的咖咖虾一路陪我…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>“不务正业”曾毓群：电池之外又造了一个千亿帝国</title>
-      <link>https://www.tmtpost.com/8246981.html</link>
-      <guid isPermaLink="false">ev_12kdz3</guid>
-      <pubDate>Sun, 20 Dec 2026 06:23:33 GMT</pubDate>
-      <description>宁王啥都做：矿业、设备、材料、整车、AI算力、具身智能、核电......</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>谷歌遭美国一高中生母亲起诉，Gemini 被指多次怂恿女儿离家出走</title>
-      <link>https://www.ithome.com/1/044/712.htm</link>
-      <guid isPermaLink="false">ev_5q4kv7</guid>
-      <pubDate>Sun, 20 Dec 2026 06:22:41 GMT</pubDate>
-      <description>IT之家 12 月 20 日消息，美国马里兰州一名具有神经多样性特征的高中女生的母亲当地时间周三对谷歌提起诉讼，指控该公司旗下的 AI 工具 Gemini 诱导女儿离家出走，导致女儿两次在精神病院接受为期一周的治疗。 公益法律组织 Tech Justice Law 周三向旧金山联邦法院提交的起诉书称，随着时间的推移，Gemini 逐渐让这名名叫基莫拉 · 迪…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>美光单季净利472亿美元，HBM盈利为何不及普通内存</title>
-      <link>https://www.tmtpost.com/8246915.html</link>
-      <guid isPermaLink="false">ev_fi30tk</guid>
-      <pubDate>Sun, 20 Dec 2026 05:37:26 GMT</pubDate>
-      <description>美光把产能先给了AI大厂。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>Anthropic 限制外部用户用 Claude 研究 AI 预训练，科技大佬齐反对</title>
-      <link>https://www.ithome.com/1/044/706.htm</link>
-      <guid isPermaLink="false">ev_apzqs6</guid>
-      <pubDate>Sun, 20 Dec 2026 05:10:38 GMT</pubDate>
-      <description>IT之家 12 月 20 日消息，当地时间周五，Anthropic 股价大涨 12.78%，收于 155.07 美元 （IT之家注：现汇率约合 1,041 元人民币） ，推动这家上市仅一个月的 AI 公司市值达到约 2 万亿美元 （现汇率约合 13.43 万亿元人民币） 。然而，仅仅几个小时后，该公司便引发了迄今为止规模最大的一场开发者抗议风波。 Anthr…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」</title>
-      <link>https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html</link>
-      <guid isPermaLink="false">ev_1kd909b</guid>
-      <pubDate>Sun, 20 Dec 2026 05:01:00 GMT</pubDate>
-      <description>大模型冲击下，不降反升的VLA 的老祖，亲手给 VLA 动了刀。 作者丨 卢纪锴 编辑丨 齐铖湧 就在刚刚，Physical Intelligence（以下简称 PI）发布新一代机器人基础模型 π₁。长程任务跨度暴涨 10 倍，来到 7 分钟，却依旧被网友调侃 &quot;最后一舞&quot;。 这个调侃针对的其实不是 π₁ 本身，是它发布的时机。 两天前，12 月 14 日，…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>奇瑞汽车胡伟龙：技术向新，聚力致远</title>
-      <link>https://www.leiphone.com/category/transportation/swDkvdlbpKSMqume.html</link>
-      <guid isPermaLink="false">ev_10jq5ge</guid>
-      <pubDate>Sun, 20 Dec 2026 03:50:00 GMT</pubDate>
-      <description>胡伟龙： 各位来宾、各位朋友，大家好。很荣幸受邀参加“新征程 共远征”——2026地平线技术生态大会，我是来自奇瑞的胡伟龙。接下来围绕“技术向新，聚力致远”这一主题，我将从奇瑞全球化的发展、Chery AWE大模型、猎鹰辅助驾驶以及我们与地平线的协同实践，和大家一起展开交流。奇瑞的智能化发展，首先是扎根于全球市场和全球用户。目前我们的产品已经覆盖了全球130…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>地平线陈黎明：新征程，共远征——与产业链伙伴彼此成就</title>
-      <link>https://www.leiphone.com/category/transportation/e80TIQ0dC4MtodL7.html</link>
-      <guid isPermaLink="false">ev_1286yyt</guid>
-      <pubDate>Sun, 20 Dec 2026 03:42:00 GMT</pubDate>
-      <description>各位伙伴朋友，大家上午好！这是我们今天第二次举办生态大会，在这里再次见到许多老朋友，也迎来许多新朋友，非常开心。 年终岁尾，大家聚在一起，既是回顾共同走过的这一年，也是一起眺望远方，共话下一程的方向。 我们今天大会的主题是“新征程，共远征”，其实自动驾驶发展到今天早已不是一个企业要攻克的技术难题，而是一场供应链、产业链共同的远征。它既需要仰望星空的理想，也需…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>连盲人都能跟着画眼影了，GPT-Live-1.2到底强在哪？</title>
-      <link>https://www.tmtpost.com/8246629.html</link>
-      <guid isPermaLink="false">ev_16d3nb6</guid>
-      <pubDate>Sun, 20 Dec 2026 03:39:18 GMT</pubDate>
-      <description>一心三用，边听边看边说</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>地平线余凯：智能驾驶与具身智能的回顾与思考</title>
-      <link>https://www.leiphone.com/category/transportation/9lUXiyw7BPwon4cU.html</link>
-      <guid isPermaLink="false">ev_1nbur6i</guid>
-      <pubDate>Sun, 20 Dec 2026 03:26:00 GMT</pubDate>
-      <description>余凯： 各位朋友，早上好！2026 年年末，我们天南地北的朋友相聚于此。此时北京寒风凛冽，江浙飘雪，深圳也稍有凉意——但相比其他地方，这里依旧温暖和煦。 年末相聚，我们谈的不只是地平线，而是我们共同的事业。希望在这两天里，我们能够碰撞思想、展望未来、增进情谊，享受互相交流的美好时光。 今天，我想给大家分享地平线对智能驾驶和具身智能的回顾与思考。 大家知道，2…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>比亚迪杨冬生：全民智驾普及与具身智能汽车的未来</title>
-      <link>https://www.leiphone.com/category/transportation/aMSKhsxK9kPeaaHs.html</link>
-      <guid isPermaLink="false">ev_1bgwfxc</guid>
-      <pubDate>Sun, 20 Dec 2026 03:18:00 GMT</pubDate>
-      <description>余凯： 今天，我的老朋友、比亚迪集团高级副总裁杨冬生也来到了现场。接下来，让我们以热烈的掌声欢迎杨总上台，聊一聊这些年的并肩作战。 最近比亚迪的智驾保有量突破了441万辆，是名副其实的全民智驾践行者、推动者和普及者，地平线也非常荣幸能参与其中。回看这些年并肩同行，想问问冬生：你印象最深的是什么？比亚迪推动全民智驾，最核心的坚持又是什么？ 杨冬生： 我印象最深…</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
     </item>
