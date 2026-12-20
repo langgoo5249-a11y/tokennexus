@@ -6,8 +6,35 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 20 Dec 2026 19:50:45 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:09:48 GMT</lastBuildDate>
     <ttl>120</ttl>
+    <item>
+      <title>AI 不能取代人类：《沙丘 3》导演维伦纽瓦表态电影“零 AI 制作”，强调不反对其他同行使用</title>
+      <link>https://www.ithome.com/1/044/846.htm</link>
+      <guid isPermaLink="false">ev_uhbnlb</guid>
+      <pubDate>Sun, 20 Dec 2026 23:00:14 GMT</pubDate>
+      <description>IT之家 12 月 21 日消息，电影《沙丘 3（Dune：Part Three）》导演丹尼斯 · 维伦纽瓦（Denis Villeneuve）近日接受《洛杉矶时报》采访时表示，影片制作过程中没有使用 AI 技术。 维伦纽瓦明确表示， 虽然电影中包含大量计算机生成图像（CGI），但并未使用 AI 。他同时强调，自己并不反对其他电影制作人使用 AI，也不会简单…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>‘Dune’ director says ‘there’s no AI in the film’</title>
+      <link>https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/</link>
+      <guid isPermaLink="false">ev_nxjy7k</guid>
+      <pubDate>Sun, 20 Dec 2026 21:48:42 GMT</pubDate>
+      <description>&quot;If it replaces human creativity, then there's a problem.&quot;</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>US Senate passes new chip export controls</title>
+      <link>https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/</link>
+      <guid isPermaLink="false">ev_f7otv9</guid>
+      <pubDate>Sun, 20 Dec 2026 21:05:06 GMT</pubDate>
+      <description>The House could take up the bill on Monday.</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
     <item>
       <title>Timothée Chalamet closes SNL with a plea for AI guardrails</title>
       <link>https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/</link>
@@ -112,7 +139,7 @@
       <link>https://github.com/LEXUGE/robotic</link>
       <guid isPermaLink="false">ev_8vklrw</guid>
       <pubDate>Sun, 20 Dec 2026 12:37:23 GMT</pubDate>
-      <description>Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1206 # Comments: 495</description>
+      <description>Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1329 # Comments: 566</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>English</category>
     </item>
@@ -220,7 +247,7 @@
       <link>https://publicseminar.org/2026/12/archives-in-the-age-of-ai/</link>
       <guid isPermaLink="false">ev_154ra15</guid>
       <pubDate>Sun, 20 Dec 2026 07:51:46 GMT</pubDate>
-      <description>Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50974465 Points: 62 # Comments: 22</description>
+      <description>Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50974465 Points: 65 # Comments: 24</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>English</category>
     </item>
@@ -248,33 +275,6 @@
       <guid isPermaLink="false">ev_l99d6j</guid>
       <pubDate>Sun, 20 Dec 2026 07:06:09 GMT</pubDate>
       <description>IT之家 12 月 20 日消息，谷歌本周（12 月 17 日）宣布，谷歌财经（Google Finance）应用程序现已在全球范围登陆 iOS 平台。借助这款全新应用，用户可以更便捷地随时掌握市场动态。 IT之家了解到，这款应用可以让用户立即了解突发新闻及自选行情变化。并借助交互式图表和“关键时刻”功能，深入解析股价波动背后的原因。 同时，该应用还可创建或…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式</title>
-      <link>https://www.qbitai.com/2026/12/518015.html</link>
-      <guid isPermaLink="false">ev_pe9six</guid>
-      <pubDate>Sun, 20 Dec 2026 07:04:25 GMT</pubDate>
-      <description>优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>A社对外限速对内放行，下一代Opus不许外人用于大模型预训练</title>
-      <link>https://www.qbitai.com/2026/12/518018.html</link>
-      <guid isPermaLink="false">ev_1f8txa8</guid>
-      <pubDate>Sun, 20 Dec 2026 07:02:36 GMT</pubDate>
-      <description>A社禁止外人用Claude研究预训练，自家模型却不受限</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>地平线余凯：闭幕致辞</title>
-      <link>https://www.leiphone.com/category/transportation/yVWTfvcYj6mOm2Uv.html</link>
-      <guid isPermaLink="false">ev_1fpk3g4</guid>
-      <pubDate>Sun, 20 Dec 2026 06:56:00 GMT</pubDate>
-      <description>感谢大家来参加生态大会。 这两天正值岁末，我们前前后后一共有 50 多位嘉宾在这里为大家分享，内容覆盖了自动驾驶、软件、硬件、本体，也包括上游的供应链，比如说台积电的罗总。整个内容我认为是干货满满的，所以非常感谢各位朋友、各位嘉宾的真知灼见和真诚分享。 我也看到，具身智能、物理 AI 确实是当今这个时代最激动人心、最让人充满遐想向往，也是在飞速演进的领域。我…</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
     </item>
