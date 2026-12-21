@@ -6,8 +6,152 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 20 Dec 2026 23:09:48 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 04:35:02 GMT</lastBuildDate>
     <ttl>120</ttl>
+    <item>
+      <title>谷歌和OpenAI，抢的是还没读的那封邮件</title>
+      <link>https://www.tmtpost.com/8247716.html</link>
+      <guid isPermaLink="false">ev_1vyxy3u</guid>
+      <pubDate>Mon, 21 Dec 2026 03:50:29 GMT</pubDate>
+      <description>谷歌手里有原件，ChatGPT手里可能有前因后果。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Anthropic 旗下 Bun 1.5 发布：新增提前编译，Claude Code 内存和 CPU 占用均大降 40%</title>
+      <link>https://www.ithome.com/1/044/931.htm</link>
+      <guid isPermaLink="false">ev_q33tvq</guid>
+      <pubDate>Mon, 21 Dec 2026 03:14:10 GMT</pubDate>
+      <description>IT之家 12 月 21 日消息，Anthropic 旗下开发工具包 Bun 于 12 月 18 日发布 1.5 版， 新增提前编译（AOT）功能 。 Bun 是用于执行 JavaScript 和 TypeScript 程序的运行时，Claude Code 虽以独立可执行文件形式分发，但其程序底层使用 Bun 作为运行环境。 据 Bun 团队介绍，Claud…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>字节腾讯阿里重启烧钱大战：AI办公投放每月狂砸两亿</title>
+      <link>https://www.tmtpost.com/8247609.html</link>
+      <guid isPermaLink="false">ev_rewxrv</guid>
+      <pubDate>Mon, 21 Dec 2026 03:08:00 GMT</pubDate>
+      <description>大厂烧钱战场从C端换到AI办公。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>耗时 5 年开发的赛车游戏被人用 ChatGPT 花 20 分钟仿制，一独立开发者宣布退出游戏行业</title>
+      <link>https://www.ithome.com/1/044/927.htm</link>
+      <guid isPermaLink="false">ev_1jh5flt</guid>
+      <pubDate>Mon, 21 Dec 2026 03:02:37 GMT</pubDate>
+      <description>IT之家 12 月 21 日消息，一名独立游戏开发者表示，自己花费 5 年多时间打造的赛车游戏，被人利用 ChatGPT 仅用约 20 分钟就仿制了出来，甚至还被免费公开发布。这让他萌生了彻底告别游戏开发的念头。 网名为 Rozz Games 的开发者独自打造了复古街机风格赛车游戏《SPGP Super Polygon Grand Prix》。该作自 202…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>2026 年度字词在京揭晓：国内字为“智”、国内词为“词元（Token）”</title>
+      <link>https://www.ithome.com/1/044/925.htm</link>
+      <guid isPermaLink="false">ev_10jkqcz</guid>
+      <pubDate>Mon, 21 Dec 2026 03:01:18 GMT</pubDate>
+      <description>IT之家 12 月 21 日消息，据新华社报道，由国家语言资源监测与研究中心、商务印书馆联合主办的“汉语盘点 2026”活动，12 月 21 日在京揭晓 2026 年度字词。 经语料库大数据推荐、专家评议和网友投票， 2026 国内字为“智”、国内词为“词元（Token）” 。另外，2026 国际字为“人”、国际词为“人工智能治理”。 IT之家注：“汉语盘点…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>纳德拉发长文警告：AI正在向全世界征收一笔永久性的税</title>
+      <link>https://www.tmtpost.com/8247593.html</link>
+      <guid isPermaLink="false">ev_t4ujal</guid>
+      <pubDate>Mon, 21 Dec 2026 02:54:00 GMT</pubDate>
+      <description>AI攻防催生“永久税”，纳德拉提议改革安全AI计费。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>通用大模型吞噬一切，这次轮到世界模型了</title>
+      <link>https://www.tmtpost.com/8247606.html</link>
+      <guid isPermaLink="false">ev_p24gg8</guid>
+      <pubDate>Mon, 21 Dec 2026 02:44:37 GMT</pubDate>
+      <description>每一个处在产业黄昏的人，都曾相信自己不可替代。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>解读丨从数字世界到物理世界，手机AI还差多远？</title>
+      <link>https://www.leiphone.com/category/industrynews/DitAYUg0NXoqxJaz.html</link>
+      <guid isPermaLink="false">ev_1aqi4jl</guid>
+      <pubDate>Mon, 21 Dec 2026 02:21:00 GMT</pubDate>
+      <description>寻找AI走向物理世界的路径，成为手机厂商的下一步方向。 作者 | 王 亮 编辑 | 马广宇 过去一年，手机行业围绕AI的竞争，正在从让手机变得更“聪明”，转向让AI真正替用户完成任务。在这一段时间内，苹果、华为、vivo、荣耀等手机厂商纷纷加码AI助手，试图重新定义人与手机的交互方式。 反过来看，这场竞争背后，是手机厂商对下一代智能终端的不同想象：AI究竟应…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift</link>
+      <guid isPermaLink="false">ev_oaexp0</guid>
+      <pubDate>Mon, 21 Dec 2026 02:03:04 GMT</pubDate>
+      <description>Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experi…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>末代苹果 iPod touch“逆天改命”：开发者成功为其刷入 iOS 26，整体运行较为流畅</title>
+      <link>https://www.ithome.com/1/044/895.htm</link>
+      <guid isPermaLink="false">ev_uca23</guid>
+      <pubDate>Mon, 21 Dec 2026 02:01:52 GMT</pubDate>
+      <description>IT之家 12 月 21 日消息，开发者在B站发布视频，展示其成功为苹果末代 iPod touch（即第七代 iPod touch）移植 iOS 26.6.2 系统，整体运行较为流畅。 据介绍，该项目利用了 Gemini Neon &amp; Carbon 进行辅助，能够顺利调用蓝牙、App Store、重力感应旋转、摄像头调用、亮度调节等功能。 开发者同时表示，目…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>溪砾科技RTX-117完成中国Ⅰ期临床试验并取得积极初步结果，全国首款AI+RNA小分子创新药迈向临床 II 期</title>
+      <link>https://www.leiphone.com/category/industrynews/NgBKHSGLhWaj4us7.html</link>
+      <guid isPermaLink="false">ev_o4gtec</guid>
+      <pubDate>Mon, 21 Dec 2026 01:41:00 GMT</pubDate>
+      <description>2026年12月21日，溪砾科技（ReviR Therapeutics）宣布，公司自主研发的口服小分子1类创新药 RTX-117已顺利完成中国Ⅰ期临床试验 。这是 国内首个进入临床阶段的“AI+RNA”小分子创新药，也是国内首款获批临床的CMT 1类创新药。 初步研究结果显示， RTX-117在已评估剂量范围内表现出良好的安全性、耐受性及药代动力学特征 。基…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>具身寒冬“画饼”指南</title>
+      <link>https://www.tmtpost.com/8247348.html</link>
+      <guid isPermaLink="false">ev_9u6d5n</guid>
+      <pubDate>Mon, 21 Dec 2026 01:29:12 GMT</pubDate>
+      <description>大模型来了，旧故事失灵了。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>In India, astrology apps have overtaken dating apps, with a boost from AI</title>
+      <link>https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/</link>
+      <guid isPermaLink="false">ev_qk0qnq</guid>
+      <pubDate>Mon, 21 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼</title>
+      <link>https://www.ifanr.com/1702764</link>
+      <guid isPermaLink="false">ev_1jb70y0</guid>
+      <pubDate>Mon, 21 Dec 2026 00:39:48 GMT</pubDate>
+      <description>· 吉利与沃尔沃拟组建合资公司，取得根特工厂 75% 股权 · OpenAI 融资谈判承压，贷款机构要求把期限从 5 年缩短至 3 年 · 腾势 Z 官宣本月底国内上市，量产电车纽北圈速第一 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Edge AI Daily 早报（12月21日）</title>
+      <link>https://www.tmtpost.com/8247253.html</link>
+      <guid isPermaLink="false">ev_133xy7u</guid>
+      <pubDate>Mon, 21 Dec 2026 00:34:47 GMT</pubDate>
+      <description>美国参议院推进芯片出口管制并纳入AI Overwatch等法案文本，英伟达面临结构性政策风险；Anthropic限制外部预训练研究与英伟达开源立场冲突，MITNC许可证将Anthropic排除，开源边界重写；谷歌重做Gemini模型入口，苹果为Siri补智能体大脑并延续产品核心战略；OpenAI智能体决策量激增而人类监督准确率仅51%，GPT-6.3 Ast…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>AI走入真实场景，蚂蚁再答信任命题</title>
+      <link>https://www.tmtpost.com/8247320.html</link>
+      <guid isPermaLink="false">ev_q1p3gh</guid>
+      <pubDate>Mon, 21 Dec 2026 00:33:49 GMT</pubDate>
+      <description>要让AI真正服务于人，仅有强大的智能还不够，还要做到可信、可控、可解释。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
     <item>
       <title>AI 不能取代人类：《沙丘 3》导演维伦纽瓦表态电影“零 AI 制作”，强调不反对其他同行使用</title>
       <link>https://www.ithome.com/1/044/846.htm</link>
@@ -131,150 +275,6 @@
       <guid isPermaLink="false">ev_1am80cl</guid>
       <pubDate>Sun, 20 Dec 2026 12:47:42 GMT</pubDate>
       <description>按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>Block Anthropic traffic from your websites</title>
-      <link>https://github.com/LEXUGE/robotic</link>
-      <guid isPermaLink="false">ev_8vklrw</guid>
-      <pubDate>Sun, 20 Dec 2026 12:37:23 GMT</pubDate>
-      <description>Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1329 # Comments: 566</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</link>
-      <guid isPermaLink="false">ev_ri5vml</guid>
-      <pubDate>Sun, 20 Dec 2026 11:59:15 GMT</pubDate>
-      <description>OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, …</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>16&quot; 机型＜1kg：LG 公布 gram Pro 2027 AI (16Z99V) 超轻薄本</title>
-      <link>https://www.ithome.com/1/044/812.htm</link>
-      <guid isPermaLink="false">ev_1pdrk1y</guid>
-      <pubDate>Sun, 20 Dec 2026 11:39:23 GMT</pubDate>
-      <description>IT之家 12 月 20 日消息，LG 电子韩国当地时间今日宣布，该企业将在 CES 2027 正式发布 2027 款 LG gram Pro AI 笔记本电脑，其中 16&quot; 机型 16Z99V 质量仅 990g 。在此之前，仅有宏碁 Swift Air 16 等个别款式达到了这样的轻量化程度。 LG gram Pro 2027 AI (16Z99V) 基于…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 AI 50 人</title>
-      <link>https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html</link>
-      <guid isPermaLink="false">ev_grv0re</guid>
-      <pubDate>Sun, 20 Dec 2026 11:38:00 GMT</pubDate>
-      <description>十年前，人们想把方向盘交给机器；今天，人们想把家务也交给机器。两种愿望背后，有一个相通的难题：如何让模型在物理世界中不断学习。 模型从数据中学习，但真实世界的经验并不会自动成为训练数据。从数据采集到模型训练，背后是一整套人工智能基础设施（AI Infra）。白宇利过去十年的职业生涯，几乎都在这个不大为外界所熟悉的领域度过。 2016年5月，曹旭东、夏炎离开商…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>OpenAI 被曝面临更严苛的融资条件，贷款期限由 5 年缩短至 3 年</title>
-      <link>https://www.ithome.com/1/044/808.htm</link>
-      <guid isPermaLink="false">ev_3pwyfx</guid>
-      <pubDate>Sun, 20 Dec 2026 11:19:40 GMT</pubDate>
-      <description>IT之家 12 月 20 日消息，当地时间 12 月 20 日，据金融时报报道，由于亏损和支出不断膨胀，OpenAI 正面临更严苛的融资条件。 OpenAI 计划到 2030 年在芯片、算力和基础设施方面投入 6,000 亿美元 （IT之家注：现汇率约合 4.03 万亿元人民币） 。截至 9 月底，其资产负债表上的现金及现金等价物约为 1,300 亿美元 （…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>北京市首个人工智能安全产业园在朝阳开园</title>
-      <link>https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html</link>
-      <guid isPermaLink="false">ev_9yyk3f</guid>
-      <pubDate>Sun, 20 Dec 2026 11:12:00 GMT</pubDate>
-      <description>12月20日，北京市首个以人工智能安全为主题的产业园——朝阳人工智能安全产业园，在电子城国际电子总部正式开园。 园区由中关村朝阳园管委会（朝阳区科信局）指导，定位为“人工智能安全产业创新策源地与特色集聚区”。360集团作为园区链主企业，提供技术支持，带动上下游企业集聚；电子城高科负责园区空间运营和企业服务。 北京市人民政府副秘书长舒毕磊，北京市经济和信息化局…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>国产 6000 米级电动作业级无人遥控潜水器进入研制阶段</title>
-      <link>https://www.ithome.com/1/044/804.htm</link>
-      <guid isPermaLink="false">ev_1m8xqw1</guid>
-      <pubDate>Sun, 20 Dec 2026 10:37:16 GMT</pubDate>
-      <description>IT之家 12 月 20 日消息，据新华社报道，近日，申昊科技与鹭江创新实验室宣布共创新一代 AI 感知增强型 6000 米级电动作业级 ROV（无人遥控潜水器）“禹航”系列。 作业级 ROV 是深海科考与海洋工程的基础装备。IT之家获悉，正在研制的新一代“禹航”系列 AI 感知增强型 6000 米电动作业级 ROV， 末端功率可达 60kW 以上 ，搭载多…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>当AI不再稀缺，什么才是最值钱的资源？</title>
-      <link>https://www.tmtpost.com/8247069.html</link>
-      <guid isPermaLink="false">ev_br5fq3</guid>
-      <pubDate>Sun, 20 Dec 2026 10:13:04 GMT</pubDate>
-      <description>当生产能力逐渐普及，发现新需求、创造新价值以及将这些价值传递给用户的能力，仍然决定着一家企业能够走多远。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027</title>
-      <link>https://www.qbitai.com/2026/12/518027.html</link>
-      <guid isPermaLink="false">ev_1ntr55e</guid>
-      <pubDate>Sun, 20 Dec 2026 09:23:58 GMT</pubDate>
-      <description>科学大模型正在突破人类感知极限</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手</title>
-      <link>https://www.qbitai.com/2026/12/518025.html</link>
-      <guid isPermaLink="false">ev_1xj1u1k</guid>
-      <pubDate>Sun, 20 Dec 2026 09:19:59 GMT</pubDate>
-      <description>一方客厅养一方机器人，专治买完吃灰</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>打工人自述：WorkBuddy、千问办公、豆包工作，谁更懂我？</title>
-      <link>https://www.tmtpost.com/8246734.html</link>
-      <guid isPermaLink="false">ev_1wqza81</guid>
-      <pubDate>Sun, 20 Dec 2026 09:00:32 GMT</pubDate>
-      <description>五位重度用户的产品观察。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末</title>
-      <link>https://www.tmtpost.com/8246901.html</link>
-      <guid isPermaLink="false">ev_1j0fhjr</guid>
-      <pubDate>Sun, 20 Dec 2026 08:46:15 GMT</pubDate>
-      <description>梁文锋把幻方量化挣钱的秘密“开源”了</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>Can Archives Remain Open in the Age of AI?</title>
-      <link>https://publicseminar.org/2026/12/archives-in-the-age-of-ai/</link>
-      <guid isPermaLink="false">ev_154ra15</guid>
-      <pubDate>Sun, 20 Dec 2026 07:51:46 GMT</pubDate>
-      <description>Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50974465 Points: 65 # Comments: 24</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得</title>
-      <link>https://www.qbitai.com/2026/12/518022.html</link>
-      <guid isPermaLink="false">ev_d396j7</guid>
-      <pubDate>Sun, 20 Dec 2026 07:11:46 GMT</pubDate>
-      <description>还在被写论文折磨的朋友，速速带上自家Agent来偷师！！</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>开源社区推出“MIT + NO Claude”许可证，限制 Anthropic 使用相关成果</title>
-      <link>https://www.ithome.com/1/044/724.htm</link>
-      <guid isPermaLink="false">ev_1iwoy9q</guid>
-      <pubDate>Sun, 20 Dec 2026 07:09:23 GMT</pubDate>
-      <description>IT之家 12 月 20 日消息，当地时间 12 月 19 日，针对 Anthropic 宣布将在下一代 Opus 模型中限制用户开展大语言模型预训练研究，开源社区有人推出名为 MITNC（MIT + NO Claude）的新许可证。 MIT 许可证是一种广泛使用的开源软件许可，允许他人自由使用、复制、修改和分发代码，甚至用于商业用途，但要求保留版权声明和许…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>谷歌财经应用登陆 iOS 平台，提供 AI 驱动的金融问答功能</title>
-      <link>https://www.ithome.com/1/044/723.htm</link>
-      <guid isPermaLink="false">ev_l99d6j</guid>
-      <pubDate>Sun, 20 Dec 2026 07:06:09 GMT</pubDate>
-      <description>IT之家 12 月 20 日消息，谷歌本周（12 月 17 日）宣布，谷歌财经（Google Finance）应用程序现已在全球范围登陆 iOS 平台。借助这款全新应用，用户可以更便捷地随时掌握市场动态。 IT之家了解到，这款应用可以让用户立即了解突发新闻及自选行情变化。并借助交互式图表和“关键时刻”功能，深入解析股价波动背后的原因。 同时，该应用还可创建或…</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
     </item>
