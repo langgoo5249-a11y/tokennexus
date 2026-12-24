@@ -6,8 +6,44 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 19:50:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 23:58:20 GMT</lastBuildDate>
     <ttl>120</ttl>
+    <item>
+      <title>【钛晨报】REITs发行交易机制再优化：上交所强调评估定价审慎，推动“长钱长投”；央行与证监会就资本市场流动性保障及稳市机制进行深入讨论；吴永辉将离开字节跳动</title>
+      <link>https://www.tmtpost.com/8252494.html</link>
+      <guid isPermaLink="false">ev_35850x</guid>
+      <pubDate>Thu, 24 Dec 2026 23:20:00 GMT</pubDate>
+      <description>阿里HappyShrimp 2.0即将上线，音乐生成从“抽卡”转向可编辑｜独家；宏胜多部门降薪，娃哈哈新的董事会已在筹备；Kimi 组建团队探索具身智能，舞肌前算法研究员加盟；英特尔CEO陈立武与儿子成立创投机构，募资规模据称突破8000万美元；金融法草案拟提请三审，进一步加强金融消费者、投资者保护；商务部：明年将会同相关部门优化“以旧换新”实施机制，更好发…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>承诺“100% 原生化”转头却用 AI 搓出 WebView2 应用：微软重构 Win11 照片应用，大部分前端代码由人工智能编写</title>
+      <link>https://www.ithome.com/1/047/245.htm</link>
+      <guid isPermaLink="false">ev_3c6a5t</guid>
+      <pubDate>Thu, 24 Dec 2026 23:06:38 GMT</pubDate>
+      <description>IT之家 12 月 25 日消息，微软在博客发文，称公司团队利用 AI 智能体重构了 Windows 11 内置照片应用（Microsoft Photos）的部分功能，相应应用大部分前端代码现已由 AI 智能体编写。 微软表示，该项目始于今年 3 月的一场黑客马拉松活动。当时，团队正准备推出一个基于 OneDrive 网页版图库构建的新版本，但部分工程师开始…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>消息称三星正为 One UI 9.5 应用商店测试 AI 生成式应用摘要功能，有望伴随 Galaxy S27 系列手机推出</title>
+      <link>https://www.ithome.com/1/047/241.htm</link>
+      <guid isPermaLink="false">ev_eeguh1</guid>
+      <pubDate>Thu, 24 Dec 2026 22:41:06 GMT</pubDate>
+      <description>IT之家 12 月 25 日消息，据外媒 SamMobile 报道，三星正在为 One UI 9.5 的 Galaxy Store 应用商店测试 AI 生成式应用摘要功能， 相应功能名为 App overview，主要利用 AI 将冗长的应用介绍压缩为简短易读的摘要，帮助用户快速了解应用的主要功能 。作为比较，谷歌早在 2024 年 3 月就已在 Googl…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>In defense of OpenAI’s anti-capitalist poet AI agents</title>
+      <link>https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/</link>
+      <guid isPermaLink="false">ev_1cavs8b</guid>
+      <pubDate>Thu, 24 Dec 2026 22:32:42 GMT</pubDate>
+      <description>These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
     <item>
       <title>Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update</link>
@@ -239,42 +275,6 @@
       <guid isPermaLink="false">ev_1fg9rmr</guid>
       <pubDate>Thu, 24 Dec 2026 09:54:00 GMT</pubDate>
       <description>实验跑得越多，增长越快，这句话到了智能体手里，得换个说法。用户就那么多，要比的是谁把这点人给了对的实验。1097 个实验换来 0.23%，下一千个该测什么，智能体自己大概也答不上来。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>又一家AI独角兽，倒下了</title>
-      <link>https://www.tmtpost.com/8250919.html</link>
-      <guid isPermaLink="false">ev_ui79ib</guid>
-      <pubDate>Thu, 24 Dec 2026 09:52:00 GMT</pubDate>
-      <description>五年未盈利，即是原罪。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>全球第一！国产AI打破新药结构预测天花板，首选成功率达82%</title>
-      <link>https://www.qbitai.com/2026/12/519324.html</link>
-      <guid isPermaLink="false">ev_jcj6xh</guid>
-      <pubDate>Thu, 24 Dec 2026 09:46:28 GMT</pubDate>
-      <description>亮出中国版“AI联合科学家”</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>“大空头”伯里谈Anthropic：会做空，而且时机已近</title>
-      <link>https://www.tmtpost.com/8252111.html</link>
-      <guid isPermaLink="false">ev_1389xsd</guid>
-      <pubDate>Thu, 24 Dec 2026 09:39:02 GMT</pubDate>
-      <description>伯里称AI泡沫已破，将做空Anthropic，2027年显现。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>对话联想凌拓 CEO 杨旭：AI 时代，存储厂商如何寻找增量？</title>
-      <link>https://www.leiphone.com/category/ai/eGcLWY2HisWD7Hnx.html</link>
-      <guid isPermaLink="false">ev_c22ahp</guid>
-      <pubDate>Thu, 24 Dec 2026 09:38:00 GMT</pubDate>
-      <description>一家大型汽车企业的 CIO，最近向联想凌拓 CEO 杨旭提出了一个看似基础的问题：企业到底有哪些数据？ 这家企业经历过数轮数据基础设施建设，起初是各业务部门分别建设系统，形成一个个数据孤岛，后来又通过统一平台打通数据，随着新业务出现，新的数据孤岛再次形成。面对机房里不断增长的数据量，团队不敢轻易删除，又难以判断哪些数据具有长期留存价值，最终只能将数据全部归档…</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
     </item>
