@@ -6,8 +6,89 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 13:16:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:37:14 GMT</lastBuildDate>
     <ttl>120</ttl>
+    <item>
+      <title>Steve Jurvetson Says AI Is “More Like Parenting Than Programming”</title>
+      <link>https://www.tmtpost.com/8253796.html</link>
+      <guid isPermaLink="false">ev_z7sip3</guid>
+      <pubDate>Fri, 25 Dec 2026 16:13:05 GMT</pubDate>
+      <description>&quot;We look for companies that history books will be written about, like a Tesla or a SpaceX,&quot; said Steve Jurvetson, a prominent venture capitalist who invested in Tesla and SpaceX in…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Inference Cooperative is AI under users' control</title>
+      <link>https://docs.inference.coop/</link>
+      <guid isPermaLink="false">ev_1auvgvk</guid>
+      <pubDate>Fri, 25 Dec 2026 15:49:54 GMT</pubDate>
+      <description>Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 168 # Comments: 65</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?</title>
+      <link>https://news.ycombinator.com/item?id=51050528</link>
+      <guid isPermaLink="false">ev_xamwe</guid>
+      <pubDate>Fri, 25 Dec 2026 15:34:21 GMT</pubDate>
+      <description>Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excl…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米</title>
+      <link>https://www.ithome.com/1/047/762.htm</link>
+      <guid isPermaLink="false">ev_dxhswd</guid>
+      <pubDate>Fri, 25 Dec 2026 15:25:32 GMT</pubDate>
+      <description>IT之家 12 月 25 日消息，据路透社 11 月 25 日报道，日本千叶县印西市一座正在建设的数据中心引发周边居民反对。 由于项目建筑高度约 52 米，距离附近住宅楼仅约 11 米，居民担心其影响居住环境，并已对项目审批机构 Japan ERI 提起诉讼，要求将其归类为工厂而非办公建筑（工厂不能在住宅区域内建设）。 印西市因数据中心高度集中，被称为日本的…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>The Grug Brained AI-Developer: An LLM Appendix (2025)</title>
+      <link>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</link>
+      <guid isPermaLink="false">ev_h4xcfz</guid>
+      <pubDate>Fri, 25 Dec 2026 14:59:14 GMT</pubDate>
+      <description>Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 61 # Comments: 12</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期</title>
+      <link>https://www.ithome.com/1/047/753.htm</link>
+      <guid isPermaLink="false">ev_ay1ps9</guid>
+      <pubDate>Fri, 25 Dec 2026 14:46:30 GMT</pubDate>
+      <description>IT之家 12 月 25 日消息，Perplexity 面向付费用户推出假期限时赠送活动，为其编程智能体提供 10 万点额外额度，价值约 1,000 美元 （IT之家注：现汇率约合 6,689 元人民币） 。 这部分额度独立于用户常规套餐额度之外，不会占用原有套餐权益，并将于 2027 年 1 月 2 日到期。 Perplexity CEO 拉温德 · 斯里…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>沐曦股份孙国梁：国产算力已跨过“可用”关口，2027 年半导体供应链将“非常紧张”</title>
+      <link>https://www.ithome.com/1/047/741.htm</link>
+      <guid isPermaLink="false">ev_1jjcm16</guid>
+      <pubDate>Fri, 25 Dec 2026 13:35:02 GMT</pubDate>
+      <description>IT之家 12 月 25 日消息，沐曦股份高级副总裁孙国梁在接受科创板日报采访时表示， 国产算力已经跨过“可用”关口 ，对于当前主流的国产优势模型，国产芯片已可承担主力推理任务。 国产芯片与模型厂商之间已不再停留在“适配跑通”，而是进入联合研发、联合优化阶段，相关工作正在互联网厂商、央国企、科研单位和行业企业中同步推进。 孙国梁判断， 2027 年半导体供应…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>DeepSeek Search API 现已支持图片搜索：以文搜图、以图搜图</title>
+      <link>https://www.ithome.com/1/047/740.htm</link>
+      <guid isPermaLink="false">ev_14svwnt</guid>
+      <pubDate>Fri, 25 Dec 2026 13:28:33 GMT</pubDate>
+      <description>IT之家 12 月 25 日消息，DeepSeek API 官方文档今日更新，Search API 现已支持图片搜索，由 DeepSeek 自研搜索引擎提供支持： 支持以文搜图与以图搜图 ，可附带文字描述辅助搜索，也可只对图片中的指定区域进行搜索。结果包含图片与文字，计费标准与文本搜索一致。 搜索 type 结果 文本搜索 text（默认） 网页 图片搜索 …</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>京东宣布上线行业首个 Computer Use 语音支付，用户开口说句话就能完成支付</title>
+      <link>https://www.ithome.com/1/047/739.htm</link>
+      <guid isPermaLink="false">ev_boer0l</guid>
+      <pubDate>Fri, 25 Dec 2026 13:20:36 GMT</pubDate>
+      <description>IT之家 12 月 25 日消息，12 月 25 日，京东宣布 PC 端（IT之家注：官方演示为 PC 网页端）上线语音支付功能， 行业首个面向 AI 操作电脑（Computer Use）场景的语音支付功能落地 。用户只需开口说句话，就能轻松完成支付。 官方表示，在 AI 协助用户选定商品并进入收银台页面、展示金额后，用户可按提示进行语音确认， 经声纹核验及…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
     <item>
       <title>智谱 ZCode 发放圣诞 GLM-5.4 大礼包：每账号 1 亿 Token，先到先得</title>
       <link>https://www.ithome.com/1/047/736.htm</link>
@@ -194,87 +275,6 @@
       <guid isPermaLink="false">ev_troe63</guid>
       <pubDate>Fri, 25 Dec 2026 05:26:26 GMT</pubDate>
       <description>IT之家 12 月 25 日消息，市场研究机构 CounterPoint Research 发布报告，对苹果新款智能家居设备 HomeView 的战略定位进行分析。 CounterPoint 认为，随着谷歌将 Gemini 深度整合至手机、笔记本电脑和智能家居设备，以及亚马逊推动 Alexa 向 Alexa+ 等高级 AI 能力演进，Siri 正面临越来越大…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>Rabbit R1 获推 OS3 系统，定位转向 AI 智能体集群“专用遥控器”</title>
-      <link>https://www.ithome.com/1/047/403.htm</link>
-      <guid isPermaLink="false">ev_pqkrfx</guid>
-      <pubDate>Fri, 25 Dec 2026 04:43:52 GMT</pubDate>
-      <description>IT之家 12 月 25 日消息，Rabbit 现已为旗下 R1 AI 设备推送全新 OS3 系统，并将此次更新称为这款此前市场反响不佳的硬件产品的“重生”。 R1 于 2024 年发布时并未达到市场预期。The Verge 当时在评测中仅给出 3/10 分，称其性能不足、产品成熟度不够。如今，随着 AI 智能体技术逐渐成熟，Rabbit 重新思考了 R1 …</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>雷神预览 CES 2027 两大类产品阵容，暗示桌面 NAS</title>
-      <link>https://www.ithome.com/1/047/402.htm</link>
-      <guid isPermaLink="false">ev_qn2ujy</guid>
-      <pubDate>Fri, 25 Dec 2026 04:43:40 GMT</pubDate>
-      <description>IT之家 12 月 25 日消息，雷神 (THUNDEROBOT) 今日预览了其 CES 2027 消费电子展产品阵容。 可以看到，在游戏电竞方面，雷神将带来游戏笔记本电脑、游戏台式整机、显示器、手柄控制器、耳机、鼠标、键盘等类别的产品。 而在人工智能板块，雷神的产品阵容则包括桌面多卡工作站、移动工作站、（四盘位）桌面 NAS、迷你工作站、迷你主机等新品。值…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>AI 重构增长，老板请回答！20余位重磅嘉宾给出答案 | 2027节点增长大会</title>
-      <link>https://www.tmtpost.com/8249428.html</link>
-      <guid isPermaLink="false">ev_1ki080w</guid>
-      <pubDate>Fri, 25 Dec 2026 04:12:15 GMT</pubDate>
-      <description>大会围绕“周期之问”“价值主张”“产业扎根”“未来趋势”“创业真相”五大篇章展开，层层递进，从穿越周期需要什么底层能力，到AI叠加全球化如何成就品牌高度，再到AI商业价值如何兑现、资本押注AI到底在投什么，直至年轻创业者如何落地、如何搭建体系，层层递进。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划</title>
-      <link>https://www.qbitai.com/2026/12/519396.html</link>
-      <guid isPermaLink="false">ev_1sof0fi</guid>
-      <pubDate>Fri, 25 Dec 2026 03:44:33 GMT</pubDate>
-      <description>范式智能团队发布并开源端侧机器人规划模型 Phai-E1</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>明知故犯？曝多名员工私下承认 Meta 训练 AI 方式会损害内容提供方利益</title>
-      <link>https://www.ithome.com/1/047/376.htm</link>
-      <guid isPermaLink="false">ev_p2nu7g</guid>
-      <pubDate>Fri, 25 Dec 2026 03:40:04 GMT</pubDate>
-      <description>IT之家 12 月 25 日消息，当地时间 24 日，据外媒 The Verge 报道，《Entrepreneur》杂志起诉 Meta 侵犯版权一案，又披露了不利于 Meta 的内部材料。一份未删节的法庭文件曝光了 多名 Meta 员工对 AI 模型训练方式的担忧 ，其中一人承认，公司从其他网站的内容中获益， 却没有与内容提供方分享收益 。 这份文件由 Ja…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别</title>
-      <link>https://www.qbitai.com/2026/12/519374.html</link>
-      <guid isPermaLink="false">ev_93e0oy</guid>
-      <pubDate>Fri, 25 Dec 2026 03:37:53 GMT</pubDate>
-      <description>方言也没问题</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>罗技回应 macOS 27.3 版 Logi Options+ 弹窗：不读取个人数据，高级功能仍需授权</title>
-      <link>https://www.ithome.com/1/047/368.htm</link>
-      <guid isPermaLink="false">ev_1vk7itn</guid>
-      <pubDate>Fri, 25 Dec 2026 03:34:07 GMT</pubDate>
-      <description>IT之家 12 月 25 日消息，罗技（Logitech）今天（12 月 25 日）更新官方支持文档，明确在苹果 macOS 27.3 系统中， 其应用 Logi Options+ 所弹出的新警告，源于苹果新增的防 AI 越权保护。 科技媒体 AppleInsider 指出，近期不少 macOS 27.3 Golden Gate 用户反馈，罗技 Logi O…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>铭凡预热 AI 6000 半高单槽算力卡：240 TOPS 算力，96GB 内存</title>
-      <link>https://www.ithome.com/1/047/337.htm</link>
-      <guid isPermaLink="false">ev_zlulzj</guid>
-      <pubDate>Fri, 25 Dec 2026 03:21:22 GMT</pubDate>
-      <description>IT之家 12 月 25 日消息，MINISFORUM（铭凡）在其 CES 2027 预热中展示了一款 PCIe AIC 形态的算力卡。 该产品型号为 &quot;AI 6000&quot;，采用半高 (HH) 单槽设计， 具备 240 TOPS 整数 AI 算力 ，配备 96GB 内存，采用单涡轮风扇散热。铭凡并未透露其芯片方案和功耗信息。 铭凡还将在 CES 2027 上展…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>顶不住AI的压力，手机厂商又打起了砍掉充电器的主意</title>
-      <link>https://www.tmtpost.com/8252655.html</link>
-      <guid isPermaLink="false">ev_377qse</guid>
-      <pubDate>Fri, 25 Dec 2026 03:17:55 GMT</pubDate>
-      <description>AI产业在疯狂做加法，手机行业却不得不开始做减法。</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
     </item>
