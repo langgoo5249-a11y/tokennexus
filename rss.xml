@@ -6,8 +6,35 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 18:40:23 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 23:26:56 GMT</lastBuildDate>
     <ttl>120</ttl>
+    <item>
+      <title>Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能</title>
+      <link>https://www.ithome.com/1/047/995.htm</link>
+      <guid isPermaLink="false">ev_6f2235</guid>
+      <pubDate>Sat, 26 Dec 2026 23:00:28 GMT</pubDate>
+      <description>IT之家 12 月 27 日消息，深度求索现已在 GitHub 发布 Deepseek Harness 0.4.0 的首个 rc 版本 rc.1，本次更新修复了大量问题，并带来一系列新功能。 IT之家附本次更新详情如下： 新增功能 新增会话全文搜索：侧边栏可搜索会话标题、正文、思考和工具调用内容，并接入模型搜索工具。 新增辅助模型配置，可在标题、翻译、时间线…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程，此前公司部分项目已有超 20% 代码为自动生成</title>
+      <link>https://www.ithome.com/1/047/993.htm</link>
+      <guid isPermaLink="false">ev_1064xfr</guid>
+      <pubDate>Sat, 26 Dec 2026 22:44:39 GMT</pubDate>
+      <description>IT之家 12 月 27 日消息，微软应用与智能体业务执行副总裁 Jeff Teper 于 12 月 24 日在 X 平台发文，确认 OneDrive 和 SharePoint 团队正在借助 AI 智能体进行软件开发，以提升服务的安全性、可靠性和运行速度，同时为桌面端、网页端和移动端带来更好的使用体验。 事实上，微软早已承认如今 Windows 系统开发工作…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>North Korean crypto hacks are reportedly powered by AI and social engineering</title>
+      <link>https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/</link>
+      <guid isPermaLink="false">ev_x5760r</guid>
+      <pubDate>Sat, 26 Dec 2026 21:30:32 GMT</pubDate>
+      <description>vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five wor…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
     <item>
       <title>Study finds AI chatbots abandon safe medical advice when users push back</title>
       <link>https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/</link>
@@ -248,33 +275,6 @@
       <guid isPermaLink="false">ev_11h5rgs</guid>
       <pubDate>Sat, 26 Dec 2026 01:58:21 GMT</pubDate>
       <description>IT之家 12 月 26 日消息，第三方开发者 noasden 宣布为《GTA 6》的非官方 PC 移植版本 VODKA 加入了路径追踪（Path Tracing）技术，为部分场景带来了相当明显的画面提升。 据介绍，noasden 借助 ReSTIR、路径引导（Path Guiding）、光照缓存（Light Cache）以及 NVIDIA DLSS 光线重…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>Claude被发现偷删训练数据！A社也承认了</title>
-      <link>https://www.qbitai.com/2026/12/519593.html</link>
-      <guid isPermaLink="false">ev_o1jvnp</guid>
-      <pubDate>Sat, 26 Dec 2026 01:57:19 GMT</pubDate>
-      <description>Claude此前就被质疑故意搞砸AI研究</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>GPT-6.3 Astra视频压缩算法，被逆向了！</title>
-      <link>https://www.qbitai.com/2026/12/519541.html</link>
-      <guid isPermaLink="false">ev_1j6x4fc</guid>
-      <pubDate>Sat, 26 Dec 2026 01:53:26 GMT</pubDate>
-      <description>6.3 Astra薅羊毛，薅了个寂寞</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>微软预告 PowerPoint 下月解锁 AI 新功能，PPT 秒变带解说的视频</title>
-      <link>https://www.ithome.com/1/047/798.htm</link>
-      <guid isPermaLink="false">ev_1hfix8g</guid>
-      <pubDate>Sat, 26 Dec 2026 01:45:35 GMT</pubDate>
-      <description>IT之家 12 月 26 日消息，科技媒体 NeoWin 今天（12 月 26 日）发布博文，报道称微软正酝酿升级 PowerPoint 的 AI 体验，通过 Copilot 和 Clipchamp 辅助， 把现有幻灯片转换为带旁白的视频。 根据微软 Microsoft 365 管理中心的 MC1605705 号公告，该功能将直接内置于 Windows 和 …</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
     </item>
