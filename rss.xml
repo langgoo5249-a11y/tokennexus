@@ -6,8 +6,80 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 04:59:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:37:10 GMT</lastBuildDate>
     <ttl>120</ttl>
+    <item>
+      <title>长城全新坦克 300 首次 OTA 开启推送：新增苹果 CarPlay、数字钥匙等</title>
+      <link>https://www.ithome.com/1/047/968.htm</link>
+      <guid isPermaLink="false">ev_1cdji0x</guid>
+      <pubDate>Sat, 26 Dec 2026 11:39:24 GMT</pubDate>
+      <description>IT之家 12 月 26 日消息，长城全新坦克 300 今日面向国内车主开启首次 OTA 推送，本次升级围绕 AI 座舱、苹果生态互联、电池管理与车机交互展开，Master Agent 智慧语音大模型正式上车。 IT之家从官方海报获悉，Master Agent 智慧语音大模型带来三项能力升级： 复杂出行智能规划 ：支持模糊地名识别、多途经点串联导航，行程可随…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>谷歌联手通用汽车打造新一代 OnStar 助手：基于 Gemini，首发 2027 款凯迪拉克 LYRIQ</title>
+      <link>https://www.ithome.com/1/047/967.htm</link>
+      <guid isPermaLink="false">ev_w8ro60</guid>
+      <pubDate>Sat, 26 Dec 2026 11:25:11 GMT</pubDate>
+      <description>IT之家 12 月 26 日消息，据谷歌 Google Cloud 官方博客与通用汽车新闻室 12 月 22 日发布的信息，Google Cloud 与通用汽车合作打造新一代车载 OnStar AI Assistant（安吉星 AI 助手）， 基于 Gemini 前沿模型 ，首发搭载于 2027 款凯迪拉克 LYRIQ。 官方介绍称，OnStar AI As…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源</title>
+      <link>https://www.ithome.com/1/047/928.htm</link>
+      <guid isPermaLink="false">ev_tf7k6l</guid>
+      <pubDate>Sat, 26 Dec 2026 09:02:29 GMT</pubDate>
+      <description>IT之家 12 月 26 日消息，近日，围绕美国人工智能公司 Anthropic 旗下 Claude 的数据获取和模型使用政策，中国科技行业出现一波限制措施。 中国播客基础设施平台声湃（WavPub）、蚂蚁集团旗下 AI 团队 inclusionAI，以及国内 AI 企业原点星辉（StartLux）先后采取行动，分别从内容访问、开源模型授权等方面限制 Ant…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>2026 年日本网络攻击受害事件达 1285 起，同比翻倍</title>
+      <link>https://www.ithome.com/1/047/926.htm</link>
+      <guid isPermaLink="false">ev_1mvoaeb</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:24 GMT</pubDate>
+      <description>IT之家 12 月 26 日消息，据共同社报道，信息安全公司趋势科技（Trend Micro）表示，截至 15 日，日本国内企业和地方政府公布的 2026 年网络攻击受害事件为 1285 起 ，达到上年的两倍以上（2024 年 645 起，2025 年 594 起）。 该公司负责人分析称：“滥用人工智能（AI）的现象已十分广泛，导致攻击速度加快且数量急剧增加…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>AI圈发起“反Anthropic”运动，中国公司也下场了</title>
+      <link>https://www.tmtpost.com/8253935.html</link>
+      <guid isPermaLink="false">ev_21j244</guid>
+      <pubDate>Sat, 26 Dec 2026 08:17:30 GMT</pubDate>
+      <description>StartLux（原点星辉）成为国内首家明确表态“去Anthropic”的AI公司。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考</title>
+      <link>https://www.qbitai.com/2026/12/519664.html</link>
+      <guid isPermaLink="false">ev_oqkaqc</guid>
+      <pubDate>Sat, 26 Dec 2026 06:31:51 GMT</pubDate>
+      <description>从精准归因到能力演进</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡</title>
+      <link>https://www.qbitai.com/2026/12/519644.html</link>
+      <guid isPermaLink="false">ev_1a70nva</guid>
+      <pubDate>Sat, 26 Dec 2026 06:25:13 GMT</pubDate>
+      <description>探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>千次才5元！DeepSeek开放图片搜索API</title>
+      <link>https://www.qbitai.com/2026/12/519626.html</link>
+      <guid isPermaLink="false">ev_1ovaco2</guid>
+      <pubDate>Sat, 26 Dec 2026 06:14:29 GMT</pubDate>
+      <description>支持以文搜图、以图搜图及局部区域搜索。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
     <item>
       <title>AI 生成的租房广告横行，纽约市长马姆达尼誓言严厉打击“租房骗局”</title>
       <link>https://www.ithome.com/1/047/824.htm</link>
@@ -203,78 +275,6 @@
       <guid isPermaLink="false">ev_no0re9</guid>
       <pubDate>Fri, 25 Dec 2026 23:24:27 GMT</pubDate>
       <description>IT之家 12 月 26 日消息，OpenAI 核心产品与平台负责人 Tibo 蒂博 · 索蒂奥（Thibault Sottiaux）今天（12 月 26 日）在 X 平台发布推文， 表示将于明日完成第二次额度重制。 IT之家附上相关截图如下： 索蒂奥表示已于太平洋时间 12 月 25 日下午 1 点（北京时间 26 日凌晨 5 点）完成额度重置，并宣布将于…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型</title>
-      <link>https://www.ithome.com/1/047/767.htm</link>
-      <guid isPermaLink="false">ev_a0edgq</guid>
-      <pubDate>Fri, 25 Dec 2026 22:59:49 GMT</pubDate>
-      <description>IT之家 12 月 26 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（12 月 26 日）在 X 平台发布推文，表示 SpaceX 如今只需约 20 天， 就能在 22 万块 GB300 上训练出 3.6T 参数的循环模型。 IT之家昨日报道，马斯克宣布调整 Grok 4.8 模型发布计划，采用拥有 1.8 万亿参数的循环模型（Looped …</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>Steve Jurvetson Says AI Is “More Like Parenting Than Programming”</title>
-      <link>https://www.tmtpost.com/8253796.html</link>
-      <guid isPermaLink="false">ev_z7sip3</guid>
-      <pubDate>Fri, 25 Dec 2026 16:13:05 GMT</pubDate>
-      <description>&quot;We look for companies that history books will be written about, like a Tesla or a SpaceX,&quot; said Steve Jurvetson, a prominent venture capitalist who invested in Tesla and SpaceX in…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>Inference Cooperative is AI under users' control</title>
-      <link>https://docs.inference.coop/</link>
-      <guid isPermaLink="false">ev_1auvgvk</guid>
-      <pubDate>Fri, 25 Dec 2026 15:49:54 GMT</pubDate>
-      <description>Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 168 # Comments: 65</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?</title>
-      <link>https://news.ycombinator.com/item?id=51050528</link>
-      <guid isPermaLink="false">ev_xamwe</guid>
-      <pubDate>Fri, 25 Dec 2026 15:34:21 GMT</pubDate>
-      <description>Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excl…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米</title>
-      <link>https://www.ithome.com/1/047/762.htm</link>
-      <guid isPermaLink="false">ev_dxhswd</guid>
-      <pubDate>Fri, 25 Dec 2026 15:25:32 GMT</pubDate>
-      <description>IT之家 12 月 25 日消息，据路透社 11 月 25 日报道，日本千叶县印西市一座正在建设的数据中心引发周边居民反对。 由于项目建筑高度约 52 米，距离附近住宅楼仅约 11 米，居民担心其影响居住环境，并已对项目审批机构 Japan ERI 提起诉讼，要求将其归类为工厂而非办公建筑（工厂不能在住宅区域内建设）。 印西市因数据中心高度集中，被称为日本的…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>The Grug Brained AI-Developer: An LLM Appendix (2025)</title>
-      <link>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</link>
-      <guid isPermaLink="false">ev_h4xcfz</guid>
-      <pubDate>Fri, 25 Dec 2026 14:59:14 GMT</pubDate>
-      <description>Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 61 # Comments: 12</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期</title>
-      <link>https://www.ithome.com/1/047/753.htm</link>
-      <guid isPermaLink="false">ev_ay1ps9</guid>
-      <pubDate>Fri, 25 Dec 2026 14:46:30 GMT</pubDate>
-      <description>IT之家 12 月 25 日消息，Perplexity 面向付费用户推出假期限时赠送活动，为其编程智能体提供 10 万点额外额度，价值约 1,000 美元 （IT之家注：现汇率约合 6,689 元人民币） 。 这部分额度独立于用户常规套餐额度之外，不会占用原有套餐权益，并将于 2027 年 1 月 2 日到期。 Perplexity CEO 拉温德 · 斯里…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>沐曦股份孙国梁：国产算力已跨过“可用”关口，2027 年半导体供应链将“非常紧张”</title>
-      <link>https://www.ithome.com/1/047/741.htm</link>
-      <guid isPermaLink="false">ev_1jjcm16</guid>
-      <pubDate>Fri, 25 Dec 2026 13:35:02 GMT</pubDate>
-      <description>IT之家 12 月 25 日消息，沐曦股份高级副总裁孙国梁在接受科创板日报采访时表示， 国产算力已经跨过“可用”关口 ，对于当前主流的国产优势模型，国产芯片已可承担主力推理任务。 国产芯片与模型厂商之间已不再停留在“适配跑通”，而是进入联合研发、联合优化阶段，相关工作正在互联网厂商、央国企、科研单位和行业企业中同步推进。 孙国梁判断， 2027 年半导体供应…</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
     </item>
