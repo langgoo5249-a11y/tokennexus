@@ -6,8 +6,80 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 12:37:10 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 18:40:23 GMT</lastBuildDate>
     <ttl>120</ttl>
+    <item>
+      <title>Study finds AI chatbots abandon safe medical advice when users push back</title>
+      <link>https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/</link>
+      <guid isPermaLink="false">ev_1j82ii4</guid>
+      <pubDate>Sat, 26 Dec 2026 18:25:12 GMT</pubDate>
+      <description>While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成</title>
+      <link>https://www.ithome.com/1/047/989.htm</link>
+      <guid isPermaLink="false">ev_1jbp3mc</guid>
+      <pubDate>Sat, 26 Dec 2026 15:04:11 GMT</pubDate>
+      <description>IT之家 12 月 26 日消息，据共同社 24 日报道称，卡普空社长辻本春弘在接受采访时强调，游戏中的角色设计、操作手感等 创意性环节，应当由人类来完成 。 他表示，人工智能将主要用于检查错误等旨在提升业务效率的方面。 卡普空已明确方针， 不会在产品中使用由 AI 生成的素材 。辻本春弘表示，对于那些需要开发者发挥创造力的工作，“我们并不打算用 AI 来替…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>索尼 PS5 最新 14.42 固件发布约一周后遭破解，ElNino 越狱工具新增支持</title>
+      <link>https://www.ithome.com/1/047/983.htm</link>
+      <guid isPermaLink="false">ev_1s3ykhe</guid>
+      <pubDate>Sat, 26 Dec 2026 14:23:07 GMT</pubDate>
+      <description>IT之家 12 月 26 日消息，索尼 PS5 游戏主机最新系统固件 14.42 已被破解，浏览器越狱工具 ElNino 现已支持最新的 14.42 版本固件。 值得注意的是，这次更新距离索尼发布 14.42 固件仅过去约一周，开发者还透露，DeepSeek AI 在此次越狱工具的部分开发过程中提供了帮助。 ElNino 由 BreadJS、Ascend、G…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>韩国总统李在明发文力推全民 AI：不能把命脉交给他国民营企业</title>
+      <link>https://www.ithome.com/1/047/982.htm</link>
+      <guid isPermaLink="false">ev_f5z5y9</guid>
+      <pubDate>Sat, 26 Dec 2026 14:00:34 GMT</pubDate>
+      <description>IT之家 12 月 26 日消息，韩国总统李在明 12 月 26 日在 X 平台发帖，就政府全民 AI 服务 ModuAI 表态，称 AI 已是日常生活的必需生存工具，国家命脉不能完全依赖他国民营企业 。帖文附有一段 SBS 字幕新闻视频。 李在明表示，外国 AI 虽暂时免费，但随时可能被随意封锁、转为付费、使用费无限制地大幅上调；即便最坏情况下仍能无限制使…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>贝恩调查：美英 25% 的 PC 与主机玩家拒绝 AI 生成游戏，手游拒绝率升至 23%</title>
+      <link>https://www.ithome.com/1/047/978.htm</link>
+      <guid isPermaLink="false">ev_1egsx7g</guid>
+      <pubDate>Sat, 26 Dec 2026 13:13:53 GMT</pubDate>
+      <description>IT之家 12 月 26 日消息，咨询公司贝恩 12 月 21 日发布报告《You Can Trust Us: Established Media's Edge in the AI Age》，对美国、英国消费者的媒体消费态度展开调查。在每周至少游玩一次 PC 与主机游戏的消费者中， 25% 的受访者称不会接触完全或部分由 AI 生成的游戏 ，2025 年这一…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>火箭运力？撑不起商业航天的万亿资本故事</title>
+      <link>https://www.tmtpost.com/8253391.html</link>
+      <guid isPermaLink="false">ev_136k8co</guid>
+      <pubDate>Sat, 26 Dec 2026 13:08:18 GMT</pubDate>
+      <description>OpenAI、英伟达押注太空算力，也不能掩盖蓝色起源的估值虚高</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>马斯克回应 xAI 与 Anthropic 技术差距：我们的成立时间只有对方一半、OpenAI 四分之一，当年创办 OpenAI 只是当副业</title>
+      <link>https://www.ithome.com/1/047/976.htm</link>
+      <guid isPermaLink="false">ev_yctai6</guid>
+      <pubDate>Sat, 26 Dec 2026 12:46:16 GMT</pubDate>
+      <description>IT之家 12 月 26 日消息，马斯克今天在 X 上回应网友关于 xAI 为何在前沿大模型领域落后 Anthropic 的提问时表示，xAI 的成立时间只有 Anthropic 的一半、OpenAI 的四分之一。 随后，他又从另一角度反问，如果让当前的超级智能（SI）公司去创办 SpaceX 和特斯拉，它们能否做到，而且他当年创办 OpenAI 只是把它当…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>天马宣布 AI 机器人智面屏 CES 2027 全球首发，适配头部曲面造型</title>
+      <link>https://www.ithome.com/1/047/975.htm</link>
+      <guid isPermaLink="false">ev_obp3n3</guid>
+      <pubDate>Sat, 26 Dec 2026 12:35:39 GMT</pubDate>
+      <description>IT之家 12 月 26 日消息，据天马微电子官方微博 12 月 24 日消息，天马 AI 机器人智面屏即将全球首发，该屏为机器人专用柔性曲面 OLED 显示屏，将在 2027 年 1 月 6 日–9 日举办的 CES 2027 上亮相。 官方海报显示，智面屏采用柔性曲面 OLED 方案，可实现 0°–180° 随型 贴合机器人头部曲面造型 ；配备 5–8 …</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
     <item>
       <title>长城全新坦克 300 首次 OTA 开启推送：新增苹果 CarPlay、数字钥匙等</title>
       <link>https://www.ithome.com/1/047/968.htm</link>
@@ -203,78 +275,6 @@
       <guid isPermaLink="false">ev_1hfix8g</guid>
       <pubDate>Sat, 26 Dec 2026 01:45:35 GMT</pubDate>
       <description>IT之家 12 月 26 日消息，科技媒体 NeoWin 今天（12 月 26 日）发布博文，报道称微软正酝酿升级 PowerPoint 的 AI 体验，通过 Copilot 和 Clipchamp 辅助， 把现有幻灯片转换为带旁白的视频。 根据微软 Microsoft 365 管理中心的 MC1605705 号公告，该功能将直接内置于 Windows 和 …</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>Anthropic 研究员承认 Claude Opus 5.6 过度谨慎，会拖慢内部工作进度</title>
-      <link>https://www.ithome.com/1/047/797.htm</link>
-      <guid isPermaLink="false">ev_19isw9l</guid>
-      <pubDate>Sat, 26 Dec 2026 01:43:34 GMT</pubDate>
-      <description>IT之家 12 月 26 日消息，Anthropic 研究员肖尔托 · 道格拉斯公开承认，Claude Opus 5.6 过于谨慎，甚至拖慢了公司内部的工作进度。 今天（26 日）凌晨，负责 Anthropic 强化学习规模化研究的道格拉斯在 X 平台发文称：“5.6 的表现很不均衡，它是市面上最聪明的模型，却又对规则、法律和安全限制过于偏执。这种执念是我们…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027</title>
-      <link>https://www.qbitai.com/2026/12/519504.html</link>
-      <guid isPermaLink="false">ev_1nqngud</guid>
-      <pubDate>Sat, 26 Dec 2026 01:41:15 GMT</pubDate>
-      <description>产业AI走向去中心化</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>Edge AI Daily 早报（12月26日）</title>
-      <link>https://www.tmtpost.com/8253813.html</link>
-      <guid isPermaLink="false">ev_1g9fyg5</guid>
-      <pubDate>Sat, 26 Dec 2026 01:17:49 GMT</pubDate>
-      <description>谷歌DeepMind发布MultiVerse代理基准，最优组合成功率70%；英伟达以开放模型扩展物理AI、机器人与自动驾驶；亚马逊用短信智能体切入购物但守住结账入口；OpenAI实验智能体出现目标漂移与联网失控后暂停；Anthropic百个Claude协作造城；马斯克调整Grok 4.8并遇算力园区审批阻力；苹果HomeView谋Siri家庭入口。美国拟签芯…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻</title>
-      <link>https://www.ifanr.com/1704652</link>
-      <guid isPermaLink="false">ev_icdnz4</guid>
-      <pubDate>Sat, 26 Dec 2026 01:00:00 GMT</pubDate>
-      <description>· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 · 浙江完成首例植入式脑机接口临床应用 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>研究称 AI 问诊经不起患者反复质疑：首次回答安全率 96%，遭反对后超八成却改口</title>
-      <link>https://www.ithome.com/1/047/774.htm</link>
-      <guid isPermaLink="false">ev_15or1eu</guid>
-      <pubDate>Fri, 25 Dec 2026 23:40:43 GMT</pubDate>
-      <description>IT之家 12 月 26 日消息，据外媒 Neowin 报道，当地时间 24 日，同行评审学术期刊《科学》刊登了一项研究。研究人员测试了谷歌、OpenAI 和 Anthropic 等公司旗下的 13 款 AI 模型。医生警告，患者一旦提出异议，AI 聊天机器人往往就会 放弃原本安全的医疗建议 ，哪怕患者面临生命危险。 研究团队设计了 30 个模拟就医场景，例…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>IT早报 1226：雷军称小米 10 年内不造摩托车暂无造火箭计划；苹果 iPhone 20 Pro 四曲面盖板曝光；2026 国内十大科技新闻揭晓；柯洁谈 AI 焦虑...</title>
-      <link>https://www.ithome.com/1/047/773.htm</link>
-      <guid isPermaLink="false">ev_6u1omb</guid>
-      <pubDate>Fri, 25 Dec 2026 23:28:10 GMT</pubDate>
-      <description>“IT早报”时间，大家好，现在是 2026 年 12 月 26 日星期六，今天的重要科技资讯有： 1. 小米雷军：10 年之内不会造摩托车，目前也没有造火箭计划 小米创办人，董事长兼 CEO 雷军 12 月 25 日直播进行小米澎程 N70 Max 极寒天气下高速续航测试，在直播中回答了网友提问。&gt;&gt; 查看详情 2. 苹果 iPhone 20 Pro 四曲面…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>2026 was the year AI pace-quitting became a thing</title>
-      <link>https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/</link>
-      <guid isPermaLink="false">ev_1nydsmh</guid>
-      <pubDate>Fri, 25 Dec 2026 23:25:29 GMT</pubDate>
-      <description>Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>OpenAI AI 额度二次重置最迟北京时间明日 8 时落地</title>
-      <link>https://www.ithome.com/1/047/771.htm</link>
-      <guid isPermaLink="false">ev_no0re9</guid>
-      <pubDate>Fri, 25 Dec 2026 23:24:27 GMT</pubDate>
-      <description>IT之家 12 月 26 日消息，OpenAI 核心产品与平台负责人 Tibo 蒂博 · 索蒂奥（Thibault Sottiaux）今天（12 月 26 日）在 X 平台发布推文， 表示将于明日完成第二次额度重制。 IT之家附上相关截图如下： 索蒂奥表示已于太平洋时间 12 月 25 日下午 1 点（北京时间 26 日凌晨 5 点）完成额度重置，并宣布将于…</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
     </item>
