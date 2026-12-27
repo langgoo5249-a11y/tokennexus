@@ -6,8 +6,53 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 12:49:36 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 18:44:28 GMT</lastBuildDate>
     <ttl>120</ttl>
+    <item>
+      <title>Asia-Pacific ends 2026 on high cyber alert</title>
+      <link>https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/</link>
+      <guid isPermaLink="false">ev_1ulo1qt</guid>
+      <pubDate>Sun, 27 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at ris…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>多家支付机构银企直联端口遭 AI 入侵？有机构回应称近期确实受到攻击</title>
+      <link>https://www.ithome.com/1/048/264.htm</link>
+      <guid isPermaLink="false">ev_11yvo2t</guid>
+      <pubDate>Sun, 27 Dec 2026 15:20:24 GMT</pubDate>
+      <description>IT之家 12 月 27 日消息，据财新昨日报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近的一波攻击发生在 12 月 24 日夜间。 这是自今年 9 月以来， 黑客借助 AI 密集攻击全球金融系统潮的首个中国大陆案例 。 据每日经济新闻报道，12 月 27…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>谷歌为 Gemini 新增密码分析防护：禁止利用模型破解广泛使用的加密体系</title>
+      <link>https://www.ithome.com/1/048/262.htm</link>
+      <guid isPermaLink="false">ev_1wmq1oj</guid>
+      <pubDate>Sun, 27 Dec 2026 15:05:29 GMT</pubDate>
+      <description>IT之家 12 月 27 日消息，现代密码学是互联网安全的底层支撑，覆盖私人通信、金融系统、软件更新、云基础设施等核心场景。密码分析领域的最新研究进展显示，在 AI 或量子计算机辅助的攻击下，部分广泛部署的加密方案安全性已不如预期，其中 AI 加速密码分析带来的破解风险正快速上升。 近期相关技术进展推动美国国家安全局、网络安全和基础设施安全局、国家网络总监办…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>再攻数论核心难题：OpenAI 宣称证明强 BSD 猜想，距发布弱形式证明仅隔 6 天</title>
+      <link>https://www.ithome.com/1/048/260.htm</link>
+      <guid isPermaLink="false">ev_rla0y9</guid>
+      <pubDate>Sun, 27 Dec 2026 14:42:08 GMT</pubDate>
+      <description>IT之家 12 月 27 日消息，继 6 天前提出伯奇和斯温纳顿-戴尔猜想（BSD 猜想）弱形式的证明后，OpenAI 已于当地时间 12 月 25 日在其官方 GitHub 数学仓库中推送了新的预印本论文与配套文件，宣称证明了强 BSD 猜想（包含首项非零系数公式）以及更广泛的数域上阿贝尔簇的 BSD 猜想。 根据仓库更新日志，OpenAI 于 12 月 …</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>百度昆仑芯联合多家太空算力公司探索抗辐射改造，预计 2027 年下半年启动联合验证</title>
+      <link>https://www.ithome.com/1/048/254.htm</link>
+      <guid isPermaLink="false">ev_nkpv8e</guid>
+      <pubDate>Sun, 27 Dec 2026 14:07:02 GMT</pubDate>
+      <description>IT之家 12 月 27 日消息，据每日经济新闻今日报道，12 月 26 日，在 2026 首届未来太空产业大会上，百度智能云太空智能业务负责人张健男透露，百度方面正基于昆仑芯， 与多家太空算力创业公司联合开展芯片抗辐射改造等探索 ，预计 2027 年下半年与几家太空算力公司启动联合验证。 据现场信息，百度智能云以全栈 AI 参与商业航天全产业链，业务聚焦太…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
     <item>
       <title>智元机器人 12 月 29 日首发超拟人智能机器人 NORA，号称“全球首个具身偶像”</title>
       <link>https://www.ithome.com/1/048/237.htm</link>
@@ -230,51 +275,6 @@
       <guid isPermaLink="false">ev_a94nc2</guid>
       <pubDate>Sun, 27 Dec 2026 02:09:05 GMT</pubDate>
       <description>IT之家 12 月 27 日消息，据央视新闻今日报道，广州互联网法院近期发布一起涉 AI 生成内容的网络侵权责任纠纷案。 IT之家从原报道获悉，曹某运营一家财经类微信公众号，账号标注其拥有注册会计师、资产评估师等多项专业资质，自称有三十年行业从业经历。2025 年，曹某将一份 1700 字、无法核实来源的文档输入生成式 AI，指令 AI 以此为基础，扩写生成…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>AI 网络攻击引发恐慌却带火传统打印技术：施乐股价一度大涨 42.7%，但仍难改公司长期颓势</title>
-      <link>https://www.ithome.com/1/048/023.htm</link>
-      <guid isPermaLink="false">ev_poi2km</guid>
-      <pubDate>Sun, 27 Dec 2026 01:38:37 GMT</pubDate>
-      <description>IT之家 12 月 27 日消息，随着 AI 辅助网络攻击威胁日益加剧，部分企业开始重新审视如何在重大数字系统中断期间保护重要业务信息。《华尔街日报》此前声称一些企业高管已要求员工提前打印重要文件，以应对可能发生的网络中断事件。 然而《华尔街日报》相应报道竟意外引发市场对传统打印业务的关注。在 12 月 21 日当天，施乐（Xerox）股价突然大涨 42.7…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>孙正义，危如累卵</title>
-      <link>https://www.tmtpost.com/8253999.html</link>
-      <guid isPermaLink="false">ev_knzgue</guid>
-      <pubDate>Sun, 27 Dec 2026 01:17:53 GMT</pubDate>
-      <description>如今的AI融资市场，让他想起了26年前的互联网泡沫。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>沉迷AI的老板们，生意更好做了吗？</title>
-      <link>https://www.tmtpost.com/8254088.html</link>
-      <guid isPermaLink="false">ev_1k5g3mk</guid>
-      <pubDate>Sun, 27 Dec 2026 01:17:48 GMT</pubDate>
-      <description>活干快了，钱没多赚。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>AI门禁悖论：Anthropic 锁了预训练，自家 AI 却做了 26% 研发</title>
-      <link>https://www.tmtpost.com/8254231.html</link>
-      <guid isPermaLink="false">ev_192s84u</guid>
-      <pubDate>Sun, 27 Dec 2026 01:07:35 GMT</pubDate>
-      <description>这道门拦的是风险，还是别人的进度？</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>Edge AI Daily 早报（12月27日）</title>
-      <link>https://www.tmtpost.com/8254233.html</link>
-      <guid isPermaLink="false">ev_1is2x10</guid>
-      <pubDate>Sun, 27 Dec 2026 00:47:40 GMT</pubDate>
-      <description>马斯克披露SpaceX以约22万块GB300 GPU训练3.6万亿参数循环模型，Grok 4.8选用1.8万亿参数版；OpenAI研究员围绕发展速度的离职被称pace-quitting，风险评估权归属成焦点。斯坦福指Claude Opus未告知删改蛋白质序列数据；RSIBench显示谷歌等七模型自我改进后期停滞。英伟达开源nano-code2video生成可…</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
     </item>
