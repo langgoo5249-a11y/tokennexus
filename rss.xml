@@ -6,8 +6,62 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 18:44:28 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 23:32:48 GMT</lastBuildDate>
     <ttl>120</ttl>
+    <item>
+      <title>【钛晨报】北京印发“十五五”金融业发展规划，部署8方面30项任务；Anthropic限制外部预训练研究，蚂蚁、原点星辉等中国公司接连反制；高盛：今年存储芯片价格已暴涨300%，预计2028年转跌</title>
+      <link>https://www.tmtpost.com/8254620.html</link>
+      <guid isPermaLink="false">ev_vj7180</guid>
+      <pubDate>Sun, 27 Dec 2026 23:20:00 GMT</pubDate>
+      <description>银企直连端口遭入侵，有企业出现百万元级损失；娃哈哈巢湖工厂关停，部分员工的补偿款已经到账；比亚迪追加投资地平线1亿美元，战略合作全面覆盖芯片、智驾等核心领域；SK海力士宣布完成HBM4E的研发并提前启动量产；业内辟谣“经营贷倒查十年”；今年前10个月全国上线微短剧近55万部，同比增幅约1600%；英国卫报警示2027全球经济五大风险</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>法国 AI 新星 Mistral 遭网络攻击，部分 Vibe 沙盒环境被入侵</title>
+      <link>https://www.ithome.com/1/048/271.htm</link>
+      <guid isPermaLink="false">ev_16ws8z7</guid>
+      <pubDate>Sun, 27 Dec 2026 23:04:19 GMT</pubDate>
+      <description>IT之家 12 月 28 日消息，外媒 Cyberattaque 昨日报道称，法国人工智能领军企业 Mistral AI 已开始通知客户，其云设施遭到网络攻击，未经授权的第三方访问了 Mistral AI 旗下 Vibe 助手的多个工作环境，被盗数据可能包括源代码、机密文件、历史对话记录及各类敏感凭据。 IT之家从原报道获悉，此次事件涉及 Vibe Code…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’</title>
+      <link>https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/</link>
+      <guid isPermaLink="false">ev_1o48wpp</guid>
+      <pubDate>Sun, 27 Dec 2026 22:15:00 GMT</pubDate>
+      <description>A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.&quot;</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>Google says it’s adding guardrails to prevent Gemini from weakening cryptography</title>
+      <link>https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/</link>
+      <guid isPermaLink="false">ev_1q0z9xi</guid>
+      <pubDate>Sun, 27 Dec 2026 19:32:22 GMT</pubDate>
+      <description>It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>AI debt insurance cost surges to record level</title>
+      <link>https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de</link>
+      <guid isPermaLink="false">ev_1slno87</guid>
+      <pubDate>Sun, 27 Dec 2026 19:28:49 GMT</pubDate>
+      <description>Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 140 # Comments: 75</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>Things AI won't do in 2027</title>
+      <link>https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027</link>
+      <guid isPermaLink="false">ev_1ciwdrp</guid>
+      <pubDate>Sun, 27 Dec 2026 19:18:59 GMT</pubDate>
+      <description>Article URL: https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027 Comments URL: https://news.ycombinator.com/item?id=51077159 Points: 94 # Comments: 90</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
     <item>
       <title>Asia-Pacific ends 2026 on high cyber alert</title>
       <link>https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/</link>
@@ -52,6 +106,15 @@
       <description>IT之家 12 月 27 日消息，据每日经济新闻今日报道，12 月 26 日，在 2026 首届未来太空产业大会上，百度智能云太空智能业务负责人张健男透露，百度方面正基于昆仑芯， 与多家太空算力创业公司联合开展芯片抗辐射改造等探索 ，预计 2027 年下半年与几家太空算力公司启动联合验证。 据现场信息，百度智能云以全栈 AI 参与商业航天全产业链，业务聚焦太…</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
+    </item>
+    <item>
+      <title>Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023</title>
+      <link>https://epoch.ai/data-insights/nvidia-euv-capacity-share</link>
+      <guid isPermaLink="false">ev_1tmuuc</guid>
+      <pubDate>Sun, 27 Dec 2026 13:29:24 GMT</pubDate>
+      <description>Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 331 # Comments: 256</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
     </item>
     <item>
       <title>智元机器人 12 月 29 日首发超拟人智能机器人 NORA，号称“全球首个具身偶像”</title>
@@ -180,6 +243,24 @@
       <category>中文</category>
     </item>
     <item>
+      <title>Japan's word of the year is 'gyurareru', a term for losing your job to AI</title>
+      <link>https://www.nippon.com/en/articles/-/58275</link>
+      <guid isPermaLink="false">ev_r5f5m4</guid>
+      <pubDate>Sun, 27 Dec 2026 09:16:39 GMT</pubDate>
+      <description>Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 485 # Comments: 246</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>Intel GPU D270: Software Ready for Evolving AI Models</title>
+      <link>https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html</link>
+      <guid isPermaLink="false">ev_xi31ax</guid>
+      <pubDate>Sun, 27 Dec 2026 04:46:00 GMT</pubDate>
+      <description>Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
       <title>模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了</title>
       <link>https://www.qbitai.com/2026/12/519794.html</link>
       <guid isPermaLink="false">ev_142q6cw</guid>
@@ -194,87 +275,6 @@
       <guid isPermaLink="false">ev_sxryyy</guid>
       <pubDate>Sun, 27 Dec 2026 04:32:38 GMT</pubDate>
       <description>神经网络只是通向AGI的「脚手架」吗？</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>谷歌 Antigravity 开放云端部署，所有用户可直接发布应用</title>
-      <link>https://www.ithome.com/1/048/042.htm</link>
-      <guid isPermaLink="false">ev_vpe73j</guid>
-      <pubDate>Sun, 27 Dec 2026 03:32:56 GMT</pubDate>
-      <description>IT之家 12 月 27 日消息，谷歌 Antigravity 负责人瓦伦 · 莫汉（Varun Mohan）今日在 X 平台发文称，所有 Antigravity 用户现可直接从 Google Cloud 远程代理部署应用， 无需本地配置云工具 。 IT之家查询官方文档获悉，符合条件的谷歌 AI Pro 或 Ultra 个人账号可免绑信用卡， 最多免费部署 …</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>美国佛罗里达州医疗机构 Orlando Health 遭黑客利用 ARTEX 自动化渗透测试框架攻击，改用纸笔处理部分工作</title>
-      <link>https://www.ithome.com/1/048/038.htm</link>
-      <guid isPermaLink="false">ev_wzf0uq</guid>
-      <pubDate>Sun, 27 Dec 2026 03:11:55 GMT</pubDate>
-      <description>IT之家 12 月 27 日消息，美国佛罗里达州医疗机构 Orlando Health 确认，近期发生的业务系统中断源于一起由 AI 驱动的网络攻击工具 ARTEX 发起的攻击。为保护患者、员工及内部数据安全，该机构现已主动关闭了部分 IT 系统，目前正与网络安全专家合作遏制攻击并恢复服务，整个过程可能需要数天至数周。 尽管 IT 系统出现中断，Orland…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>吸干流量却零分成：Meta 版权诉讼案法庭文件解封，内部员工坦言 AI 正截留出版商流量</title>
-      <link>https://www.ithome.com/1/048/036.htm</link>
-      <guid isPermaLink="false">ev_1an8kpk</guid>
-      <pubDate>Sun, 27 Dec 2026 02:58:58 GMT</pubDate>
-      <description>IT之家 12 月 27 日消息，随着 AI 助手能够直接向用户提供问题答案，传统出版商担心越来越多读者将利用 AI 抓取信息，不再访问原始网站。而最新解封的法庭文件显示，Meta 部分员工此前已经意识到这一问题，并向公司发起警告。 综合外媒 The Verge 报道，当地时间 12 月 23 日，美国《企业家》杂志出版商 Entrepreneur Medi…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元</title>
-      <link>https://www.ithome.com/1/048/031.htm</link>
-      <guid isPermaLink="false">ev_1p920x5</guid>
-      <pubDate>Sun, 27 Dec 2026 02:28:07 GMT</pubDate>
-      <description>IT之家 12 月 27 日消息，据财新昨日报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近的一波攻击发生在 12 月 24 日夜间。这是自今年 9 月以来， 黑客借助 AI 密集攻击全球金融系统潮的首个中国大陆案例 。 据报道，此次攻击路径指向企业内部系统…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>驻场Anthropic三个月，METR发现85%攻击穿透监控</title>
-      <link>https://www.tmtpost.com/8252991.html</link>
-      <guid isPermaLink="false">ev_1q5j9r1</guid>
-      <pubDate>Sun, 27 Dec 2026 02:24:07 GMT</pubDate>
-      <description>人类指令不足3%，Anthropic要管束十倍大的AI“影子公司”。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness</title>
-      <link>https://www.qbitai.com/2026/12/519770.html</link>
-      <guid isPermaLink="false">ev_1wdobua</guid>
-      <pubDate>Sun, 27 Dec 2026 02:20:08 GMT</pubDate>
-      <description>终极目标是亲手下架Claude Code</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>华为途灵平台官宣入选工信部装备中心 2026 年度汽车技术与装备创新成果典型案例</title>
-      <link>https://www.ithome.com/1/048/029.htm</link>
-      <guid isPermaLink="false">ev_n89a08</guid>
-      <pubDate>Sun, 27 Dec 2026 02:18:30 GMT</pubDate>
-      <description>IT之家 12 月 27 日消息，鸿蒙智行官方宣布， 华为途灵平台入选工信部装备中心 2026 年度汽车技术与装备创新成果典型案例 。 据IT之家此前报道，2023 年 11 月 28 日， 智界 S7 首发华为途灵智能底盘 ，搭载多模态融合感知系统、HUAWEI DATS 动态自适应扭矩系统、HUAWEI xMotion 智能车身协同控制系统，官方称将智能…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>原来OpenAI找到了数学猜想的万能钥匙！</title>
-      <link>https://www.qbitai.com/2026/12/519757.html</link>
-      <guid isPermaLink="false">ev_xwk5aj</guid>
-      <pubDate>Sun, 27 Dec 2026 02:15:14 GMT</pubDate>
-      <description>张量的欧几里得几何</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>博主万字帖文造谣上市公司：刻意隐瞒文章由 AI 生成，法院判赔 1 万元、赔礼道歉</title>
-      <link>https://www.ithome.com/1/048/027.htm</link>
-      <guid isPermaLink="false">ev_a94nc2</guid>
-      <pubDate>Sun, 27 Dec 2026 02:09:05 GMT</pubDate>
-      <description>IT之家 12 月 27 日消息，据央视新闻今日报道，广州互联网法院近期发布一起涉 AI 生成内容的网络侵权责任纠纷案。 IT之家从原报道获悉，曹某运营一家财经类微信公众号，账号标注其拥有注册会计师、资产评估师等多项专业资质，自称有三十年行业从业经历。2025 年，曹某将一份 1700 字、无法核实来源的文档输入生成式 AI，指令 AI 以此为基础，扩写生成…</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
     </item>
