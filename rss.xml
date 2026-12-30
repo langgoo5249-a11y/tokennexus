@@ -6,8 +6,125 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 13:49:43 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:35:50 GMT</lastBuildDate>
     <ttl>120</ttl>
+    <item>
+      <title>马斯克被曝利用 Anthropic 模型训练 Grok 遭封禁，SpaceX 相关员工被永久切断访问权限</title>
+      <link>https://www.ithome.com/1/050/061.htm</link>
+      <guid isPermaLink="false">ev_1om49rh</guid>
+      <pubDate>Wed, 30 Dec 2026 15:58:41 GMT</pubDate>
+      <description>IT之家 12 月 30 日消息，据《纽约时报》报道，马斯克旗下 SpaceX 工程师秘密利用 Anthropic 的人工智能模型训练自家 Grok 聊天机器人，被 Anthropic 发现后，相关访问权限遭到切断， 涉及数百名参与数据标注和模型训练的员工 。 Anthropic 发现后向 SpaceX 管理层提出交涉，SpaceX 随后关闭相关员工的模型访…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>AI 用 4 分钟破解马航 MH370 坠毁之谜？真相令人失望，模拟扫描被包装成真实发现</title>
+      <link>https://www.ithome.com/1/050/058.htm</link>
+      <guid isPermaLink="false">ev_1mtta8t</guid>
+      <pubDate>Wed, 30 Dec 2026 15:39:26 GMT</pubDate>
+      <description>IT之家 12 月 30 日消息，X 用户 @ayro0x 昨日发帖称，OpenAI 最新 GPT-6.3 Astra 模型仅用 3 分钟 51 秒就找到了 MH370。相比之下，人类耗时 12 年，花费约 2 亿美元 （IT之家注：现汇率约合 13.36 亿元人民币） ，扫描超过 12 万平方公里海域，仍未找到飞机主体残骸。 这一消息很快在各大平台传播开来…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>华为 Mate XT 非凡大师三折叠手机获 HarmonyOS 7.0.0.130 升级，新增三分屏窗口等功能</title>
+      <link>https://www.ithome.com/1/050/057.htm</link>
+      <guid isPermaLink="false">ev_1w1bm4s</guid>
+      <pubDate>Wed, 30 Dec 2026 15:36:55 GMT</pubDate>
+      <description>IT之家 12 月 30 日消息，华为官方今日宣布，Mate XT 非凡大师初代三折叠手机开启鸿蒙 HarmonyOS 7.0.0.130 SP6 版本升级。据介绍，新版本桌面新增 AI 快捷栏，同时带来了智感畅行模式、待机屏保、三分屏窗口等功能。 ▲ IT之家开箱：华为 Mate XT 非凡大师图赏 IT之家附华为 Mate XT 非凡大师本次更新内容如下…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>How to get the AI pop-ups in your Google Docs to go away</title>
+      <link>https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/</link>
+      <guid isPermaLink="false">ev_1yogpy</guid>
+      <pubDate>Wed, 30 Dec 2026 15:27:00 GMT</pubDate>
+      <description>Here's what you need to do to get those pesky &quot;write with Gemini&quot; pop-ups to go away.</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>三星电子 2026 年第四季度股价累计下跌 34%，创 26 年来最大单季跌幅</title>
+      <link>https://www.ithome.com/1/050/054.htm</link>
+      <guid isPermaLink="false">ev_16bs8bl</guid>
+      <pubDate>Wed, 30 Dec 2026 15:05:47 GMT</pubDate>
+      <description>IT之家 12 月 30 日消息，据彭博社当地时间 12 月 30 日报道，由于市场对人工智能（AI）前景的担忧加剧，给存储芯片利润前景蒙上阴影，三星电子股价创下自 2000 年以来的最差单季表现。 周三（12 月 30 日）是韩国股市 2026 年的最后一个交易日。三星电子股价当日下跌 2.8%， 使其第四季度累计跌幅达到 34%，创下 26 年来最差季度…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>玉渊潭天：智谱等国产大模型企业正推进国产芯片适配工作，近期会有好消息发布</title>
+      <link>https://www.ithome.com/1/050/053.htm</link>
+      <guid isPermaLink="false">ev_1mw6ls</guid>
+      <pubDate>Wed, 30 Dec 2026 15:05:16 GMT</pubDate>
+      <description>IT之家 12 月 30 日消息，据中央广播电视总台新媒体新闻专栏“玉渊潭天”报道，智谱等国产大模型企业正在推进国产芯片适配工作，并在实际模型开发中取得成效。 近期，就会有好消息发布 。 中国国产 AI 芯片的市场格局正在发生显著变化。上海财经大学特聘教授胡延平分享了一组行业内部的数据： 去年国产 AI 芯片整体市场份额约六成，今年预计将升至 80% 以上 …</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>字节 TRAE Agent Team 官宣支持本地运行：直接访问本地文件、工具，可连接多台电脑</title>
+      <link>https://www.ithome.com/1/050/050.htm</link>
+      <guid isPermaLink="false">ev_1gpbnud</guid>
+      <pubDate>Wed, 30 Dec 2026 14:41:59 GMT</pubDate>
+      <description>IT之家 12 月 30 日消息，字节 TRAE 昨日（29 日）宣布， TRAE Agent Team 现已支持本地运行。 可直接访问本地文件与工具，支持连接多台设备，云端与本地按需协同。 TRAE 此前上线了 Agent Team，支持用户根据具体工作场景创建多角色 AI 团队。在该协作模式下，用户保留目标设定与决策判断的职责，而团队助理则承担拆解任务并…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Google’s Gemini AI code breach is being investigated by the FBI</title>
+      <link>https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi</link>
+      <guid isPermaLink="false">ev_pihngc</guid>
+      <pubDate>Wed, 30 Dec 2026 14:28:47 GMT</pubDate>
+      <description>The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing &quot;a person familiar with th…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>硅谷NEX-T 2026峰会聚焦AI下一轮变革及投资机遇</title>
+      <link>https://www.tmtpost.com/8258506.html</link>
+      <guid isPermaLink="false">ev_13x8ouv</guid>
+      <pubDate>Wed, 30 Dec 2026 14:18:18 GMT</pubDate>
+      <description>NEX-T峰会由总部位于硅谷的NextFin.AI和钛媒体集团联合主办，汇聚了科技和风险投资领域的多位领军人物，包括谷歌创新实验室Google X的创始人、自动驾驶之父Sebastian Thrun；投资于埃隆·马斯克旗下特斯拉和SpaceX的知名风险投资人Steve Jurvetson；以及哥伦比亚大学法学教授、以研究科技监管和全球竞争而闻名的Anu Br…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>欧洲市场复苏抵消中美下滑，特斯拉有望三年来首次实现年度交付量增长</title>
+      <link>https://www.ithome.com/1/050/046.htm</link>
+      <guid isPermaLink="false">ev_n0gt5u</guid>
+      <pubDate>Wed, 30 Dec 2026 14:14:00 GMT</pubDate>
+      <description>IT之家 12 月 30 日消息，据路透社 12 月 30 日报道，尽管埃隆・马斯克（Elon Musk）在 2026 年淡化了汽车业务、将重心转向自动驾驶汽车和人形机器人，但在欧洲市场复苏的推动下，特斯拉仍有望实现三年来首次年度交付量增长。 Visible Alpha 汇集的华尔街分析师一致预期显示，这家电动汽车制造商预计将在本周六（2027 年 1 月 …</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>没有 NVLink 接口也能组 SLI？英伟达 RTX 5090 双卡跑分跻身 3DMark 前三</title>
+      <link>https://www.ithome.com/1/050/039.htm</link>
+      <guid isPermaLink="false">ev_1nb7fhc</guid>
+      <pubDate>Wed, 30 Dec 2026 14:08:07 GMT</pubDate>
+      <description>IT之家 12 月 30 日消息，英伟达（NVIDIA）已逐步放弃消费级显卡的 SLI（可扩展链接接口）技术，但玩家没有放弃。 根据 Madness! 今日分享的测试结果，他成功在 RTX 50 系列显卡上解锁了 SLI 功能，然后使用两张华硕 RTX 5090 显卡完成 3DMark 基准测试，并在 Time Spy Extreme 排行榜中取得第三名的成…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>最高法：人工智能系统不能作为专利法意义上的发明人</title>
+      <link>https://www.ithome.com/1/050/031.htm</link>
+      <guid isPermaLink="false">ev_14pg7u0</guid>
+      <pubDate>Wed, 30 Dec 2026 13:34:09 GMT</pubDate>
+      <description>IT之家 12 月 30 日消息，最高人民法院知识产权法庭今日发文，称人工智能系统不能作为专利法意义上的发明人。 据介绍，史蒂芬 ·L· 泰勒（Stephen·Lee·Thaler，以下简称泰勒）向包括我国在内的全球 18 个主要法域提出同族专利申请，并要求将其人工智能系统“达布斯（DABUS）”登记为发明人。 近日，最高人民法院知识产权法庭对泰勒提起的发明…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>这款空间相机抢先打入硅谷供应链，数据荒有解了！</title>
+      <link>https://www.qbitai.com/2026/12/520243.html</link>
+      <guid isPermaLink="false">ev_1hmueeh</guid>
+      <pubDate>Wed, 30 Dec 2026 13:32:06 GMT</pubDate>
+      <description>鸡蛋大小，5毫米精度，30米测距不衰减</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
     <item>
       <title>拟再豪掷70亿押注泰国，超颖电子在AI PCB景气周期里负重扩产</title>
       <link>https://www.tmtpost.com/8258587.html</link>
@@ -34,6 +151,15 @@
       <description>IT之家 12 月 30 日消息，据《首尔经济日报》（서울경제）韩国时间 12 月 30 日报道，智能手机所搭载的存储芯片价格走势正出现明显分化。 预测显示，明年（2027 年）第一季度移动 DRAM 固定交易价将环比大涨最高 21%，而同期用于智能手机的 NAND 闪存产品 UFS 固定交易价却将下跌 8%。 分析指出，存储厂商将产能集中投向人工智能（AI…</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
+    </item>
+    <item>
+      <title>Nvidia funded an explosion of AI companies — now it might leave them hanging</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing</link>
+      <guid isPermaLink="false">ev_1kgckf7</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 GMT</pubDate>
+      <description>Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a g…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
     </item>
     <item>
       <title>雷神预告 ZERO Air 15 轻薄游戏本赛车版，CES 2027 展出</title>
@@ -79,6 +205,15 @@
       <description>IT之家 12 月 30 日消息，海信 UX 首款 32 英寸 RGB-Mini LED 显示器现已上架京东，新品首发价 9999 元。 京东 海信 UX 首款 RGB-MiniLED 显示器 32 英寸 玲珑真彩背光 AI 画质芯片 黑曜屏 4K160Hz 双模电竞 游戏显示屏 9999 元 直达链接 据介绍，海信 UX 是全球首款 RGB-Mini LE…</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
+    </item>
+    <item>
+      <title>The year AI hacked it all</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic</link>
+      <guid isPermaLink="false">ev_ftf1gb</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <description>2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
     </item>
     <item>
       <title>地平线首次超越英伟达，登顶中国高阶智驾域控芯片月度装机榜</title>
@@ -140,141 +275,6 @@
       <guid isPermaLink="false">ev_s18q7c</guid>
       <pubDate>Wed, 30 Dec 2026 10:28:36 GMT</pubDate>
       <description>用户眼下能做的，是打开客户端核对发布通道对应的版本号，确认是否更新到移除相关代码的那一版；在工作电脑上登录个人账号的人，尤其值得核一遍。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>蚂蚁灵波融到60亿元，机器人大脑，能成为一门独立生意吗？</title>
-      <link>https://www.tmtpost.com/8257217.html</link>
-      <guid isPermaLink="false">ev_xvwefn</guid>
-      <pubDate>Wed, 30 Dec 2026 10:28:31 GMT</pubDate>
-      <description>具身智能融资降温，蚂蚁灵波为何还能一口气融到60亿元？</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>AI 4K视频离大银幕有多远？来自一位电影调色师的点评</title>
-      <link>https://www.tmtpost.com/8258224.html</link>
-      <guid isPermaLink="false">ev_1cidh8k</guid>
-      <pubDate>Wed, 30 Dec 2026 10:19:27 GMT</pubDate>
-      <description>电影人的AI评测。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>AI投资、电价上涨与极端天气，将如何影响2027年大宗商品？</title>
-      <link>https://www.tmtpost.com/8258222.html</link>
-      <guid isPermaLink="false">ev_2uwkiy</guid>
-      <pubDate>Wed, 30 Dec 2026 10:18:27 GMT</pubDate>
-      <description>2026年即将收官，国际金价仍在低位徘徊。 12月29日，国际现货黄金价格下跌约1.5%，至3540.74美元/盎司。12月30日，国际金价仍在逾一个月低位附近震荡，较今年1月创下的历史高点下跌逾36%，或创2013年以来最大年度跌幅。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂</title>
-      <link>https://www.qbitai.com/2026/12/520116.html</link>
-      <guid isPermaLink="false">ev_197s4t4</guid>
-      <pubDate>Wed, 30 Dec 2026 10:13:28 GMT</pubDate>
-      <description>12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5</title>
-      <link>https://www.ifanr.com/1705424</link>
-      <guid isPermaLink="false">ev_10m09cm</guid>
-      <pubDate>Wed, 30 Dec 2026 09:41:53 GMT</pubDate>
-      <description>国产实时交互 AI 又进化了 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>全球芯片设计企业TOP10 ，风起云涌</title>
-      <link>https://www.tmtpost.com/8256864.html</link>
-      <guid isPermaLink="false">ev_1fdwpq4</guid>
-      <pubDate>Wed, 30 Dec 2026 09:35:11 GMT</pubDate>
-      <description>以AI为杠杆，撬动IC设计TOP10的增长版图。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%</title>
-      <link>https://www.qbitai.com/2026/12/520106.html</link>
-      <guid isPermaLink="false">ev_1vgu11f</guid>
-      <pubDate>Wed, 30 Dec 2026 08:09:17 GMT</pubDate>
-      <description>近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型</title>
-      <link>https://www.qbitai.com/2026/12/520099.html</link>
-      <guid isPermaLink="false">ev_jxy9my</guid>
-      <pubDate>Wed, 30 Dec 2026 07:52:09 GMT</pubDate>
-      <description>12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐</title>
-      <link>https://www.qbitai.com/2026/12/520088.html</link>
-      <guid isPermaLink="false">ev_cqhd6o</guid>
-      <pubDate>Wed, 30 Dec 2026 06:13:28 GMT</pubDate>
-      <description>12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一</title>
-      <link>https://www.qbitai.com/2026/12/520085.html</link>
-      <guid isPermaLink="false">ev_1lx1aeh</guid>
-      <pubDate>Wed, 30 Dec 2026 06:06:28 GMT</pubDate>
-      <description>12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>16GB 内存就能跑：Unsloth 量化阿里 Qwen4 AI 大模型，单张 RTX 5090 每秒狂飙 450 词元</title>
-      <link>https://www.ithome.com/1/049/661.htm</link>
-      <guid isPermaLink="false">ev_1iafuvl</guid>
-      <pubDate>Wed, 30 Dec 2026 04:57:54 GMT</pubDate>
-      <description>IT之家 12 月 30 日消息，科技媒体 Wccftech 昨日（12 月 29 日）发布博文，报道称 Unsloth 发布了新的 Dynamic v3.5（UD3.5）量化算法，并首发应用于 Qwen4-35B-A3B 的 GGUF 本地模型，16GB 内存设备也能本地跑通。 IT之家注：官方推文显示为 16GB RAM，在官方支持文档中并未明确说明是内…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>用自研真武 810 练出世界最强音：阿里 Qwen-Audio-4-TTS 模型登顶权威 AI 榜单双第一</title>
-      <link>https://www.ithome.com/1/049/656.htm</link>
-      <guid isPermaLink="false">ev_1vlkz0v</guid>
-      <pubDate>Wed, 30 Dec 2026 04:20:19 GMT</pubDate>
-      <description>IT之家 12 月 30 日消息， 阿里巴巴今天（12 月 30 日）发布新一代 Qwen-Audio-4 系列语音模型，涵盖实时交互（Live）、语音合成（TTS）和语音识别（ASR），部分后训练在阿里自研的平头哥真武 AI 芯片上完成。 费用方面，三款模型均已通过千问 AI 平台提供 API 服务，其中 Live 模型每分钟低至 0.18 元。 Qwen…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>继 AMD、英伟达后曝英特尔也会频繁写入 SSD：可选遥测软件实测单日可达 11.5GB</title>
-      <link>https://www.ithome.com/1/049/646.htm</link>
-      <guid isPermaLink="false">ev_1gp15mm</guid>
-      <pubDate>Wed, 30 Dec 2026 03:56:44 GMT</pubDate>
-      <description>IT之家 12 月 30 日消息，继 AMD Radeon 驱动、英伟达 GeForce 驱动甚至 NVIDIA App 游戏内覆盖功能接连被曝 SSD 写入量过大后，英特尔也遇到了类似质疑。有用户发现，英特尔供用户自愿参加的计算改进计划（CIP）会在后台 写入数 GB 数据 ，其中大部分写入本可避免。 当地时间 29 日，据外媒 Wccftech 报道，正…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>原力灵机临界点签约共研，回应大模型冲击</title>
-      <link>https://www.tmtpost.com/8257564.html</link>
-      <guid isPermaLink="false">ev_9jbdym</guid>
-      <pubDate>Wed, 30 Dec 2026 03:56:26 GMT</pubDate>
-      <description>12月29日的签约仪式后，两位创始人用30多分钟回答了同一个问题，通用大模型冲到面前之后，模型加灵巧手的组合还剩多少空间。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>Counterpoint：2035 年全球物理 AI 设备出货量将超 3500 万台</title>
-      <link>https://www.ithome.com/1/049/598.htm</link>
-      <guid isPermaLink="false">ev_1s6ttfc</guid>
-      <pubDate>Wed, 30 Dec 2026 03:42:49 GMT</pubDate>
-      <description>IT之家 12 月 30 日消息，CES 2027 即将开幕，物理 AI 预计将成为本届展会的核心焦点。随着人形机器人与自动驾驶技术逐步从概念演示走向商业落地，相关产业链也在持续扩张。 据 Counterpoint Research 物理 AI 研究数据，全球物理 AI 设备出货量预计将从 2025 年的 280 万台 增长至 2035 年的 3500 万台…</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
     </item>
