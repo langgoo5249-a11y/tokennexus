@@ -6,8 +6,26 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 01 Jan 2027 17:58:16 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:28:08 GMT</lastBuildDate>
     <ttl>120</ttl>
+    <item>
+      <title>Plaud says a hacker may have accessed your private recordings and conversations</title>
+      <link>https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</link>
+      <guid isPermaLink="false">ev_o2i88z</guid>
+      <pubDate>Fri, 01 Jan 2027 21:08:31 GMT</pubDate>
+      <description>Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>How to regain control of your feed if you’re sticking with social media</title>
+      <link>https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/</link>
+      <guid isPermaLink="false">ev_b35061</guid>
+      <pubDate>Fri, 01 Jan 2027 18:00:00 GMT</pubDate>
+      <description>Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and …</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
     <item>
       <title>Anthropic says it ‘unintentionally’ sent chat and location data to a third party</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</link>
@@ -257,24 +275,6 @@
       <guid isPermaLink="false">ev_1qwagn4</guid>
       <pubDate>Fri, 01 Jan 2027 02:06:00 GMT</pubDate>
       <description>过去依靠品牌扩张和渠道建设形成的增长模式，开始面临新的挑战。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>Edge AI Daily 早报（1月1日）</title>
-      <link>https://www.tmtpost.com/8259821.html</link>
-      <guid isPermaLink="false">ev_q3oi64</guid>
-      <pubDate>Fri, 01 Jan 2027 01:12:00 GMT</pubDate>
-      <description>谷歌Gemini Flash API涨价、英伟达加码开放模型并投资三星电机封装基板，OpenAI与苹果竞逐后手机入口，微软称AI办公工具仍属“玩具”并改造Office。美对华半导体设备维护、H200销售受限、二次电池337调查与后量子迁移同步推进，Anthropic阻断入侵，Meta与Grok训练版权争议持续，加州青少年推荐限制生效，开源NVIDIA驱动性能…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>惨烈！英伟达 2026 股价大跌近 28%、市值蒸发 43.75%，三个月跌去近半个自己</title>
-      <link>https://www.ithome.com/1/050/686.htm</link>
-      <guid isPermaLink="false">ev_finf64</guid>
-      <pubDate>Fri, 01 Jan 2027 00:42:48 GMT</pubDate>
-      <description>IT之家 1 月 1 日消息，截至 2026 年最后一个交易日， 英伟达公司 2026 年股价下跌 27.69%，市值蒸发 2.52 万亿美元 （IT之家注：现汇率约合 16.82 万亿元人民币） ，创 2022 年以来最差年度表现。 IT之家发稿前查询英伟达股价，当地时间 2026 年 12 月 31 日美股收盘（北京时间 2027 年 1 月 1 日凌晨…</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
     </item>
