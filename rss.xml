@@ -6,8 +6,188 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 01 Jan 2027 01:15:13 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:26:34 GMT</lastBuildDate>
     <ttl>120</ttl>
+    <item>
+      <title>OpenAI Tibo 回应“偷传用户数据”质疑：传了但没用，已修复 Bug，内容马上删</title>
+      <link>https://www.ithome.com/1/050/788.htm</link>
+      <guid isPermaLink="false">ev_1rti5ad</guid>
+      <pubDate>Fri, 01 Jan 2027 09:04:14 GMT</pubDate>
+      <description>IT之家 1 月 1 日消息，在调侃 Claude Desktop 为“间谍软件”后， OpenAI 公司就被爆出偷传本地代码行为 。 对此，OpenAI 平台部门负责人 Thibault Sottiaux（Tibo）今日在 X 平台发帖回应称，自己刚刚和团队一起过了一遍代码，发现在 2026 年 6 月的一次更新中， Codex 应用中引入了一个 Bug，…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>大水冲了龙王庙：安全厂商内部 AI 攻防演练失控，真把自家开源代码库给“黑”了</title>
+      <link>https://www.ithome.com/1/050/784.htm</link>
+      <guid isPermaLink="false">ev_1mu79y1</guid>
+      <pubDate>Fri, 01 Jan 2027 08:24:14 GMT</pubDate>
+      <description>IT之家 1 月 1 日消息，安全公司 StepSecurity 今天（1 月 1 日）发布博文， 披露开源安全工具厂商 ProjectDiscovery 的多个 GitHub 仓库出现 CI 密钥泄露事件。 IT之家注：CI 是“持续集成”（Continuous Integration）的简称，指开发者每次提交代码后，系统自动完成构建、测试等检查的做法。它…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>把AI训疯的研究，顶会ICLR给全满分</title>
+      <link>https://www.qbitai.com/2027/01/520618.html</link>
+      <guid isPermaLink="false">ev_l5duww</guid>
+      <pubDate>Fri, 01 Jan 2027 08:24:00 GMT</pubDate>
+      <description>岁月静好的数据也能训出“降临派”AI。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了</title>
+      <link>https://www.qbitai.com/2027/01/520603.html</link>
+      <guid isPermaLink="false">ev_75ovy0</guid>
+      <pubDate>Fri, 01 Jan 2027 08:22:55 GMT</pubDate>
+      <description>16张卡单月抠出10万利润</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>美国白宫出手，OpenAI、Anthropic 等头部科技公司已聘请独立机构监管 AI</title>
+      <link>https://www.ithome.com/1/050/780.htm</link>
+      <guid isPermaLink="false">ev_1yh40vh</guid>
+      <pubDate>Fri, 01 Jan 2027 08:18:33 GMT</pubDate>
+      <description>IT之家 1 月 1 日消息，据 Semafor 当地时间周四援引美国国家情报总监 Jay Clayton（杰伊 · 克莱顿）的消息报道， OpenAI、Anthropic、Meta 及其他美国主要科技公司已聘请独立机构 ，对其 AI 安全性进行监测，这是今年早些时候科技公司与白宫签署的非约束性协议的一部分。 作为白宫超级智能（Super Intellige…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>微软重制版 Bliss 壁纸被吐槽，网友毒舌“好好的草坡变成了绿色牙膏广告拍摄地”</title>
+      <link>https://www.ithome.com/1/050/778.htm</link>
+      <guid isPermaLink="false">ev_10olk8q</guid>
+      <pubDate>Fri, 01 Jan 2027 08:03:51 GMT</pubDate>
+      <description>IT之家 1 月 1 日消息，科技媒体 Windows Latest 今天（1 月 1 日）发布博文，报道称 尽管微软确认新版 Bliss 壁纸全程没有使用 AI ， 但在社交媒体上用户并不买账，相关讨论的热度至今不减，且负面评论居多。 IT之家注：Bliss 是 Windows XP 的默认壁纸，是无数人开机时的共同记忆：蓝天白云下，一座宁静的绿色草坡。 …</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>东风奕派 2026 年交付整车 20.6 万辆，出口累计同比增长 12%</title>
+      <link>https://www.ithome.com/1/050/775.htm</link>
+      <guid isPermaLink="false">ev_henxo5</guid>
+      <pubDate>Fri, 01 Jan 2027 07:44:40 GMT</pubDate>
+      <description>IT之家 1 月 1 日消息，东风奕派汽车科技公司（简称“东风奕派”）今日公布最新交付数据： 2026 年累计交付整车 206,568 辆，出口累计同比增长 12% 。 综合IT之家此前报道， 东风奕派与火山引擎于 2026 年 12 月签署战略合作协议 ，双方将围绕智能网联汽车联合研发、AI 技术应用、营销推广、全场景算力及数据支撑五大领域展开合作。东风奕…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器</title>
+      <link>https://www.qbitai.com/2027/01/520542.html</link>
+      <guid isPermaLink="false">ev_16aidmu</guid>
+      <pubDate>Fri, 01 Jan 2027 07:36:24 GMT</pubDate>
+      <description>刚道歉又翻车了……</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>OpenAI也在偷偷回传用户隐私数据……</title>
+      <link>https://www.qbitai.com/2027/01/520518.html</link>
+      <guid isPermaLink="false">ev_eent6n</guid>
+      <pubDate>Fri, 01 Jan 2027 07:35:00 GMT</pubDate>
+      <description>敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>中科院「返老还童」新研究：少吃三成，多个器官衰老指标改善</title>
+      <link>https://www.qbitai.com/2027/01/520502.html</link>
+      <guid isPermaLink="false">ev_knzya2</guid>
+      <pubDate>Fri, 01 Jan 2027 07:33:15 GMT</pubDate>
+      <description>每天摄入的热量少了，身体里的什么变了？</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行</title>
+      <link>https://www.qbitai.com/2027/01/520456.html</link>
+      <guid isPermaLink="false">ev_5kqkg4</guid>
+      <pubDate>Fri, 01 Jan 2027 07:31:09 GMT</pubDate>
+      <description>Siri这下怕是真要提前退休了。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>AI 基建需求暴涨，韩国 12 月半导体出口首破 700 亿美元同比增 258.5%</title>
+      <link>https://www.ithome.com/1/050/773.htm</link>
+      <guid isPermaLink="false">ev_1gzohw3</guid>
+      <pubDate>Fri, 01 Jan 2027 07:16:07 GMT</pubDate>
+      <description>IT之家 1 月 1 日消息，韩国产业通商部 1 月 1 日发布《2026 年 12 月及年度进出口动向》，2026 年 12 月半导体出口额达 744.5 亿美元 （IT之家注：现汇率约合 4,970.51 亿元人民币） ，同比增长 258.5%， 单一品目单月首次突破 700 亿美元 （现汇率约合 4,673.41 亿元人民币） ，并刷新月度历史最高纪录…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造</title>
+      <link>https://www.ithome.com/1/050/766.htm</link>
+      <guid isPermaLink="false">ev_1drlwvd</guid>
+      <pubDate>Fri, 01 Jan 2027 06:37:05 GMT</pubDate>
+      <description>IT之家 1 月 1 日消息，2026 年 12 月 31 日晚，各大平台的跨年晚会受到广泛关注。 据极目新闻今日报道， 安徽卫视跨年晚会全程使用 AI 。在晚会开始前，就已经注明“本节目由 AI 生成制作，画面为节目艺术呈现”，而这场 AI 跨年晚会实际上也是由 爱奇艺制作 ，名为《纳逗 Pro 2026-2027 爱奇艺跨年晚会》，晚会同步在爱奇艺播出。…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>微软：2027 年将是 Windows Server 2028 大有看头的一年</title>
+      <link>https://www.ithome.com/1/050/765.htm</link>
+      <guid isPermaLink="false">ev_c0yb5g</guid>
+      <pubDate>Fri, 01 Jan 2027 06:36:54 GMT</pubDate>
+      <description>IT之家 1 月 1 日消息，继 2026 年 11 月公布 Windows Server 2028 预览版后，微软趁着岁末年初再度为新系统预热，宣称 2027 年将是 Windows Server 2028 的“重头年”，AI、安全、存储和虚拟化等方面均有重大升级。 当地时间 12 月 31 日，微软在最新博文中介绍了 Windows Server 202…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>开特斯拉飞跃前车：Grok 5 造出旧金山赛道游戏、1609 公里任你飙，马斯克直呼“要成爆款”</title>
+      <link>https://www.ithome.com/1/050/764.htm</link>
+      <guid isPermaLink="false">ev_14efmm3</guid>
+      <pubDate>Fri, 01 Jan 2027 06:32:41 GMT</pubDate>
+      <description>IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克旗下 SpaceXSI 公司昨日（2026 年 12 月 31 日）以测试版，发布 Grok 5 模型。 在官方演示中， 团队制作了一款浏览器竞速游戏 ，把整座旧金山做成了赛道，马斯克随后评论称： “这是一款很有潜力成为爆款游戏的作品”。 根据官方博文介绍，Grok 5 构建了整座旧金山，路线沿朗伯德街（…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>拒绝“偷师”标签：马斯克回应“ Grok 蒸馏 Claude”，转发 AI 实测数据自证</title>
+      <link>https://www.ithome.com/1/050/761.htm</link>
+      <guid isPermaLink="false">ev_z5sgns</guid>
+      <pubDate>Fri, 01 Jan 2027 06:02:44 GMT</pubDate>
+      <description>IT之家 1 月 1 日消息，围绕 SpaceXSI 旗下 Grok 模型是否“蒸馏”Anthropic 的 Claude，马斯克在 X 平台转发了一份第三方模型能力对比分析， 认同 Grok 5 并非由 Claude 蒸馏而来，并配文“完全正确”（Exactly）。 半导体与人工智能研究机构 SemiAnalysis 创始人迪伦 · 帕特尔（Dylan P…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>12 Big Calls for 2027: The Great Repricing -- A New Year’s Letter from Jany Hejuan Zhao, Founder &amp; CEO of NextFin.AI</title>
+      <link>https://www.tmtpost.com/8259994.html</link>
+      <guid isPermaLink="false">ev_1nn2zl9</guid>
+      <pubDate>Fri, 01 Jan 2027 05:24:13 GMT</pubDate>
+      <description>The world begins to reprice everything. Humanity is entering an era in which intelligence is getting cheaper while capital is getting more expensive. As AI takes on a larger share …</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队</title>
+      <link>https://www.tmtpost.com/8259885.html</link>
+      <guid isPermaLink="false">ev_so8ify</guid>
+      <pubDate>Fri, 01 Jan 2027 02:34:06 GMT</pubDate>
+      <description>22万卡狂飙11天，更大的还在路上。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>今年投资超7亿元！汤臣倍健，悄悄变身AI圈“隐形金主”</title>
+      <link>https://www.tmtpost.com/8259641.html</link>
+      <guid isPermaLink="false">ev_1qwagn4</guid>
+      <pubDate>Fri, 01 Jan 2027 02:06:00 GMT</pubDate>
+      <description>过去依靠品牌扩张和渠道建设形成的增长模式，开始面临新的挑战。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Edge AI Daily 早报（1月1日）</title>
+      <link>https://www.tmtpost.com/8259821.html</link>
+      <guid isPermaLink="false">ev_q3oi64</guid>
+      <pubDate>Fri, 01 Jan 2027 01:12:00 GMT</pubDate>
+      <description>谷歌Gemini Flash API涨价、英伟达加码开放模型并投资三星电机封装基板，OpenAI与苹果竞逐后手机入口，微软称AI办公工具仍属“玩具”并改造Office。美对华半导体设备维护、H200销售受限、二次电池337调查与后量子迁移同步推进，Anthropic阻断入侵，Meta与Grok训练版权争议持续，加州青少年推荐限制生效，开源NVIDIA驱动性能…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
     <item>
       <title>惨烈！英伟达 2026 股价大跌近 28%、市值蒸发 43.75%，三个月跌去近半个自己</title>
       <link>https://www.ithome.com/1/050/686.htm</link>
@@ -95,186 +275,6 @@
       <guid isPermaLink="false">ev_1h1kop7</guid>
       <pubDate>Thu, 31 Dec 2026 17:21:18 GMT</pubDate>
       <description>2027年，人类正在同时进入一个智慧越来越便宜、资本却越来越昂贵的时代。当人工智能开始大规模参与财富的创造，谁将最终拥有这些财富？这里是关于2027的12个重要判断。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%</title>
-      <link>https://www.ithome.com/1/050/668.htm</link>
-      <guid isPermaLink="false">ev_1b5qdyk</guid>
-      <pubDate>Thu, 31 Dec 2026 15:33:34 GMT</pubDate>
-      <description>IT之家 12 月 31 日消息，华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与推理优化，在 128K 上下文实测中，单卡纯解码吞吐突破 5000 tokens/s，平均单字时延低至 8.1 毫秒。 ▲ Atlas 650E × DeepSeek-V4.1-F…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>英伟达 GTX 1650 显卡上演“开核”奇迹：成功解锁 RT 与 Tensor 核心，2304 核追平 RTX 2070</title>
-      <link>https://www.ithome.com/1/050/665.htm</link>
-      <guid isPermaLink="false">ev_1xgsj0f</guid>
-      <pubDate>Thu, 31 Dec 2026 15:11:45 GMT</pubDate>
-      <description>IT之家 12 月 31 日消息，借助开源工具 nv-uefi-unlocker，GitHub 用户 ZuzeTt 于当地时间 12 月 31 日提交了首个 TU106 版 GTX 1650 的解锁报告。 他成功将这款原本只有 896 个 CUDA 核心的 GPU 恢复了完整的 TU106 配置，使其 CUDA 核心增至 2304 个，同时激活了“RTX”显…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>SemiAnalysis：通用 DRAM 毛利率约 92%，价格腰斩仍能超 80%</title>
-      <link>https://www.ithome.com/1/050/663.htm</link>
-      <guid isPermaLink="false">ev_lhns6h</guid>
-      <pubDate>Thu, 31 Dec 2026 14:53:10 GMT</pubDate>
-      <description>IT之家 12 月 31 日消息，SemiAnalysis 于当地时间 12 月 30 日发布年终特别播客节目，对 2027 年 AI 行业与存储芯片市场作出展望。 节目中，多位分析师指出，CPU 与存储芯片的需求正在与 AI 加速器周期脱钩。分析师 Sagar Kumathe 预计，即便 AI 加速器增速在 2028 年放缓，2027 年至 2028 年的…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>眼尖才能发现：吉利银河 App 里藏着“豆包 AI 生成”水印</title>
-      <link>https://www.ithome.com/1/050/660.htm</link>
-      <guid isPermaLink="false">ev_1is6g1g</guid>
-      <pubDate>Thu, 31 Dec 2026 14:22:51 GMT</pubDate>
-      <description>IT之家 12 月 31 日消息，近日有网友发帖称， 吉利银河 App 的充电页面右下角出现了“豆包 AI 生成”字样 ，引发网友对该应用使用 AI 生成设计素材的讨论。 IT之家注意到，相关截图至少在 12 月 29 日就已在社交平台流传。从IT之家读者提供的截图来看，该页面为家用充电桩控制界面，中央是一辆采用半透明设计、可透视底部电池组的白色汽车示意图。…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>换主半年后签下31.61亿算力大单，金海高科第二曲线待验收</title>
-      <link>https://www.tmtpost.com/8259607.html</link>
-      <guid isPermaLink="false">ev_ocqma2</guid>
-      <pubDate>Thu, 31 Dec 2026 13:45:51 GMT</pubDate>
-      <description>算力大单是否能转化为业绩，还要看后面几个交付节点。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>高端光模块出口飙涨超 10000%，国产 AI 算力硬件成 2026 外贸新动能</title>
-      <link>https://www.ithome.com/1/050/652.htm</link>
-      <guid isPermaLink="false">ev_7emqel</guid>
-      <pubDate>Thu, 31 Dec 2026 13:07:19 GMT</pubDate>
-      <description>IT之家 12 月 31 日消息，据央视财经今日报道，2026 年，AI 相关算力硬件产品成为我国外贸增长的新动能，集成电路、液冷散热设备、高速光模块、存储部件等产品出口表现亮眼，部分企业高端光模块出口同比增幅超过 100 倍。 在四川，AI 算力核心零部件企业聚焦集成电路研发与制造；在广东，用于算力服务器散热的液冷产品正加紧生产、发往海外；在湖北武汉，光模…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>只改一个词结果就反转，AI 文本检测工具 Pangram 翻车</title>
-      <link>https://www.ithome.com/1/050/651.htm</link>
-      <guid isPermaLink="false">ev_1qxlk5k</guid>
-      <pubDate>Thu, 31 Dec 2026 12:59:32 GMT</pubDate>
-      <description>IT之家 12 月 31 日消息，据 The Decoder 报道，一向被视为颇具可靠性的 AI 文本检测工具 Pangram 近日出现戏剧性误判：对同一篇贴文仅改动出现两次的一个词，就给出了截然相反的作者归属结论。 在 X 平台账号“alice”发起的一项实测中，这个关键变量词是“Claude”。Pangram 最初将原帖判定为 100% AI 生成； 但…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>2026’s biggest power play</title>
-      <link>https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids</link>
-      <guid isPermaLink="false">ev_qscske</guid>
-      <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
-      <description>At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local ut…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>公司该不该区分“研究员”与“工程师”？马斯克与杨立昆再掀论战</title>
-      <link>https://www.ithome.com/1/050/619.htm</link>
-      <guid isPermaLink="false">ev_1gfzg5o</guid>
-      <pubDate>Thu, 31 Dec 2026 11:45:58 GMT</pubDate>
-      <description>IT之家 12 月 31 日消息，埃隆・马斯克（Elon Musk）表示 SpaceX 和特斯拉“开展了大量研究工作”，但明确反对将员工划分为“研究员”与“工程师”两类。这番表态随即在 X 平台引发了他与 AI 领域泰斗、图灵奖得主杨立昆（Yann LeCun）之间的一场长篇论战。 当地时间 12 月 30 日（周三）清晨，马斯克在 X 平台发文称：“ 我所…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>开发者注意：谷歌 Gemini 3.8 Flash、3.6 Flash API 明日起涨价 100%，输入输出全部恢复标准价</title>
-      <link>https://www.ithome.com/1/050/618.htm</link>
-      <guid isPermaLink="false">ev_1to8903</guid>
-      <pubDate>Thu, 31 Dec 2026 11:39:34 GMT</pubDate>
-      <description>IT之家 12 月 31 日消息，谷歌 Gemini API 部分 Flash 模型的付费价格将于 2027 年 1 月 1 日正式翻倍。 根据谷歌 AI Studio 官方定价页面，此前享受阶段性优惠价格的 Gemini 3.8 Flash 和 Gemini 3.6 Flash，标准档输入价格将从每百万词元 0.75 美元涨至 1.50 美元，输出价格（含…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>单联瑜谈小米为何 25 亿元自建武汉家电工厂：为了品质，关键工序 100% 在线全检</title>
-      <link>https://www.ithome.com/1/050/600.htm</link>
-      <guid isPermaLink="false">ev_swejm6</guid>
-      <pubDate>Thu, 31 Dec 2026 11:26:00 GMT</pubDate>
-      <description>IT之家 12 月 31 日消息，小米集团大家电部总经理单联瑜今日发布 2026 年年度总结，其中回应了一个被反复问及的问题：小米为什么要投入 25 亿元自建家电工厂，他表示一个很重要的原因就是“品质”。 单联瑜举例称，为了确认空调室内机外壳有没有毛边、缺口或变形，小米让 12 颗高清摄像头从各个角度拍摄，再由 AI 逐一筛查。即使坏点只有 1 个像素大小，…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里</title>
-      <link>https://www.ifanr.com/1706048</link>
-      <guid isPermaLink="false">ev_1inunn</guid>
-      <pubDate>Thu, 31 Dec 2026 11:20:30 GMT</pubDate>
-      <description>逃离数字，买回「麻烦」 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>荷兰拒绝 AI 眼镜</title>
-      <link>https://www.ifanr.com/1706014</link>
-      <guid isPermaLink="false">ev_10hj8k2</guid>
-      <pubDate>Thu, 31 Dec 2026 11:10:08 GMT</pubDate>
-      <description>一副好的智能眼镜，该让戴着它的人感到自在，也该让坐在他对面的人感到自在 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>微星推出 18&quot; 大屏游戏本 Katana 18 HX A14W，14 代酷睿 HX + 至高 5070</title>
-      <link>https://www.ithome.com/1/050/593.htm</link>
-      <guid isPermaLink="false">ev_aoaujn</guid>
-      <pubDate>Thu, 31 Dec 2026 10:44:45 GMT</pubDate>
-      <description>IT之家 12 月 31 日消息，微星 (MSI) 近期推出了 18&quot; 大屏游戏笔记本电脑 Katana 18 HX (A14W)。 其基于英特尔酷睿处理器 HX 系列（第 14 代），搭配英伟达 GeForce RTX 5050 / 5060 / 5070 笔记本电脑 GPU，独显显存规格均为 8GB GDDR7。 IT之家了解到，Katana 18 HX…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>中国拟立AI法，大厂迎来新考验</title>
-      <link>https://www.tmtpost.com/8259269.html</link>
-      <guid isPermaLink="false">ev_fzllaa</guid>
-      <pubDate>Thu, 31 Dec 2026 10:27:59 GMT</pubDate>
-      <description>中国拟立AI法，大厂迎来新考验</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>400台机器人，“洗”出了2027具身智能分水岭</title>
-      <link>https://www.tmtpost.com/8258722.html</link>
-      <guid isPermaLink="false">ev_1ixjx1r</guid>
-      <pubDate>Thu, 31 Dec 2026 10:02:00 GMT</pubDate>
-      <description>具身智能开启“干中学”时代</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>AI抢入口，即时零售抢供给：互联网巨头进入效率竞争时代</title>
-      <link>https://www.tmtpost.com/8255337.html</link>
-      <guid isPermaLink="false">ev_khmqqm</guid>
-      <pubDate>Thu, 31 Dec 2026 09:55:45 GMT</pubDate>
-      <description>当电商增长逐渐触及天花板，用亏损换增长的模式逐渐失效，互联网巨头争夺的重点，正在从流量转向交易。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>三张图重排具身智能赛道：跑得快的未必值钱｜钛媒体研究院联合智源研究院发布《具身智能商业化落地白皮书 2026》</title>
-      <link>https://www.tmtpost.com/8259185.html</link>
-      <guid isPermaLink="false">ev_1u9cv23</guid>
-      <pubDate>Thu, 31 Dec 2026 08:29:49 GMT</pubDate>
-      <description>揭示技术供给与产业需求之间的差距。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>这年头具身大模型的就业面，属实有点广了啊…</title>
-      <link>https://www.qbitai.com/2026/12/520408.html</link>
-      <guid isPermaLink="false">ev_pajtrg</guid>
-      <pubDate>Thu, 31 Dec 2026 08:16:03 GMT</pubDate>
-      <description>模型能力用于新的行业作业任务</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>AI算力的下一个瓶颈在网络建设丨ToB产业观察</title>
-      <link>https://www.tmtpost.com/8259245.html</link>
-      <guid isPermaLink="false">ev_8n6di8</guid>
-      <pubDate>Thu, 31 Dec 2026 08:13:03 GMT</pubDate>
-      <description>如今，网络从算力基础设施背后的“管道”，变成决定算力能否被真正用起来的“发动机”之一。</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
     </item>
