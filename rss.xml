@@ -6,8 +6,89 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 01 Jan 2027 09:26:34 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:58:16 GMT</lastBuildDate>
     <ttl>120</ttl>
+    <item>
+      <title>Anthropic says it ‘unintentionally’ sent chat and location data to a third party</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</link>
+      <guid isPermaLink="false">ev_9s4lb0</guid>
+      <pubDate>Fri, 01 Jan 2027 16:56:47 GMT</pubDate>
+      <description>Anthropic said it &quot;unintentionally&quot; sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, A…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>DDR5 太贵：AMD 宣布让 AM4 再战一年，2027 继续支持并扩充入门级 CPU 产品线</title>
+      <link>https://www.ithome.com/1/050/845.htm</link>
+      <guid isPermaLink="false">ev_w7qn2j</guid>
+      <pubDate>Fri, 01 Jan 2027 15:44:37 GMT</pubDate>
+      <description>IT之家 1 月 1 日消息，据日本媒体 AKIBA PC Hotline! 今日报道，AMD 高管确认 2027 年将继续延长 AM4 平台支持，并扩大入门级处理器产品阵容，同时继续布局游戏、创作和 AI 等市场。 AMD 日本公司组件渠道（APJ）售前负责人佐藤美明在采访中表示，AMD 将继续提供适合游戏、创作和 AI 等不同需求的产品，并通过延长 AM…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>奕境总经理曾清林谈“L3 自动驾驶”：现售车型能否升级由法规、标准和准入审查来回答</title>
+      <link>https://www.ithome.com/1/050/843.htm</link>
+      <guid isPermaLink="false">ev_4v1y31</guid>
+      <pubDate>Fri, 01 Jan 2027 15:34:59 GMT</pubDate>
+      <description>IT之家 1 月 1 日消息，奕境汽车品牌总经理曾清林 2026 年 12 月 31 日在其微博发文谈 L3 自动驾驶标准，称坚定支持 L3 相关国家标准和准入体系建设，当前阶段应把精力放在提升 L2 阶段辅助驾驶的能力与安全性上。 ▲ 奕境汽车品牌总经理曾清林 据其微博内容，他认为 L3 标准让智驾能力的评价 不再只依赖企业自己的讲述 、一段视频或某个特定…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>第三方开发者让苹果芯片 Mac 时隔多年重获外接显卡支持，M4 Mac mini + 英伟达 RTX PRO 6000 跑分逼近 M5 Ultra</title>
+      <link>https://www.ithome.com/1/050/841.htm</link>
+      <guid isPermaLink="false">ev_1njv74f</guid>
+      <pubDate>Fri, 01 Jan 2027 15:16:02 GMT</pubDate>
+      <description>IT之家 1 月 1 日消息，自从苹果 2020 年开始逐渐用 Apple Silicon 替代英特尔 CPU 后，苹果就为 macOS 移除了其原生外接显卡的能力（最新 macOS 27 不再支持任何英特尔机型）。现在，有开发者借助第三方显卡驱动，成功让搭载 Apple Silicon 芯片的 Mac 实现外接显卡（eGPU）支持。 当地时间 2026 年…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>AI 辅助攻击 4 个月增 91 倍：网安团队满负荷，超六成从业者称缺人</title>
+      <link>https://www.ithome.com/1/050/840.htm</link>
+      <guid isPermaLink="false">ev_1oe2zfs</guid>
+      <pubDate>Fri, 01 Jan 2027 15:15:51 GMT</pubDate>
+      <description>IT之家 1 月 1 日消息，据 CBS News 于 2026 年 12 月 31 日报道，AI 辅助的网络攻击激增，使网络安全事件响应团队长期处于满负荷状态，部分公司已开始拒接新的委托。 据该媒体报道，网络安全公司 Counter Hack 创始人 Ed Skoudis 表示，这些公司严重超出服务能力，甚至无法履行与客户签订的预付服务协议。他估算，能够处…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>中国联通宣布“元景算力”接入腾讯 WorkBuddy：词元包 10 元 / 月起，可选 DeepSeek-V4-Flash 等模型</title>
+      <link>https://www.ithome.com/1/050/822.htm</link>
+      <guid isPermaLink="false">ev_1tppuhw</guid>
+      <pubDate>Fri, 01 Jan 2027 13:26:39 GMT</pubDate>
+      <description>IT之家 1 月 1 日消息，中国联通今日宣布，联通元景算力自 2027 年 1 月 1 日起正式接入腾讯 WorkBuddy。 根据官方活动页面，中国联通用户可在 WorkBuddy 桌面端或手机端直接调用元景 MaaS 平台的模型完成资料整理、内容创作、报告生成等任务，无需再单独配置第三方 API。 据中国联通介绍，公司为此次接入设计了以“元铢”为单位的…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>亚马逊热销儿童玩具手机被 Claude 扒出暗藏联网程序：开机满 20 天首次联系服务器，还能按指令发短信</title>
+      <link>https://www.ithome.com/1/050/820.htm</link>
+      <guid isPermaLink="false">ev_13g9dca</guid>
+      <pubDate>Fri, 01 Jan 2027 13:05:25 GMT</pubDate>
+      <description>IT之家 1 月 1 日消息，一位父亲原本想把儿子的恐龙造型玩具手机改造成智能家居遥控器，却在 Claude 的帮助下，从固件中发现了一个隐藏的联网程序，具备向服务器上报 SIM 卡信息、按远程指令发送短信的能力，但这款玩具手机实际上并没有配备 SIM 卡槽、天线、eSIM 芯片等可供联网的硬件。 博主 Aaddrick Williams 于当地时间 202…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Meet the new tech laws of 2027</title>
+      <link>https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</link>
+      <guid isPermaLink="false">ev_1fhli9u</guid>
+      <pubDate>Fri, 01 Jan 2027 13:00:00 GMT</pubDate>
+      <description>As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and mor…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>只赚回 0.006% 学费：“月入过万”直播骗局围猎中老年人，连环推销掏空退休金</title>
+      <link>https://www.ithome.com/1/050/819.htm</link>
+      <guid isPermaLink="false">ev_1cejcqi</guid>
+      <pubDate>Fri, 01 Jan 2027 12:59:41 GMT</pubDate>
+      <description>IT之家 1 月 1 日消息，南方网今天（1 月 1 日）发布博文，报道称一批打着“学 AI 剪辑, 月入过万”、“零基础包教包会”、“专属 AI 图文视频带货”旗号的培训，正瞄准中老年群体。 调查称这类培训主要推广 AI 短剧、AI 图文带货和无人直播等新概念副业， 多以“0 元试听”、“免费公开课”在短视频和直播间引流，再把用户拉进微信群。 48 岁的马…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
     <item>
       <title>OpenAI Tibo 回应“偷传用户数据”质疑：传了但没用，已修复 Bug，内容马上删</title>
       <link>https://www.ithome.com/1/050/788.htm</link>
@@ -194,87 +275,6 @@
       <guid isPermaLink="false">ev_finf64</guid>
       <pubDate>Fri, 01 Jan 2027 00:42:48 GMT</pubDate>
       <description>IT之家 1 月 1 日消息，截至 2026 年最后一个交易日， 英伟达公司 2026 年股价下跌 27.69%，市值蒸发 2.52 万亿美元 （IT之家注：现汇率约合 16.82 万亿元人民币） ，创 2022 年以来最差年度表现。 IT之家发稿前查询英伟达股价，当地时间 2026 年 12 月 31 日美股收盘（北京时间 2027 年 1 月 1 日凌晨…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝</title>
-      <link>https://www.ifanr.com/1706118</link>
-      <guid isPermaLink="false">ev_a8vblh</guid>
-      <pubDate>Fri, 01 Jan 2027 00:35:20 GMT</pubDate>
-      <description>· 飞书 CEO 谢欣将转岗，继续兼任飞书首席顾问 · 腾讯新年全员信：每一个成熟业务都应该成为新的创业阵地 · 英伟达公布 CES 2027 日程，将与 SpaceX 探讨在轨计算 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿</title>
-      <link>https://www.ithome.com/1/050/682.htm</link>
-      <guid isPermaLink="false">ev_jgip80</guid>
-      <pubDate>Fri, 01 Jan 2027 00:01:35 GMT</pubDate>
-      <description>IT之家 1 月 1 日消息，北京时间今天（1 日）凌晨，SpaceXSI 正式推出 Grok 5 测试版，首批面向 Ultra 订阅用户和受邀测试者 开放。根据介绍，换用新模型后，Grok Bot 首次回复用户消息的速度提升约 60%。 订阅了 Ultra 的用户可直接体验新模型，其他用户则需前往 Grok 测试版页面，点击“申请测试（Request Be…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元</title>
-      <link>https://www.ithome.com/1/050/681.htm</link>
-      <guid isPermaLink="false">ev_1s6zprp</guid>
-      <pubDate>Thu, 31 Dec 2026 23:57:28 GMT</pubDate>
-      <description>IT之家 1 月 1 日消息，在与播客主持人 Aakash Gupta 的对话中， 微软 Office 负责人苏米特 · 乔汉（Sumit Chauhan）坦言，Excel 中的 Copilot 在刚推出时，产品表现“并不出色”。 在此之前，这款 AI 功能已以每人每月 30 美元 （IT之家注：现汇率约合 200.3 元人民币） 的价格面向企业用户销售。 …</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖</title>
-      <link>https://www.ifanr.com/1706080</link>
-      <guid isPermaLink="false">ev_15i6o53</guid>
-      <pubDate>Thu, 31 Dec 2026 23:50:41 GMT</pubDate>
-      <description>依旧力大飞砖 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>法国国家安全证件局官网遭黑客入侵，护照、驾照办理等服务全面暂停</title>
-      <link>https://www.ithome.com/1/050/677.htm</link>
-      <guid isPermaLink="false">ev_1bh9hrc</guid>
-      <pubDate>Thu, 31 Dec 2026 23:31:29 GMT</pubDate>
-      <description>IT之家 1 月 1 日消息，据彭博社报道，当地时间 2026 年 12 月 31 日，负责管理护照、驾驶证等证件办理系统的法国国家安全证件局（France Titres – ANTS）官网遭到黑客入侵，法国内政部随即 暂停该网站的全部服务 。这也是近期法国遭遇的又一起借助 AI 发动的网络攻击。 法国内政部在声明中透露，此次入侵 可能导致个人数据泄露 。调…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>AI 训练条款成导火索：微软与声优谈崩，《神鬼寓言》游戏痛失多语种配音</title>
-      <link>https://www.ithome.com/1/050/675.htm</link>
-      <guid isPermaLink="false">ev_1r06klq</guid>
-      <pubDate>Thu, 31 Dec 2026 23:20:45 GMT</pubDate>
-      <description>IT之家 1 月 1 日消息，科技媒体 Notebookcheck 昨日（2026 年 12 月 31 日）发布博文，报道称由于配音演员（声优）和微软在 AI 训练条款上存在分歧， 《神鬼寓言》（Fable）游戏上线后不会提供法语、卡斯蒂利亚西班牙语和意大利语配音。 IT之家查询公开资料，《神鬼寓言》（Fable）是 Playground Games 开发、…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>AI is coming up with math that even experts find strange</title>
-      <link>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</link>
-      <guid isPermaLink="false">ev_1vyttmf</guid>
-      <pubDate>Thu, 31 Dec 2026 19:27:58 GMT</pubDate>
-      <description>AI may be coming up with ideas of its own now, including a strange new kind of math.</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>The AI graveyard: a running list of projects and startups that didn’t make it</title>
-      <link>https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/</link>
-      <guid isPermaLink="false">ev_rttca2</guid>
-      <pubDate>Thu, 31 Dec 2026 18:30:00 GMT</pubDate>
-      <description>From Apple's repeatedly delayed Siri AI to OpenAI's messy &quot;super app&quot; launch, here's a look at the AI projects that shut down or missed expectations.</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>English</category>
-    </item>
-    <item>
-      <title>赵何娟：关于2027年的十二个重要判断｜钛媒体新年献词</title>
-      <link>https://www.tmtpost.com/8259736.html</link>
-      <guid isPermaLink="false">ev_1h1kop7</guid>
-      <pubDate>Thu, 31 Dec 2026 17:21:18 GMT</pubDate>
-      <description>2027年，人类正在同时进入一个智慧越来越便宜、资本却越来越昂贵的时代。当人工智能开始大规模参与财富的创造，谁将最终拥有这些财富？这里是关于2027的12个重要判断。</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
     </item>
