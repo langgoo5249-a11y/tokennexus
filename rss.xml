@@ -6,14 +6,68 @@
     <description>聚合 12 个中英文 AI 信源的最新人工智能新闻，每 2 小时自动更新，并按多源报道、新鲜度与关键词热度生成排行榜。</description>
     <language>zh-cn</language>
     <atom:link href="https://www.tokenfind.cn/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 01 Jan 2027 23:28:08 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:17:38 GMT</lastBuildDate>
     <ttl>120</ttl>
+    <item>
+      <title>口述即可开发应用：Khadas 公布氛围编程终端 VIM 5 Block</title>
+      <link>https://www.ithome.com/1/050/936.htm</link>
+      <guid isPermaLink="false">ev_1mpkeci</guid>
+      <pubDate>Sat, 02 Jan 2027 04:53:11 GMT</pubDate>
+      <description>IT之家 1 月 2 日消息，开源软硬件制造商 Khadas 本周四宣布将在 CES 2027 首次正式展示 AI 氛围编程终端 VIM 5 Block，宣称 用户仅需口述就能借助这款设备和 AI 的力量开发出应用程序 。 VIM 5 Block 基于晶晨 (Amlogic) 去年 9 月发布的 6nm 边缘 AI 处理器 A123X 。该芯片集成 4 个 …</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>砸千亿美元建数据中心还不够，印度首富阿达尼盯上 AI 模型和算力生意</title>
+      <link>https://www.ithome.com/1/050/935.htm</link>
+      <guid isPermaLink="false">ev_13a8gsj</guid>
+      <pubDate>Sat, 02 Jan 2027 04:40:45 GMT</pubDate>
+      <description>IT之家 1 月 2 日消息，据彭博社报道，印度亿万富翁、阿达尼集团董事长高塔姆 · 阿达尼公布了决定集团未来扩张方向的五项“跨世代押注”，其中之一便是将 AI 业务从建设数据中心拓展至 对外提供 AI 模型和算力服务 。 ▲ 图源阿达尼集团官网 当地时间 1 月 1 日，阿达尼在 X 平台透露，另外四大布局方向分别是 可再生能源与电池储能、核电、铝业和飞机…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>魅族 AI 小方块搭载 5000 万像素手机级主摄三星 JN1，纯平背板镜头无突起</title>
+      <link>https://www.ithome.com/1/050/877.htm</link>
+      <guid isPermaLink="false">ev_plll46</guid>
+      <pubDate>Sat, 02 Jan 2027 02:13:38 GMT</pubDate>
+      <description>IT之家 1 月 2 日消息，魅族 AI 小方块将于 1 月 6 日 14:30 发布，官方今日进行预热，宣布新品搭载 5000 万像素手机级主摄三星 JN1（IT之家注：1/2.76 英寸）。 此外，这款产品采用 纯平背板，镜头无突起 ，官方宣称“不只拍照，更是 AI 视觉入口”。 据介绍，魅族 AI 小方块的定位是“手机之外的第二随身设备”：正面配备 4…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>2027开年，马斯克只用对手27%的成本把Grok 5推上牌桌</title>
+      <link>https://www.tmtpost.com/8260199.html</link>
+      <guid isPermaLink="false">ev_1okkt5w</guid>
+      <pubDate>Sat, 02 Jan 2027 01:05:56 GMT</pubDate>
+      <description>这比拿到第一名更接近商业意义上的变化，而这是马斯克一直以来最擅长的事。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Edge AI Daily 早报（1月2日）</title>
+      <link>https://www.tmtpost.com/8260236.html</link>
+      <guid isPermaLink="false">ev_1xvox2a</guid>
+      <pubDate>Sat, 02 Jan 2027 00:12:08 GMT</pubDate>
+      <description>OpenAI与Anthropic接连披露代码/数据误传及隐私测试争议，并引入外部安全评估；Grok 5开启限量测试，谷歌TPU出货预期逼近英伟达。美国《2026年网联汽车安全法案》成法，中国商务部及汽车、机电行业组织坚决反对并将反制。FCC批准英伟达参投的Starcloud太空数据中心，希腊实施欧盟首个15岁社媒禁令，OpenAI公开55篇AI生成科研手稿。</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
     <item>
       <title>Plaud says a hacker may have accessed your private recordings and conversations</title>
       <link>https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</link>
       <guid isPermaLink="false">ev_o2i88z</guid>
       <pubDate>Fri, 01 Jan 2027 21:08:31 GMT</pubDate>
       <description>Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>Detecting speech without AI in just 18 KiB of C</title>
+      <link>https://arxiv.org/abs/2612.49265</link>
+      <guid isPermaLink="false">ev_1tx4pyn</guid>
+      <pubDate>Fri, 01 Jan 2027 20:54:03 GMT</pubDate>
+      <description>Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 181 # Comments: 31</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>English</category>
     </item>
@@ -36,6 +90,15 @@
       <category>English</category>
     </item>
     <item>
+      <title>Crusader Kings III and AI Use</title>
+      <link>https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/</link>
+      <guid isPermaLink="false">ev_wvp8jk</guid>
+      <pubDate>Fri, 01 Jan 2027 16:24:32 GMT</pubDate>
+      <description>Article URL: https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/ Comments URL: https://news.ycombinator.com/item?id=51148392 Points: 106 # Comments:…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
       <title>DDR5 太贵：AMD 宣布让 AM4 再战一年，2027 继续支持并扩充入门级 CPU 产品线</title>
       <link>https://www.ithome.com/1/050/845.htm</link>
       <guid isPermaLink="false">ev_w7qn2j</guid>
@@ -43,6 +106,15 @@
       <description>IT之家 1 月 1 日消息，据日本媒体 AKIBA PC Hotline! 今日报道，AMD 高管确认 2027 年将继续延长 AM4 平台支持，并扩大入门级处理器产品阵容，同时继续布局游戏、创作和 AI 等市场。 AMD 日本公司组件渠道（APJ）售前负责人佐藤美明在采访中表示，AMD 将继续提供适合游戏、创作和 AI 等不同需求的产品，并通过延长 AM…</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
+    </item>
+    <item>
+      <title>The frustrations of Show HN in the AI age</title>
+      <link>https://timjansen.id/p/feed/post/21</link>
+      <guid isPermaLink="false">ev_1hmeyz9</guid>
+      <pubDate>Fri, 01 Jan 2027 15:42:20 GMT</pubDate>
+      <description>Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 334 # Comments: 201</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
     </item>
     <item>
       <title>奕境总经理曾清林谈“L3 自动驾驶”：现售车型能否升级由法规、标准和准入审查来回答</title>
@@ -70,6 +142,33 @@
       <description>IT之家 1 月 1 日消息，据 CBS News 于 2026 年 12 月 31 日报道，AI 辅助的网络攻击激增，使网络安全事件响应团队长期处于满负荷状态，部分公司已开始拒接新的委托。 据该媒体报道，网络安全公司 Counter Hack 创始人 Ed Skoudis 表示，这些公司严重超出服务能力，甚至无法履行与客户签订的预付服务协议。他估算，能够处…</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
+    </item>
+    <item>
+      <title>Silicon Valley's obsession with AI looks a lot like religion (2024)</title>
+      <link>https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/</link>
+      <guid isPermaLink="false">ev_zmrsrc</guid>
+      <pubDate>Fri, 01 Jan 2027 15:04:49 GMT</pubDate>
+      <description>Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 440…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
+    </item>
+    <item>
+      <title>爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力</title>
+      <link>https://www.qbitai.com/2027/01/520632.html</link>
+      <guid isPermaLink="false">ev_1r8lucw</guid>
+      <pubDate>Fri, 01 Jan 2027 14:33:22 GMT</pubDate>
+      <description>全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>中文</category>
+    </item>
+    <item>
+      <title>Ask HN: What tools are you using to avoid AI lock in?</title>
+      <link>https://news.ycombinator.com/item?id=51147014</link>
+      <guid isPermaLink="false">ev_1tc4iiz</guid>
+      <pubDate>Fri, 01 Jan 2027 14:12:19 GMT</pubDate>
+      <description>If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important movi…</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
     </item>
     <item>
       <title>中国联通宣布“元景算力”接入腾讯 WorkBuddy：词元包 10 元 / 月起，可选 DeepSeek-V4-Flash 等模型</title>
@@ -106,6 +205,15 @@
       <description>IT之家 1 月 1 日消息，南方网今天（1 月 1 日）发布博文，报道称一批打着“学 AI 剪辑, 月入过万”、“零基础包教包会”、“专属 AI 图文视频带货”旗号的培训，正瞄准中老年群体。 调查称这类培训主要推广 AI 短剧、AI 图文带货和无人直播等新概念副业， 多以“0 元试听”、“免费公开课”在短视频和直播间引流，再把用户拉进微信群。 48 岁的马…</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
+    </item>
+    <item>
+      <title>Tell HN: You can't ever change your Anthropic email</title>
+      <link>https://news.ycombinator.com/item?id=51145835</link>
+      <guid isPermaLink="false">ev_11q4ehs</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:37 GMT</pubDate>
+      <description>I am sure this &quot;isn't news&quot; to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you cannot ever change your email …</description>
+      <source url="https://www.tokenfind.cn/">TokenNexus</source>
+      <category>English</category>
     </item>
     <item>
       <title>OpenAI Tibo 回应“偷传用户数据”质疑：传了但没用，已修复 Bug，内容马上删</title>
@@ -167,114 +275,6 @@
       <guid isPermaLink="false">ev_henxo5</guid>
       <pubDate>Fri, 01 Jan 2027 07:44:40 GMT</pubDate>
       <description>IT之家 1 月 1 日消息，东风奕派汽车科技公司（简称“东风奕派”）今日公布最新交付数据： 2026 年累计交付整车 206,568 辆，出口累计同比增长 12% 。 综合IT之家此前报道， 东风奕派与火山引擎于 2026 年 12 月签署战略合作协议 ，双方将围绕智能网联汽车联合研发、AI 技术应用、营销推广、全场景算力及数据支撑五大领域展开合作。东风奕…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器</title>
-      <link>https://www.qbitai.com/2027/01/520542.html</link>
-      <guid isPermaLink="false">ev_16aidmu</guid>
-      <pubDate>Fri, 01 Jan 2027 07:36:24 GMT</pubDate>
-      <description>刚道歉又翻车了……</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>OpenAI也在偷偷回传用户隐私数据……</title>
-      <link>https://www.qbitai.com/2027/01/520518.html</link>
-      <guid isPermaLink="false">ev_eent6n</guid>
-      <pubDate>Fri, 01 Jan 2027 07:35:00 GMT</pubDate>
-      <description>敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>中科院「返老还童」新研究：少吃三成，多个器官衰老指标改善</title>
-      <link>https://www.qbitai.com/2027/01/520502.html</link>
-      <guid isPermaLink="false">ev_knzya2</guid>
-      <pubDate>Fri, 01 Jan 2027 07:33:15 GMT</pubDate>
-      <description>每天摄入的热量少了，身体里的什么变了？</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行</title>
-      <link>https://www.qbitai.com/2027/01/520456.html</link>
-      <guid isPermaLink="false">ev_5kqkg4</guid>
-      <pubDate>Fri, 01 Jan 2027 07:31:09 GMT</pubDate>
-      <description>Siri这下怕是真要提前退休了。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>AI 基建需求暴涨，韩国 12 月半导体出口首破 700 亿美元同比增 258.5%</title>
-      <link>https://www.ithome.com/1/050/773.htm</link>
-      <guid isPermaLink="false">ev_1gzohw3</guid>
-      <pubDate>Fri, 01 Jan 2027 07:16:07 GMT</pubDate>
-      <description>IT之家 1 月 1 日消息，韩国产业通商部 1 月 1 日发布《2026 年 12 月及年度进出口动向》，2026 年 12 月半导体出口额达 744.5 亿美元 （IT之家注：现汇率约合 4,970.51 亿元人民币） ，同比增长 258.5%， 单一品目单月首次突破 700 亿美元 （现汇率约合 4,673.41 亿元人民币） ，并刷新月度历史最高纪录…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造</title>
-      <link>https://www.ithome.com/1/050/766.htm</link>
-      <guid isPermaLink="false">ev_1drlwvd</guid>
-      <pubDate>Fri, 01 Jan 2027 06:37:05 GMT</pubDate>
-      <description>IT之家 1 月 1 日消息，2026 年 12 月 31 日晚，各大平台的跨年晚会受到广泛关注。 据极目新闻今日报道， 安徽卫视跨年晚会全程使用 AI 。在晚会开始前，就已经注明“本节目由 AI 生成制作，画面为节目艺术呈现”，而这场 AI 跨年晚会实际上也是由 爱奇艺制作 ，名为《纳逗 Pro 2026-2027 爱奇艺跨年晚会》，晚会同步在爱奇艺播出。…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>微软：2027 年将是 Windows Server 2028 大有看头的一年</title>
-      <link>https://www.ithome.com/1/050/765.htm</link>
-      <guid isPermaLink="false">ev_c0yb5g</guid>
-      <pubDate>Fri, 01 Jan 2027 06:36:54 GMT</pubDate>
-      <description>IT之家 1 月 1 日消息，继 2026 年 11 月公布 Windows Server 2028 预览版后，微软趁着岁末年初再度为新系统预热，宣称 2027 年将是 Windows Server 2028 的“重头年”，AI、安全、存储和虚拟化等方面均有重大升级。 当地时间 12 月 31 日，微软在最新博文中介绍了 Windows Server 202…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>开特斯拉飞跃前车：Grok 5 造出旧金山赛道游戏、1609 公里任你飙，马斯克直呼“要成爆款”</title>
-      <link>https://www.ithome.com/1/050/764.htm</link>
-      <guid isPermaLink="false">ev_14efmm3</guid>
-      <pubDate>Fri, 01 Jan 2027 06:32:41 GMT</pubDate>
-      <description>IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克旗下 SpaceXSI 公司昨日（2026 年 12 月 31 日）以测试版，发布 Grok 5 模型。 在官方演示中， 团队制作了一款浏览器竞速游戏 ，把整座旧金山做成了赛道，马斯克随后评论称： “这是一款很有潜力成为爆款游戏的作品”。 根据官方博文介绍，Grok 5 构建了整座旧金山，路线沿朗伯德街（…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>拒绝“偷师”标签：马斯克回应“ Grok 蒸馏 Claude”，转发 AI 实测数据自证</title>
-      <link>https://www.ithome.com/1/050/761.htm</link>
-      <guid isPermaLink="false">ev_z5sgns</guid>
-      <pubDate>Fri, 01 Jan 2027 06:02:44 GMT</pubDate>
-      <description>IT之家 1 月 1 日消息，围绕 SpaceXSI 旗下 Grok 模型是否“蒸馏”Anthropic 的 Claude，马斯克在 X 平台转发了一份第三方模型能力对比分析， 认同 Grok 5 并非由 Claude 蒸馏而来，并配文“完全正确”（Exactly）。 半导体与人工智能研究机构 SemiAnalysis 创始人迪伦 · 帕特尔（Dylan P…</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>12 Big Calls for 2027: The Great Repricing -- A New Year’s Letter from Jany Hejuan Zhao, Founder &amp; CEO of NextFin.AI</title>
-      <link>https://www.tmtpost.com/8259994.html</link>
-      <guid isPermaLink="false">ev_1nn2zl9</guid>
-      <pubDate>Fri, 01 Jan 2027 05:24:13 GMT</pubDate>
-      <description>The world begins to reprice everything. Humanity is entering an era in which intelligence is getting cheaper while capital is getting more expensive. As AI takes on a larger share …</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队</title>
-      <link>https://www.tmtpost.com/8259885.html</link>
-      <guid isPermaLink="false">ev_so8ify</guid>
-      <pubDate>Fri, 01 Jan 2027 02:34:06 GMT</pubDate>
-      <description>22万卡狂飙11天，更大的还在路上。</description>
-      <source url="https://www.tokenfind.cn/">TokenNexus</source>
-      <category>中文</category>
-    </item>
-    <item>
-      <title>今年投资超7亿元！汤臣倍健，悄悄变身AI圈“隐形金主”</title>
-      <link>https://www.tmtpost.com/8259641.html</link>
-      <guid isPermaLink="false">ev_1qwagn4</guid>
-      <pubDate>Fri, 01 Jan 2027 02:06:00 GMT</pubDate>
-      <description>过去依靠品牌扩张和渠道建设形成的增长模式，开始面临新的挑战。</description>
       <source url="https://www.tokenfind.cn/">TokenNexus</source>
       <category>中文</category>
     </item>
